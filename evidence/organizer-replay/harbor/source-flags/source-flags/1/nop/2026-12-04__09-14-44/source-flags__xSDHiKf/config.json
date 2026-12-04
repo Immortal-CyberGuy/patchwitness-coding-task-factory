@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/source-flags"
+    },
+    "trial_name": "source-flags__xSDHiKf",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/source-flags/source-flags/1/nop/2026-12-04__09-14-44",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "b48f183c-03c7-4992-9d78-c00b1952e84b"
+}

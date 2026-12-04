@@ -1,0 +1,112 @@
+{
+  "collection_errors": [],
+  "engine": "native",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [],
+  "feature_pass": 0,
+  "feature_total": 9,
+  "mode": "nop",
+  "pytest_exit": 1,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "reward": 0.0,
+  "seconds": 41.638,
+  "tests": {
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[ordinary]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "phase": "call",
+      "status": "failed"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

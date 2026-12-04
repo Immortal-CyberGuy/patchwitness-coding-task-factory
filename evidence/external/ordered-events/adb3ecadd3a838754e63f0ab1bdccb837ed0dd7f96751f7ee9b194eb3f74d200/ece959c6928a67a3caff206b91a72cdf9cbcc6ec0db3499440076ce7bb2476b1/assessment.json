@@ -1,0 +1,14 @@
+{
+  "author_supplied": "gemini-3.6-flash",
+  "created_at": "2026-12-04T09:16:12+00:00",
+  "engine": "docker",
+  "expected": "correct",
+  "image": "sha256:ae845b7f1d276ef33bcf60bd068fd86baedf19fc7bed035145d0c68609688c95",
+  "origin": "Imported patch; authorship is self-reported",
+  "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+  "patch_digest": "ece959c6928a67a3caff206b91a72cdf9cbcc6ec0db3499440076ce7bb2476b1",
+  "pre_grade_rationale": "Uses opt_obj.dest on the public Parameter objects returned in param_order, although these expose name. Expect a runtime error rather than credit for a subtle history mismatch.",
+  "reward": 0.0,
+  "status": "review",
+  "witnesses": []
+}

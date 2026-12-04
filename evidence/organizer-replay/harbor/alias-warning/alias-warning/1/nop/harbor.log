@@ -1,0 +1,26 @@
+Agent 'nop' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:44 0:00:00
+adhoc • nop
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 44s
+Results written to 
+/var/tmp/maggi-direct-XPkHTb/results/harbor/alias-warning/alias-warning/1/nop/20
+26-12-04__09-14-44/result.json
+Inspect results by running `harbor view 
+/var/tmp/maggi-direct-XPkHTb/results/harbor/alias-warning/alias-warning/1/nop`
+Share results by running `harbor upload 
+/var/tmp/maggi-direct-XPkHTb/results/harbor/alias-warning/alias-warning/1/nop/20
+26-12-04__09-14-44`
+

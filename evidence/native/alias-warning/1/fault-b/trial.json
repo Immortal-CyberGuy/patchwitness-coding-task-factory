@@ -1,0 +1,78 @@
+{
+  "collection_errors": [],
+  "engine": "native",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [
+    "test_feature.py::test_behavior[once-or-every-use]"
+  ],
+  "feature_pass": 5,
+  "feature_total": 6,
+  "mode": "fault-b",
+  "pytest_exit": 1,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "reward": 0.8333333333333334,
+  "seconds": 58.668,
+  "tests": {
+    "test_feature.py::test_behavior[env-and-default]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[fresh-invocation]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[mixed-spellings]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[old-and-new]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[once-or-every-use]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/alias-warning/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--old-output=a', '--old-output=b'], 'expect': {'exit': 0, 'value': 'b', 'warning_names_correct': ...e, 'stderr': '--old-output is deprecated. Use --output.\nE     --old-output is deprecated. Use --output.\nE     ', ...}, 'rule': 1}\nE   assert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}\nE     \nE     Omitting 4 identical items, use -vv to show\nE     Differing items:\nE     {'warnings': 2} != {'warnings': 1}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--old-output=a', '--old-output=b'], 'expect': {'exit': 0, 'value': 'b', 'warning_names_correct': ...e, 'stderr': '--old-output is deprecated. Use --output.\n  --old-output is deprecated. Use --output.\n  ', ...}, 'rule': 1}\nassert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}\n  \n  Omitting 4 identical items, use -vv to show\n  Differing items:\n  {'warnings': 2} != {'warnings': 1}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[value-is-not-option]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_basic_functionality": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_option_reusing_help_flag": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_param_squatting_help_option_name": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_repr": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_prompt": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

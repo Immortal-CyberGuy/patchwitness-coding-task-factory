@@ -1,0 +1,37 @@
+..FF.F.....                                                              [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[prefix-rule] __________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'complete': ['docs', 'm'], 'expect': {'exit': 0, 'value': ['md']}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 1}
+E   assert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': ['md']}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': ['html', 'md']} != {'value': ['md']}
+E     Use -v to get more diff
+________________________ test_behavior[case-sensitive] _________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'complete': ['docs', 'H'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 1}
+E   assert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': []}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': ['html', 'md']} != {'value': []}
+E     Use -v to get more diff
+____________________________ test_behavior[unknown] ____________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'complete': ['docs', 'item-c557b6'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 2}
+E   assert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': []}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': ['html', 'md']} != {'value': []}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[prefix-rule] - AssertionError: {'input': {'complete': ...
+FAILED ::test_behavior[case-sensitive] - AssertionError: {'input': {'complete...
+FAILED ::test_behavior[unknown] - AssertionError: {'input': {'complete': ['do...
+3 failed, 8 passed in 0.78s

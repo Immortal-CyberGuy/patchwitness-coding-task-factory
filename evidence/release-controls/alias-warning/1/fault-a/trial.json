@@ -1,0 +1,84 @@
+{
+  "collection_errors": [],
+  "engine": "docker",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [
+    "test_feature.py::test_behavior[old-and-new]",
+    "test_feature.py::test_behavior[mixed-spellings]"
+  ],
+  "feature_pass": 4,
+  "feature_total": 6,
+  "mode": "fault-a",
+  "pytest_exit": 1,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "reward": 0.6666666666666666,
+  "seconds": 39.369,
+  "tests": {
+    "test_feature.py::test_behavior[env-and-default]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[fresh-invocation]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[mixed-spellings]": {
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--old-output=a', '--output=b'], 'expect': {'exit': 0, 'value': 'b', 'warning_names_correct': True...False, 'stderr': '--old-output is deprecated. Use --output.\nE     --output is deprecated. Use --output.\nE     ', ...}, 'rule': 2}\nE   assert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}\nE     \nE     Omitting 3 identical items, use -vv to show\nE     Differing items:\nE     {'warning_names_correct': False} != {'warning_names_correct': True}\nE     {'warnings': 2} != {'warnings': 1}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--old-output=a', '--output=b'], 'expect': {'exit': 0, 'value': 'b', 'warning_names_correct': True...False, 'stderr': '--old-output is deprecated. Use --output.\n  --output is deprecated. Use --output.\n  ', ...}, 'rule': 2}\nassert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}\n  \n  Omitting 3 identical items, use -vv to show\n  Differing items:\n  {'warning_names_correct': False} != {'warning_names_correct': True}\n  {'warnings': 2} != {'warnings': 1}\n  Use -v to get more diff",
+      "phase": "call",
+      "raised_in_click": false,
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[old-and-new]": {
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--output', 'item-ea49a4'], 'expect': {'exit': 0, 'value': 'item-ea49a4', 'warning_names_correct':...rved': {'called': True, 'exit': 0, 'read': False, 'stderr': '--output is deprecated. Use --output.\nE     ', ...}, 'rule': 2}\nE   assert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}\nE     \nE     Omitting 3 identical items, use -vv to show\nE     Differing items:\nE     {'warning_names_correct': False} != {'warning_names_correct': True}\nE     {'warnings': 1} != {'warnings': 0}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--output', 'item-ea49a4'], 'expect': {'exit': 0, 'value': 'item-ea49a4', 'warning_names_correct':...rved': {'called': True, 'exit': 0, 'read': False, 'stderr': '--output is deprecated. Use --output.\n  ', ...}, 'rule': 2}\nassert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}\n  \n  Omitting 3 identical items, use -vv to show\n  Differing items:\n  {'warning_names_correct': False} != {'warning_names_correct': True}\n  {'warnings': 1} != {'warnings': 0}\n  Use -v to get more diff",
+      "phase": "call",
+      "raised_in_click": false,
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[once-or-every-use]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[value-is-not-option]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_basic_functionality": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_option_reusing_help_flag": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_param_squatting_help_option_name": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_repr": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_prompt": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

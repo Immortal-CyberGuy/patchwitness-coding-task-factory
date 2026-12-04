@@ -1,0 +1,74 @@
+{
+  "case": "default-no-input",
+  "engine": "native",
+  "family": "batch-prompts",
+  "mode": "fault-b",
+  "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "batch-prompts",
+    "--case",
+    "default-no-input",
+    "--control",
+    "fault-b",
+    "--out",
+    "runs/witness-batch-prompts-fault-b"
+  ],
+  "requirement": "In a disabled context explicit and environment values succeed. Use an available optional default immediately.",
+  "rule": 2,
+  "runs": {
+    "fault-b": {
+      "matches": [
+        false
+      ],
+      "observed": [
+        {
+          "called": false,
+          "exit": 1,
+          "read": true,
+          "stderr": "Aborted!\n",
+          "value": null,
+          "warning_names_correct": false,
+          "warning_on_stdout": false,
+          "warnings": 1
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": "guest",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "optional"
+      ],
+      "child_policy": false,
+      "expect": {
+        "exit": 0,
+        "read": false,
+        "value": "guest"
+      }
+    }
+  ]
+}

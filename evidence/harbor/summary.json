@@ -1,0 +1,36 @@
+{
+  "closed_at": "2026-12-04T08:16:57+00:00",
+  "docker_server": "26.1.5+dfsg1",
+  "engine": "Harbor",
+  "installed_version": "0.25.0",
+  "reason": "Stopped this earlier image batch after the valid NOP trial. The corrected package was graded in evidence/release-harbor.",
+  "required_version": "0.25.0",
+  "started_at": "2026-12-04T07:33:33+00:00",
+  "status": "interrupted",
+  "trials": [
+    {
+      "agent": "nop",
+      "command": [
+        "/opt/maggi/bin/harbor",
+        "run",
+        "-p",
+        "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags",
+        "-a",
+        "nop",
+        "-k",
+        "1",
+        "-o",
+        "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/evidence/harbor/source-flags/1/nop",
+        "--no-delete",
+        "-y"
+      ],
+      "family": "source-flags",
+      "package_digest": "5207e2586f6a2b3fd72690ae4cadb42d2571e79153075ceab0c4d17e4ba20070",
+      "rep": 1,
+      "result": "source-flags/1/nop/2026-12-04__07-33-59/source-flags__mW6jdWH/result.json",
+      "reward": 0.0,
+      "seconds": 1094.296,
+      "valid": true
+    }
+  ]
+}

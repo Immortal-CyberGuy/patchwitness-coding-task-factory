@@ -1,0 +1,10 @@
+[
+  "test_feature.py::test_behavior[interleaved]",
+  "test_feature.py::test_behavior[adjacent-identical]",
+  "test_feature.py::test_behavior[nonadjacent-identical]",
+  "test_feature.py::test_behavior[shared-input]",
+  "test_feature.py::test_behavior[alias-and-literal]",
+  "test_feature.py::test_behavior[environment-is-not-event]",
+  "test_feature.py::test_behavior[fresh-history]",
+  "test_feature.py::test_behavior[ignore-untracked]"
+]

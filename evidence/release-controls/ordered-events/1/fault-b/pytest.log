@@ -1,0 +1,37 @@
+FF.F..........                                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[interleaved] __________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--add=item-9cde4a', '--add=item-9cde4a', '--remove=item-9cde4a'], 'env': {}, 'expect': {'exit': 0...]], 'remove': ['item-9cde4a']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}
+E   assert {'exit': 0, '...tem-9cde4a']}} == {'exit': 0, '...tem-9cde4a']}}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': {'add': ['item-9cde4a', 'item-9cde4a'], 'events': [['add', 'item-9cde4a'], ['remove', 'item-9cde4a']], 'remove': ['item-9cde4a']}} != {'value': {'add': ['item-9cde4a', 'item-9cde4a'], 'events': [['add', 'item-9cde4a'], ['add', 'item-9cde4a'], ['remove', 'item-9cde4a']], 'remove': ['item-9cde4a']}}
+E     Use -v to get more diff
+______________________ test_behavior[adjacent-identical] _______________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--add=item-9cde4a', '--add=item-9cde4a', '--append=b'], 'env': {}, 'expect': {'exit': 0, 'value':..., ['add', 'b']], 'remove': []}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'exit': 0, '...'remove': []}} == {'exit': 0, '...'remove': []}}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': {'add': ['item-9cde4a', 'item-9cde4a', 'b'], 'events': [['add', 'item-9cde4a'], ['add', 'b']], 'remove': []}} != {'value': {'add': ['item-9cde4a', 'item-9cde4a', 'b'], 'events': [['add', 'item-9cde4a'], ['add', 'item-9cde4a'], ['add', 'b']], 'remove': []}}
+E     Use -v to get more diff
+_________________________ test_behavior[shared-input] __________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--add=x', '--add=x', '--remove=x'], 'env': {}, 'expect': {'exit': 0, 'value': {'add': ['x', 'x'],...move', 'x']], 'remove': ['x']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'exit': 0, '...move': ['x']}} == {'exit': 0, '...move': ['x']}}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': {'add': ['x', 'x'], 'events': [['add', 'x'], ['remove', 'x']], 'remove': ['x']}} != {'value': {'add': ['x', 'x'], 'events': [['add', 'x'], ['add', 'x'], ['remove', 'x']], 'remove': ['x']}}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[interleaved] - AssertionError: {'input': {'argv': ['--...
+FAILED ::test_behavior[adjacent-identical] - AssertionError: {'input': {'argv...
+FAILED ::test_behavior[shared-input] - AssertionError: {'input': {'argv': ['-...
+3 failed, 11 passed in 4.85s

@@ -1,0 +1,16 @@
+{
+  "author_supplied": "gemini-3.6-flash",
+  "created_at": "2026-12-04T09:15:23+00:00",
+  "engine": "docker",
+  "expected": "fault",
+  "image": "sha256:ae845b7f1d276ef33bcf60bd068fd86baedf19fc7bed035145d0c68609688c95",
+  "origin": "Imported patch; authorship is self-reported",
+  "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+  "patch_digest": "4db3bc72fa80c4fa77a6bfc4300b19bad432578d01e4ad4af78c4b35b936db6f",
+  "pre_grade_rationale": "Forces every child with omitted policy back to interactive. A nested command can read stdin even after an explicit root opt-out.",
+  "reward": 0.875,
+  "status": "matched",
+  "witnesses": [
+    "test_feature.py::test_behavior[inherited]"
+  ]
+}

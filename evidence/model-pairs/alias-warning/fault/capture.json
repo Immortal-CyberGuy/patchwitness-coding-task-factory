@@ -1,0 +1,29 @@
+{
+  "expected": "fault",
+  "family": "alias-warning",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "7d45591c7616cacc3484f497755313209d1cb7ec7fa08261201cbebab28d1702",
+  "patch_digest": "96fad814277b38479a5fd3aaeeae49474b65926202df129e0ca61db70384c59c",
+  "prompt_sha256": "20f5d59a68b0a0ac73a65703c9a526eb7627cdfb037c4f28301258549060f157",
+  "rationale": "The mutation replaces `if opt not in warned:` with `if True:` in `_match_long_opt`. Consequently, repeating a retired spelling in the same invocation (e.g., `--old-output=a --old-output=b`) will output the warning line multiple times instead of warning only once per retired spelling per invocation.\n\nPublic Input:\nCommand line invocation: `--old-output=a --old-output=b` where `deprecated_aliases={'--old-output': '--output'}`.\n\nExpected output (on stderr):\nOption '--old-output' is deprecated, use '--output' instead.\n\nFaulty output (on stderr):\nOption '--old-output' is deprecated, use '--output' instead.\nOption '--old-output' is deprecated, use '--output' instead.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "1m0Sa-PACp6F3LUPhLa-wQc",
+  "shared_response": "../response.json",
+  "started": "2026-12-04T07:37:58+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 1370,
+    "promptTokenCount": 2789,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2789
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 4159
+  }
+}

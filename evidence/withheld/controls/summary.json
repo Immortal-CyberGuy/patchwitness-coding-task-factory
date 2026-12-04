@@ -1,0 +1,73 @@
+{
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "blind_external_trials": 0,
+  "engine": "docker",
+  "generator_digest": "08dd04ed71cf2549af6ff63349704fe00a70dfacd4d640eddaa34df7f3a3cd2e",
+  "harbor_trials": 0,
+  "image": "sha256:b2c0dade7cea356b00ddecf511321a60b80226702d335a9a26db1e9fb0feb8bd",
+  "origin": "Direct Linux Docker trials",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "recorded_at": "2026-12-04T09:19:05+00:00",
+  "repetitions": 2,
+  "status": "passed",
+  "tasks": {
+    "ordered-events": {
+      "compatibility": true,
+      "consistent": true,
+      "control_pass": true,
+      "controls": {
+        "alternate": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 8,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 1.0
+        },
+        "fault-a": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[interleaved]",
+            "test_feature.py::test_behavior[nonadjacent-identical]"
+          ],
+          "feature_pass": 6,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 0.75
+        },
+        "fault-b": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[interleaved]",
+            "test_feature.py::test_behavior[adjacent-identical]",
+            "test_feature.py::test_behavior[shared-input]"
+          ],
+          "feature_pass": 5,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 0.625
+        },
+        "nop": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 0,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 0.0
+        },
+        "reference": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 8,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 1.0
+        }
+      },
+      "package_digest": "dcba942feebe88f833f9ce6ba829b075edd4baba30417e96043f087b09a3b8d2",
+      "policy": "Collapse adjacent identical name/value pairs in the tracked history. Preserve non-adjacent duplicates.",
+      "runs": 10
+    }
+  }
+}

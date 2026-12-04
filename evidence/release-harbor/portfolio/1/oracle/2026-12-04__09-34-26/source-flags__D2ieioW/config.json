@@ -1,0 +1,13 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-revision-zbykw0/release/tasks/source-flags",
+        "source": "tasks"
+    },
+    "trial_name": "source-flags__D2ieioW",
+    "trials_dir": "/var/tmp/maggi-revision-zbykw0/evidence/release-harbor/portfolio/1/oracle/2026-12-04__09-34-26",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "033f22ae-0d72-4b78-ac77-5fc89dfebe80"
+}

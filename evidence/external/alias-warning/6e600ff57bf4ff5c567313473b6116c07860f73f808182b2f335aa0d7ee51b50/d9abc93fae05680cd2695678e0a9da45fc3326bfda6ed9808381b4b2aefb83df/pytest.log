@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tests/grade.py", line 123, in <module>
+    sys.exit(worker(Path(sys.argv[2]), Path(sys.argv[3])))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grade.py", line 16, in worker
+    import click
+  File "/app/src/click/__init__.py", line 10, in <module>
+    from .core import AliasOption as AliasOption
+  File "/app/src/click/core.py", line 2891, in <module>
+    class AliasOption(Option):
+                      ^^^^^^
+NameError: name 'Option' is not defined

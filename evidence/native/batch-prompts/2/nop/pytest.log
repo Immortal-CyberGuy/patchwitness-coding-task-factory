@@ -1,0 +1,140 @@
+FFFFFFFF........                                                         [100%]
+=================================== FAILURES ===================================
+___________________________ test_behavior[explicit] ____________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+______________________________ test_behavior[env] ______________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+_______________________ test_behavior[required-no-input] _______________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+___________________________ test_behavior[inherited] ___________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+_______________________ test_behavior[default-no-input] ________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+______________________ test_behavior[independent-context] ______________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+____________________ test_behavior[explicit-child-override] ____________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+_________________________ test_behavior[manual-prompt] _________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+=========================== short test summary info ============================
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[explicit]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[env]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[required-no-input]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[inherited]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[default-no-input]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[independent-context]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[explicit-child-override]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[manual-prompt]
+8 failed, 8 passed in 10.01s

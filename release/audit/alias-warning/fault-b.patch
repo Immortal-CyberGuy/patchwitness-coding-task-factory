@@ -1,0 +1,42 @@
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -142,3 +142,5 @@
+         return _get_text_stream
+ 
+     raise AttributeError(name)
++
++from .alias_option import AliasOption as AliasOption
+diff --git a/src/click/alias_option.py b/src/click/alias_option.py
+new file mode 100644
+--- /dev/null
++++ b/src/click/alias_option.py
+@@ -0,0 +1,14 @@
++from .core import Option
++from .utils import echo
++
++
++class AliasOption(Option):
++    def __init__(self, *args, deprecated_aliases=None, **kwargs):
++        super().__init__(*args, **kwargs)
++        self.deprecated_aliases = dict(deprecated_aliases or {})
++
++    def _notify_alias_use(self, ctx, spelling):
++        replacement = self.deprecated_aliases.get(spelling)
++        if replacement is None:
++            return
++        echo(f"{spelling} is deprecated. Use {replacement}.", err=True)
+diff --git a/src/click/parser.py b/src/click/parser.py
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -385,6 +385,10 @@
+         else:
+             value = UNSET
+ 
++        if self.ctx is not None and not self.ctx.resilient_parsing:
++            notify = getattr(option.obj, "_notify_alias_use", None)
++            if notify is not None:
++                notify(self.ctx, opt)
+         option.process(value, state)
+ 
+     def _match_short_opt(self, arg: str, state: _ParsingState) -> None:

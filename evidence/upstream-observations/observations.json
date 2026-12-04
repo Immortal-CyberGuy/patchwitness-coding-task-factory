@@ -1,0 +1,116 @@
+{
+  "created_at": "2026-12-04T08:52:42+00:00",
+  "revisions": {
+    "baseline": {
+      "commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+      "observations": {
+        "alias-warning": {
+          "--old-output": "DeprecationWarning: The option 'output' is deprecated.\n",
+          "--output": "DeprecationWarning: The option 'output' is deprecated.\n"
+        },
+        "batch-prompts": {
+          "exit": 0,
+          "interactive_output": "Name: Ada\nAda\n"
+        },
+        "context-choices": {
+          "html_in_data": [
+            0,
+            "html"
+          ],
+          "static_union": [
+            "csv",
+            "html",
+            "json",
+            "md"
+          ]
+        },
+        "ordered-events": [
+          [
+            [
+              "x",
+              "x"
+            ],
+            [
+              "x"
+            ]
+          ],
+          [
+            [
+              "x",
+              "x"
+            ],
+            [
+              "x"
+            ]
+          ]
+        ],
+        "source-flags": {
+          "env_plus_cli": [
+            0,
+            "(True, True)"
+          ],
+          "two_explicit": [
+            0,
+            "(True, True)"
+          ]
+        }
+      }
+    },
+    "screened_upstream": {
+      "commit": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+      "observations": {
+        "alias-warning": {
+          "--old-output": "DeprecationWarning: The option '--output' is deprecated.\n",
+          "--output": "DeprecationWarning: The option '--output' is deprecated.\n"
+        },
+        "batch-prompts": {
+          "exit": 0,
+          "interactive_output": "Name: Ada\nAda\n"
+        },
+        "context-choices": {
+          "html_in_data": [
+            0,
+            "html"
+          ],
+          "static_union": [
+            "csv",
+            "html",
+            "json",
+            "md"
+          ]
+        },
+        "ordered-events": [
+          [
+            [
+              "x",
+              "x"
+            ],
+            [
+              "x"
+            ]
+          ],
+          [
+            [
+              "x",
+              "x"
+            ],
+            [
+              "x"
+            ]
+          ]
+        ],
+        "source-flags": {
+          "env_plus_cli": [
+            0,
+            "(True, True)"
+          ],
+          "two_explicit": [
+            0,
+            "(True, True)"
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Nearest built-in public fixtures; custom Click extensions may implement similar behavior."
+}

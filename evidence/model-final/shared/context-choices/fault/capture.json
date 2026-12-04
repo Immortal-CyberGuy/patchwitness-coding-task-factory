@@ -1,0 +1,31 @@
+{
+  "expected": "fault",
+  "family": "context-choices",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "ec49e7f7320df0d46c1f381aff8c7f3ee02a0575382a05b38f79b478432bef1f",
+  "patch_digest": "f28c5265ed12f187d6014b1977ea4532a197a7986430426d63508ab1a1a56280",
+  "prompt_sha256": "d1017bf602f95452ab2b6da6db06414315f30b022350d5cce76687acc4b4e882",
+  "rationale": "The mutation performs case-insensitive prefix matching in shell_complete instead of strict case-sensitive matching. Input: shell completion on incomplete prefix 'J' for provider returning ['json', 'JSON']. Expected output: [CompletionItem('JSON')]. Actual output: [CompletionItem('json'), CompletionItem('JSON')].",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "-HASa7yuDJW_z7sPppCtgAk",
+  "started": "2026-12-04T07:51:19+00:00",
+  "status": "captured",
+  "tasks": {
+    "source-flags": "captured"
+  },
+  "usage": {
+    "candidatesTokenCount": 1508,
+    "promptTokenCount": 5179,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5179
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 6687
+  }
+}

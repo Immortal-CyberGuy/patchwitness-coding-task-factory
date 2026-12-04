@@ -1,0 +1,140 @@
+FFFFFFFF........                                                         [100%]
+=================================== FAILURES ===================================
+___________________________ test_behavior[explicit] ____________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+______________________________ test_behavior[env] ______________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+_______________________ test_behavior[required-no-input] _______________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+___________________________ test_behavior[inherited] ___________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+_______________________ test_behavior[default-no-input] ________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+______________________ test_behavior[independent-context] ______________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+____________________ test_behavior[explicit-child-override] ____________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+_________________________ test_behavior[manual-prompt] _________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'allow_option_prompts'
+=========================== short test summary info ============================
+FAILED ::test_behavior[explicit] - TypeError: Context.__init__() got an unexp...
+FAILED ::test_behavior[env] - TypeError: Context.__init__() got an unexpected...
+FAILED ::test_behavior[required-no-input] - TypeError: Context.__init__() got...
+FAILED ::test_behavior[inherited] - TypeError: Context.__init__() got an unex...
+FAILED ::test_behavior[default-no-input] - TypeError: Context.__init__() got ...
+FAILED ::test_behavior[independent-context] - TypeError: Context.__init__() g...
+FAILED ::test_behavior[explicit-child-override] - TypeError: Context.__init__...
+FAILED ::test_behavior[manual-prompt] - TypeError: Context.__init__() got an ...
+8 failed, 8 passed in 21.48s

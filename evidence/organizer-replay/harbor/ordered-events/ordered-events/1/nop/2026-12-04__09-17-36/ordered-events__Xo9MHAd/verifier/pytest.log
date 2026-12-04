@@ -1,0 +1,140 @@
+FFFFFFFF......                                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[interleaved] __________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+______________________ test_behavior[adjacent-identical] _______________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_____________________ test_behavior[nonadjacent-identical] _____________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_________________________ test_behavior[shared-input] __________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_______________________ test_behavior[alias-and-literal] _______________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+___________________ test_behavior[environment-is-not-event] ____________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_________________________ test_behavior[fresh-history] _________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_______________________ test_behavior[ignore-untracked] ________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+=========================== short test summary info ============================
+FAILED ::test_behavior[interleaved] - TypeError: Context.__init__() got an un...
+FAILED ::test_behavior[adjacent-identical] - TypeError: Context.__init__() go...
+FAILED ::test_behavior[nonadjacent-identical] - TypeError: Context.__init__()...
+FAILED ::test_behavior[shared-input] - TypeError: Context.__init__() got an u...
+FAILED ::test_behavior[alias-and-literal] - TypeError: Context.__init__() got...
+FAILED ::test_behavior[environment-is-not-event] - TypeError: Context.__init_...
+FAILED ::test_behavior[fresh-history] - TypeError: Context.__init__() got an ...
+FAILED ::test_behavior[ignore-untracked] - TypeError: Context.__init__() got ...
+8 failed, 6 passed in 16.17s

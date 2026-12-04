@@ -1,0 +1,29 @@
+{
+  "expected": "correct",
+  "family": "source-flags",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "037d228739f500adbe1add5a44268e55a1089b501033598a9ec1ba3c40b3f3cb",
+  "patch_digest": "d52d42e6ec96c872f9ec3db94f1e4c861c38af96ac579989614f469e6ee0fb17",
+  "prompt_sha256": "d1017bf602f95452ab2b6da6db06414315f30b022350d5cce76687acc4b4e882",
+  "rationale": "Implement `SourceAwareCommand` subclassing `Command` in `src/click/source_groups.py` and export it in `src/click/__init__.py`. In `parse_args`, after invoking `super().parse_args(ctx, args)`, check each exclusive group specified in `exclusive_groups`. For each parameter in a group, get its source from `ctx.get_parameter_source(param)`. Filter params whose value is truthy (true boolean flag). Find the strongest source present among truthy params in the group (using `ParameterSource` order). If two or more parameters share this strongest source and are set to `True`, raise `UsageError`. Otherwise, keep the single winning flag `True` and set all other parameters in the group to `False` (or preserve default values if no param was explicitly active at any source).",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "-HASa7yuDJW_z7sPppCtgAk",
+  "started": "2026-12-04T07:51:19+00:00",
+  "status": "captured",
+  "tasks": {},
+  "usage": {
+    "candidatesTokenCount": 1508,
+    "promptTokenCount": 5179,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5179
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 6687
+  }
+}

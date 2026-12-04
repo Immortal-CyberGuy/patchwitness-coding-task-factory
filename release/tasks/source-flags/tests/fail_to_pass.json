@@ -1,0 +1,11 @@
+[
+  "test_feature.py::test_behavior[ordinary]",
+  "test_feature.py::test_behavior[env-vs-cli]",
+  "test_feature.py::test_behavior[default-vs-env]",
+  "test_feature.py::test_behavior[tie-order-0]",
+  "test_feature.py::test_behavior[tie-order-1]",
+  "test_feature.py::test_behavior[same-flag]",
+  "test_feature.py::test_behavior[env-tie]",
+  "test_feature.py::test_behavior[multiple-groups]",
+  "test_feature.py::test_behavior[help]"
+]

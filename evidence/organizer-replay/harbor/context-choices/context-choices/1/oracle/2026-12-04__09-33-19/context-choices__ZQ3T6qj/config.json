@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/context-choices"
+    },
+    "trial_name": "context-choices__ZQ3T6qj",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/context-choices/context-choices/1/oracle/2026-12-04__09-33-19",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "7a8f42c9-9f23-4913-b393-97c6f2b6bc3c"
+}

@@ -1,0 +1,15 @@
+...F.......                                                              [100%]
+=================================== FAILURES ===================================
+________________________ test_behavior[case-sensitive] _________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'complete': ['docs', 'H'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html']}, 'rule': 1}
+E   assert {'exit': 0, 'value': ['html']} == {'exit': 0, 'value': []}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': ['html']} != {'value': []}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[case-sensitive] - AssertionError: {'input': {'complete...
+1 failed, 10 passed in 0.27s

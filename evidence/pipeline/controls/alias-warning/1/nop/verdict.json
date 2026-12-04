@@ -1,0 +1,92 @@
+{
+  "valid": true,
+  "reward": 0.0,
+  "feature_pass": 0,
+  "feature_total": 6,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[old-and-new]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "AliasOption",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:65: in application\n    @click.option(\"--output\", \"--old-output\", cls=click.AliasOption,\n                                                  ^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: AliasOption"
+    },
+    "test_feature.py::test_behavior[once-or-every-use]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "AliasOption",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:65: in application\n    @click.option(\"--output\", \"--old-output\", cls=click.AliasOption,\n                                                  ^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: AliasOption"
+    },
+    "test_feature.py::test_behavior[value-is-not-option]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "AliasOption",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:65: in application\n    @click.option(\"--output\", \"--old-output\", cls=click.AliasOption,\n                                                  ^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: AliasOption"
+    },
+    "test_feature.py::test_behavior[fresh-invocation]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "AliasOption",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:65: in application\n    @click.option(\"--output\", \"--old-output\", cls=click.AliasOption,\n                                                  ^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: AliasOption"
+    },
+    "test_feature.py::test_behavior[env-and-default]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "AliasOption",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:65: in application\n    @click.option(\"--output\", \"--old-output\", cls=click.AliasOption,\n                                                  ^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: AliasOption"
+    },
+    "test_feature.py::test_behavior[mixed-spellings]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "AliasOption",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:65: in application\n    @click.option(\"--output\", \"--old-output\", cls=click.AliasOption,\n                                                  ^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: AliasOption"
+    },
+    "tests/test_options.py::test_deprecated_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_basic_functionality": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_param_squatting_help_option_name": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_option_reusing_help_flag": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_repr": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

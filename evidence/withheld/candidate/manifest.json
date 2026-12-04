@@ -1,0 +1,30 @@
+{
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "build_seconds": 1.26,
+  "created_at": "2026-12-04T09:18:58+00:00",
+  "engine": "deterministic contract compiler",
+  "finished_at": "2026-12-04T09:18:59+00:00",
+  "generation_cost_usd": 0,
+  "generator_digest": "08dd04ed71cf2549af6ff63349704fe00a70dfacd4d640eddaa34df7f3a3cd2e",
+  "harbor": "0.25.0",
+  "model_calls": 0,
+  "repository": "https://github.com/pallets/click.git",
+  "seed": 1309383147,
+  "status": "generated",
+  "tasks": [
+    {
+      "control_digests": {
+        "alternate": "ce07a6d46d3ab0adc6297242aa32ca936d1d6a8f30db2be38f3114d7968c751e",
+        "fault-a": "bbaa224215a1111d040933f27a579df0f03a2ee13bc51d60d451582ee3c0663d",
+        "fault-b": "ab1527f8c940abc12bcf03522ca5bc8fd65ddee2bf53c2ad70fe0f859ebd1230"
+      },
+      "controls_origin": "Built-in comparator and synthetic faults share the factory author. External blinded controls can be assessed separately.",
+      "family": "ordered-events",
+      "feature_count": 8,
+      "package_digest": "dcba942feebe88f833f9ce6ba829b075edd4baba30417e96043f087b09a3b8d2",
+      "policy": "Collapse adjacent identical name/value pairs in the tracked history. Preserve non-adjacent duplicates.",
+      "seed": 1309383147
+    }
+  ],
+  "upstream_screened": "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+}

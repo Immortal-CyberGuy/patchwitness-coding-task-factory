@@ -1,0 +1,5 @@
+source-flags       1 nop        reward=0.0 OK
+source-flags       1 reference  reward=1.0 OK
+source-flags       1 alternate  reward=1.0 OK
+source-flags       1 fault-a    reward=0.6666666666666666 OK
+source-flags       1 fault-b    reward=0.4444444444444444 OK

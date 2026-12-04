@@ -1,0 +1,16 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-revision-zbykw0/release/tasks/source-flags",
+        "source": "tasks"
+    },
+    "trial_name": "source-flags__rTeAEHj",
+    "trials_dir": "/var/tmp/maggi-revision-zbykw0/evidence/release-harbor/portfolio/1/nop/2026-12-04__09-31-46",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "593b727e-7665-4110-ac4d-6fd0cd217ac7"
+}

@@ -1,0 +1,27 @@
+{
+  "error": "Search text did not match exactly once in src/click/types.py",
+  "expected": "pair",
+  "family": "context-choices",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "c1b814c485fe76e5bf10e63b2c48b1f7a2c98cd6cb5e27b28d13f530fce77acb",
+  "prompt_sha256": "e18396fd368ce81554d3132a3fd7c974524e50b99dcd8e6c32813e35db403763",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "O24Sa8KCAuXQg8UPvNfG-Qo",
+  "started": "2026-12-04T07:39:38+00:00",
+  "status": "invalid_response",
+  "usage": {
+    "candidatesTokenCount": 737,
+    "promptTokenCount": 2513,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2513
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 3250
+  }
+}

@@ -1,0 +1,22 @@
+e.g. `value = "x"`) or tuple of strings if nargs > 1.
+- `"append"`: value is string (e.g. `value = "x"`) or tuple of strings if nargs > 1.
+- `"store_const"`: value is `self.const`.
+- `"append_const"`: value is `self.const`.
+- `"count"`: no value.
+
+Wait! What types of options are tracked?
+Let's check Requirement 2:
+"2. Record explicitly supplied tracked repeatable string options in their original cross-option order, including --name=value and aliases."
+
+Wait! Let's check what a "tracked repeatable string option" means:
+- Tracked: Option whose name (canonical name or opt name) is in `record_option_order`.
+Wait! How is `record_option_order` defined?
+Requirement:
+`context_settings={'record_option_order': ('add', 'remove')} on a command enables ctx.option_history, a sequence of (canonical option name, string value) pairs.`
+
+Let's check:
+If `context_settings={'record_option_order': ('add', 'remove')}`:
+`tracked_names` = `('add', 'remove')`.
+Wait! What if `record_option_order` is passed as a tuple, list, set, or iterable of strings?
+Let's normalize `tracked_names`:
+Wait, how should we determine if an `Option`

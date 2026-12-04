@@ -1,0 +1,47 @@
+{
+  "alias-warning": {
+    "changed": [
+      "environment/Dockerfile"
+    ],
+    "instruction": "e874c27fd494ce4d56cdebd8ef81be24140e574a1128ae295b2202267dafedba",
+    "old": "7d45591c7616cacc3484f497755313209d1cb7ec7fa08261201cbebab28d1702",
+    "release": "4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f",
+    "verifier_digest": "0b7a180b14ff6949d0b18f94074593b602e52bc494d6c174da0d002055f41e1a"
+  },
+  "batch-prompts": {
+    "changed": [
+      "environment/Dockerfile"
+    ],
+    "instruction": "c60ee7f32f933bbddf633babe081958c08592d6af4733cb8b8bfcd237a3c5019",
+    "old": "113d2126b4b1b226940d5181f98c337572384d3fe29a1fcea43765dda12c33f9",
+    "release": "7d35ce414b58b0981df34c0c9dc76a026b67515e0e9e73d5ac91a68c19d9a221",
+    "verifier_digest": "065d654a801e717f0f553b411fc65d29617ed5f86398803ee3bcbaf7388a8789"
+  },
+  "context-choices": {
+    "changed": [
+      "environment/Dockerfile"
+    ],
+    "instruction": "a153aac7ddb9d197ddc98e3b26ad0341df511799baf6d2a9ac8a418f4387b15d",
+    "old": "c1b814c485fe76e5bf10e63b2c48b1f7a2c98cd6cb5e27b28d13f530fce77acb",
+    "release": "ec49e7f7320df0d46c1f381aff8c7f3ee02a0575382a05b38f79b478432bef1f",
+    "verifier_digest": "d92230ca4f36680d122dcc4cd344ffbb866c35ebc27352cff1870b1b519ff69e"
+  },
+  "ordered-events": {
+    "changed": [
+      "environment/Dockerfile"
+    ],
+    "instruction": "6071a1ba20b56bcaecc4580f42ad2986632fab6362e6298f5b2c7f13e7c3cd84",
+    "old": "5b4709677973f95b78d0c11b639d398bcdb3b6bf0a5bad3722eb5c62d85943c2",
+    "release": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+    "verifier_digest": "cd60d3823d5ab3b456ee82bc42cfabdfedfb071e1e699b2431ffde7a9e97fd9e"
+  },
+  "source-flags": {
+    "changed": [
+      "environment/Dockerfile"
+    ],
+    "instruction": "e8626dd42245084a93aa41cf052e97bc3395a30a719d78e0de8b862d416050c6",
+    "old": "5207e2586f6a2b3fd72690ae4cadb42d2571e79153075ceab0c4d17e4ba20070",
+    "release": "037d228739f500adbe1add5a44268e55a1089b501033598a9ec1ba3c40b3f3cb",
+    "verifier_digest": "125392176b7265e5d2b3f063ec63bb1b543871b0e981c0b4285977f8f7b03bd7"
+  }
+}

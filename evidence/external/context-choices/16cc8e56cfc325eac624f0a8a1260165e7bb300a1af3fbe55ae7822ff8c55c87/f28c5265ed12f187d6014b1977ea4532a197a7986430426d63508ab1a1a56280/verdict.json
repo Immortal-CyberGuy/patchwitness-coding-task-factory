@@ -1,0 +1,60 @@
+{
+  "valid": true,
+  "reward": 0.8333333333333334,
+  "feature_pass": 5,
+  "feature_total": 6,
+  "regression_pass": 5,
+  "regression_total": 5,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[current-workspace]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[suggested-values-parse]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[prefix-rule]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[case-sensitive]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "raised_in_click": false,
+      "message": "{'input': {'complete': ['docs', 'H'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html']}, 'rule': 1}\nassert {'exit': 0, 'value': ['html']} == {'exit': 0, 'value': []}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': ['html']} != {'value': []}\n  Use -v to get more diff",
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'complete': ['docs', 'H'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html']}, 'rule': 1}\nE   assert {'exit': 0, 'value': ['html']} == {'exit': 0, 'value': []}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': ['html']} != {'value': []}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[context-switch]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[unknown]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_types/test_Choice.py::test_choice_get_invalid_choice_message": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_type_choice": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_choice_special_characters": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_choice_conflicting_prefix": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_command": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

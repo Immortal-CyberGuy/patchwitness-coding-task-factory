@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-04__09-14-44",
+    "jobs_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/source-flags/source-flags/1/nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/source-flags"
+        }
+    ]
+}

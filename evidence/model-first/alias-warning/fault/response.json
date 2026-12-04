@@ -1,0 +1,25 @@
+{
+  "rationale": "Rule broken: Rule 1 ('Warn once per retired spelling per invocation, even if the spelling occurs twice.'). Witness: Invoking a command with multiple occurrences of a deprecated alias (e.g. `--old-output=a --old-output=b`) emits a warning line for every occurrence rather than deduplicating warnings per retired spelling per invocation.",
+  "edits": [
+    {
+      "path": "src/click/__init__.py",
+      "before": "from .core import Option as Option",
+      "after": "from .core import AliasOption as AliasOption\nfrom .core import Option as Option"
+    },
+    {
+      "path": "src/click/core.py",
+      "before": "class Option(Parameter):",
+      "after": "class AliasOption(Option):\n    def __init__(\n        self,\n        param_decls: cabc.Sequence[str] | None = None,\n        *,\n        deprecated_aliases: cabc.Mapping[str, str] | None = None,\n        **attrs: t.Any,\n    ) -> None:\n        super().__init__(param_decls, **attrs)\n        self.deprecated_aliases: dict[str, str] = (\n            dict(deprecated_aliases) if deprecated_aliases is not None else {}\n        )\n\n    def add_to_parser(self, parser: _OptionParser, ctx: Context) -> None:\n        super().add_to_parser(parser, ctx)\n        for old_opt, pref_opt in self.deprecated_aliases.items():\n            if old_opt not in parser._long_opt:\n                target = parser._long_opt.get(pref_opt)\n                if target is None and self.opts:\n                    target = parser._long_opt.get(self.opts[0])\n                if target is not None:\n                    parser._long_opt[old_opt] = target\n            parser._deprecated_aliases[old_opt] = pref_opt\n\n\nclass Option(Parameter):"
+    },
+    {
+      "path": "src/click/parser.py",
+      "before": "        self._opt_prefixes = {\"-\", \"--\"}",
+      "after": "        self._opt_prefixes = {\"-\", \"--\"}\n        self._deprecated_aliases: dict[str, str] = {}"
+    },
+    {
+      "path": "src/click/parser.py",
+      "before": "        if opt not in self._long_opt:\n            raise NoSuchOption(opt, possibilities=self._long_opt, ctx=self.ctx)",
+      "after": "        if opt not in self._long_opt:\n            raise NoSuchOption(opt, possibilities=self._long_opt, ctx=self.ctx)\n\n        if opt in self._deprecated_aliases:\n            pref = self._deprecated_aliases[opt]\n            echo(f\"Option '{opt}' is deprecated; use '{pref}' instead.\", err=True)"
+    }
+  ]
+}

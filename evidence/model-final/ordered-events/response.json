@@ -1,0 +1,28 @@
+{
+  "rationale": "To implement `record_option_order`, we add `record_option_order` argument to `Context.__init__` and initialize `self.option_history` as a list (or `None`). During `Command.parse_args`, after parsing options using parser, if `ctx.record_option_order` is set, we iterate over `param_order` returned by `parser.parse_args(args=args)` (which contains `_Option` objects in CLI order and state order). We match option parameters against `ctx.record_option_order` (tracked option names or parameter names/canonical names). When an option in `record_option_order` is processed, we record `(canonical_name, string_value)` in `ctx.option_history` for each occurrence in CLI order.",
+  "edits": [
+    {
+      "path": "src/click/core.py",
+      "before": "        color: bool | None = None,\n        show_default: bool | None = None,\n    ) -> None:",
+      "after": "        color: bool | None = None,\n        show_default: bool | None = None,\n        record_option_order: cabc.Iterable[str] | None = None,\n    ) -> None:"
+    },
+    {
+      "path": "src/click/core.py",
+      "before": "        #: Show option default values when formatting help text.\n        self.show_default = show_default\n\n        self._close_callbacks = []",
+      "after": "        #: Show option default values when formatting help text.\n        self.show_default = show_default\n\n        self.record_option_order = tuple(record_option_order) if record_option_order is not None else None\n        self.option_history: list[tuple[str, str]] = []\n\n        self._close_callbacks = []"
+    },
+    {
+      "path": "src/click/core.py",
+      "before": "        parser = self.make_parser(ctx)\n        opts, args, param_order = parser.parse_args(args=args)\n\n        for param in iter_params_for_processing(param_order, self.get_params(ctx)):\n            _, args = param.handle_parse_result(ctx, opts, args)",
+      "after": "        parser = self.make_parser(ctx)\n        opts, args, param_order = parser.parse_args(args=args)\n\n        if ctx.record_option_order is not None:\n            ctx.option_history = []\n            param_map = {p.name: p for p in self.get_params(ctx) if p.name}\n            for opt_obj in param_order:\n                param = param_map.get(opt_obj.dest)\n                if param is not None and getattr(param, \"name\", None) in ctx.record_option_order:\n                    val = opts.get(opt_obj.dest)\n                    if isinstance(val, list):\n                        # Pop items from front corresponding to recorded occurrences\n                        pass\n            # Track occurrences by traversing param_order in order\n            val_indices = {}\n            for opt_obj in param_order:\n                param = param_map.get(opt_obj.dest)\n                if param is not None and param.name in ctx.record_option_order:\n                    val_list = opts.get(opt_obj.dest)\n                    if isinstance(val_list, list):\n                        idx = val_indices.get(opt_obj.dest, 0)\n                        if idx < len(val_list):\n                            ctx.option_history.append((param.name, str(val_list[idx])))\n                            val_indices[opt_obj.dest] = idx + 1\n                    elif val_list is not None:\n                        ctx.option_history.append((param.name, str(val_list)))\n\n        for param in iter_params_for_processing(param_order, self.get_params(ctx)):\n            _, args = param.handle_parse_result(ctx, opts, args)"
+    }
+  ],
+  "mutation": [
+    {
+      "path": "src/click/core.py",
+      "before": "                        ctx.option_history.append((param.name, str(val_list[idx])))",
+      "after": "                        if (param.name, str(val_list[idx])) not in ctx.option_history:\n                            ctx.option_history.append((param.name, str(val_list[idx])))"
+    }
+  ],
+  "fault_rationale": "The mutation skips appending duplicate (name, value) pairs to `ctx.option_history`. For public input `--add=x --add=x`, the expected output is `ctx.option_history == [('add', 'x'), ('add', 'x')]`, but the mutated code returns `[('add', 'x')]`, violating Requirement 1: 'Retain every occurrence, including adjacent identical name/value pairs.'"
+}

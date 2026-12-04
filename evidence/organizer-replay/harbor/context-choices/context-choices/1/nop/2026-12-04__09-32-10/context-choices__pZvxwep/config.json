@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/context-choices"
+    },
+    "trial_name": "context-choices__pZvxwep",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/context-choices/context-choices/1/nop/2026-12-04__09-32-10",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "4bf34649-56c8-4d0b-93a9-8a2b0068680d"
+}

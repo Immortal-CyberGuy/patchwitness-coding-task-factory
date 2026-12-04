@@ -1,0 +1,100 @@
+{
+  "valid": true,
+  "reward": 0.0,
+  "feature_pass": 0,
+  "feature_total": 8,
+  "regression_pass": 6,
+  "regression_total": 6,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[interleaved]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "test_feature.py::test_behavior[adjacent-identical]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "test_feature.py::test_behavior[nonadjacent-identical]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "test_feature.py::test_behavior[shared-input]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "test_feature.py::test_behavior[alias-and-literal]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "test_feature.py::test_behavior[environment-is-not-event]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "test_feature.py::test_behavior[fresh-history]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "test_feature.py::test_behavior[ignore-untracked]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "raised_in_click": true,
+      "message": "'Option' object has no attribute 'dest'",
+      "detail": "/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/tests/feature_fixture.py:53: in observe\n    raise result.exception\nsrc/click/testing.py:686: in invoke\n    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1587: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/core.py:1368: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1382: in parse_args\n    param = param_map.get(opt_obj.dest)\n                          ^^^^^^^^^^^^\nE   AttributeError: 'Option' object has no attribute 'dest'"
+    },
+    "tests/test_options.py::test_multiple_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_multiple_envvar": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_parser.py::test_parser_collects_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_parser.py::test_parser_default_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

@@ -1,0 +1,73 @@
+{
+  "case": "tie-order-0",
+  "engine": "native",
+  "family": "source-flags",
+  "mode": "fault-b",
+  "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "source-flags",
+    "--case",
+    "tie-order-0",
+    "--control",
+    "fault-b",
+    "--out",
+    "runs/witness-source-flags-fault-b"
+  ],
+  "requirement": "Two distinct active flags at the strongest source cause a Click usage error (exit 2) before the command callback.",
+  "rule": 1,
+  "runs": {
+    "fault-b": {
+      "matches": [
+        false
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": "table",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true
+      ],
+      "observed": [
+        {
+          "called": false,
+          "exit": 2,
+          "read": false,
+          "stderr": "Usage: report [OPTIONS]\nTry 'report --help' for help.\n\nError: Conflicting options: json, table\n",
+          "value": null,
+          "warning_names_correct": false,
+          "warning_on_stdout": false,
+          "warnings": 3
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "--json",
+        "--table"
+      ],
+      "expect": {
+        "called": false,
+        "exit": 2
+      }
+    }
+  ]
+}

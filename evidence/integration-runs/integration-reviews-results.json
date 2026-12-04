@@ -1,0 +1,50 @@
+[
+  {
+    "capture": "alias-warning/correct",
+    "capture_package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+    "expected": "correct",
+    "family": "alias-warning",
+    "receipt": "alias-warning/6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50/905b9584ce79662bd8a4dbe9b1f355b4f1464e4b93c8dca5502d9d2980c3dde7/assessment.json",
+    "regraded_after_revision": false,
+    "release_package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+    "reward": 1.0,
+    "role": "correct",
+    "status": "matched"
+  },
+  {
+    "capture": "alias-warning/fault",
+    "capture_package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+    "expected": "fault",
+    "family": "alias-warning",
+    "receipt": "alias-warning/6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50/4b203759e24930f1bbf8567280e2cbd4bcfbbd834a4524568b8077a08a535acc/assessment.json",
+    "regraded_after_revision": false,
+    "release_package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+    "reward": 0.8333333333333334,
+    "role": "fault",
+    "status": "matched"
+  },
+  {
+    "capture": "ordered-events/correct",
+    "capture_package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+    "expected": "correct",
+    "family": "ordered-events",
+    "receipt": "ordered-events/adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200/8c6e0724ccdc9a52ec8197d4a11aeacbb3f0dd330b9dccb9b7428ab12c36bdd4/assessment.json",
+    "regraded_after_revision": false,
+    "release_package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+    "reward": 1.0,
+    "role": "correct",
+    "status": "matched"
+  },
+  {
+    "capture": "ordered-events/fault",
+    "capture_package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+    "expected": "fault",
+    "family": "ordered-events",
+    "receipt": "ordered-events/adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200/0b40c6ef3a457b48e1ed02226e86921f149b4a1bab8a336084ba5f2547abe0c5/assessment.json",
+    "regraded_after_revision": false,
+    "release_package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+    "reward": 0.5,
+    "role": "fault",
+    "status": "matched"
+  }
+]

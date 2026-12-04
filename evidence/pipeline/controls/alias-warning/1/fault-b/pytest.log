@@ -1,0 +1,17 @@
+.F............                                                           [100%]
+=================================== FAILURES ===================================
+_______________________ test_behavior[once-or-every-use] _______________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--old-output=a', '--old-output=b'], 'expect': {'exit': 0, 'value': 'b', 'warning_names_correct': ...e, 'stderr': '--old-output is deprecated. Use --output.
+E     --old-output is deprecated. Use --output.
+E     ', ...}, 'rule': 1}
+E   assert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing items:
+E     {'warnings': 2} != {'warnings': 1}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[once-or-every-use] - AssertionError: {'input': {'argv'...
+1 failed, 13 passed in 15.68s

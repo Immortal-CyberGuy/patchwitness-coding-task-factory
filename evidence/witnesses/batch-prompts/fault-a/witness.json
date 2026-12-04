@@ -1,0 +1,74 @@
+{
+  "case": "inherited",
+  "engine": "native",
+  "family": "batch-prompts",
+  "mode": "fault-a",
+  "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "batch-prompts",
+    "--case",
+    "inherited",
+    "--control",
+    "fault-a",
+    "--out",
+    "runs/witness-batch-prompts-fault-a"
+  ],
+  "requirement": "An omitted policy inherits the parent's setting; an explicit child setting wins.",
+  "rule": 1,
+  "runs": {
+    "fault-a": {
+      "matches": [
+        false
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": true,
+          "stderr": "",
+          "value": "abc",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true
+      ],
+      "observed": [
+        {
+          "called": false,
+          "exit": 2,
+          "read": false,
+          "stderr": "Usage: batch child [OPTIONS]\nTry 'batch child --help' for help.\n\nError: Missing option '--name'.\n",
+          "value": null,
+          "warning_names_correct": false,
+          "warning_on_stdout": false,
+          "warnings": 3
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "child"
+      ],
+      "expect": {
+        "called": false,
+        "exit": 2,
+        "read": false
+      },
+      "stdin": "abc\n"
+    }
+  ]
+}

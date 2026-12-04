@@ -1,0 +1,31 @@
+F....F........                                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[old-and-new] __________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/alias-warning/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--output', 'item-ea49a4'], 'expect': {'exit': 0, 'value': 'item-ea49a4', 'warning_names_correct':...rved': {'called': True, 'exit': 0, 'read': False, 'stderr': '--output is deprecated. Use --output.
+E     ', ...}, 'rule': 2}
+E   assert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}
+E     
+E     Omitting 3 identical items, use -vv to show
+E     Differing items:
+E     {'warning_names_correct': False} != {'warning_names_correct': True}
+E     {'warnings': 1} != {'warnings': 0}
+E     Use -v to get more diff
+________________________ test_behavior[mixed-spellings] ________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/alias-warning/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--old-output=a', '--output=b'], 'expect': {'exit': 0, 'value': 'b', 'warning_names_correct': True...False, 'stderr': '--old-output is deprecated. Use --output.
+E     --output is deprecated. Use --output.
+E     ', ...}, 'rule': 2}
+E   assert {'exit': 0, '...': False, ...} == {'exit': 0, '...': False, ...}
+E     
+E     Omitting 3 identical items, use -vv to show
+E     Differing items:
+E     {'warning_names_correct': False} != {'warning_names_correct': True}
+E     {'warnings': 2} != {'warnings': 1}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/alias-warning/tests/test_feature.py::test_behavior[old-and-new]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/alias-warning/tests/test_feature.py::test_behavior[mixed-spellings]
+2 failed, 12 passed in 21.52s

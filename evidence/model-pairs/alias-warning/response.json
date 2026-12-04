@@ -1,0 +1,33 @@
+{
+  "rationale": "To implement `click.AliasOption` and deprecate long option aliases: 1. Define `AliasOption` subclassing `Option` in `src/click/core.py`. `AliasOption` accepts `deprecated_aliases` (a dictionary mapping old option string to preferred option string). It registers the old aliases as options on itself (or parser) so they parse normally. 2. When `_match_long_opt` in `src/click/parser.py` parses a long option, if `opt` is registered as a deprecated alias on the option object/parser, we write a warning line to stderr (`echo(..., err=True)` or `sys.stderr.write`). To ensure it warns only once per retired spelling per invocation, track warned spellings on the context/invocation state. 3. Export `AliasOption` in `src/click/__init__.py`.",
+  "edits": [
+    {
+      "path": "src/click/core.py",
+      "before": "class Option(Parameter):",
+      "after": "class AliasOption(Option):\n    def __init__(self, param_decls: cabc.Sequence[str] | None = None, show_default: bool | str | None = None, prompt: bool | str = False, confirmation_prompt: bool | str = False, prompt_required: bool = True, hide_input: bool = False, is_flag: bool | None = None, flag_value: t.Any | None = None, multiple: bool = False, count: bool = False, allow_from_autoenv: bool = True, type: t.Any | None = None, help: str | None = None, hidden: bool = False, show_choices: bool = True, show_envvar: bool = False, envvar: str | cabc.Sequence[str] | None = None, cls: type[Option] | None = None, deprecated_aliases: dict[str, str] | None = None, **attrs: t.Any) -> None:\n        self.deprecated_aliases = deprecated_aliases or {}\n        if param_decls:\n            param_decls = list(param_decls)\n            for alias in self.deprecated_aliases:\n                if alias not in param_decls:\n                    param_decls.append(alias)\n        super().__init__(param_decls, show_default=show_default, prompt=prompt, confirmation_prompt=confirmation_prompt, prompt_required=prompt_required, hide_input=hide_input, is_flag=is_flag, flag_value=flag_value, multiple=multiple, count=count, allow_from_autoenv=allow_from_autoenv, type=type, help=help, hidden=hidden, show_choices=show_choices, show_envvar=show_envvar, envvar=envvar, cls=cls, **attrs)\n\nclass Option(Parameter):"
+    },
+    {
+      "path": "src/click/parser.py",
+      "before": "    def _match_long_opt(\n        self, opt: str, explicit_value: str | None, state: _ParsingState\n    ) -> None:\n        if opt not in self._long_opt:\n            raise NoSuchOption(opt, possibilities=self._long_opt, ctx=self.ctx)",
+      "after": "    def _match_long_opt(\n        self, opt: str, explicit_value: str | None, state: _ParsingState\n    ) -> None:\n        if opt not in self._long_opt:\n            raise NoSuchOption(opt, possibilities=self._long_opt, ctx=self.ctx)\n\n        option = self._long_opt[opt]\n        obj = getattr(option, \"obj\", None)\n        aliases = getattr(obj, \"deprecated_aliases\", None)\n        if aliases and opt in aliases:\n            ctx = self.ctx\n            if ctx is not None:\n                warned = getattr(ctx, \"_warned_deprecated_aliases\", None)\n                if warned is None:\n                    warned = set()\n                    setattr(ctx, \"_warned_deprecated_aliases\", warned)\n                if opt not in warned:\n                    warned.add(opt)\n                    import sys\n                    preferred = aliases[opt]\n                    sys.stderr.write(f\"Option '{opt}' is deprecated, use '{preferred}' instead.\\n\")"
+    },
+    {
+      "path": "src/click/parser.py",
+      "before": "        option = self._long_opt[opt]\n        if option.takes_value:",
+      "after": "        if option.takes_value:"
+    },
+    {
+      "path": "src/click/__init__.py",
+      "before": "from .core import Argument as Argument",
+      "after": "from .core import AliasOption as AliasOption\nfrom .core import Argument as Argument"
+    }
+  ],
+  "mutation": [
+    {
+      "path": "src/click/parser.py",
+      "before": "if opt not in warned:",
+      "after": "if True:"
+    }
+  ],
+  "fault_rationale": "The mutation replaces `if opt not in warned:` with `if True:` in `_match_long_opt`. Consequently, repeating a retired spelling in the same invocation (e.g., `--old-output=a --old-output=b`) will output the warning line multiple times instead of warning only once per retired spelling per invocation.\n\nPublic Input:\nCommand line invocation: `--old-output=a --old-output=b` where `deprecated_aliases={'--old-output': '--output'}`.\n\nExpected output (on stderr):\nOption '--old-output' is deprecated, use '--output' instead.\n\nFaulty output (on stderr):\nOption '--old-output' is deprecated, use '--output' instead.\nOption '--old-output' is deprecated, use '--output' instead."
+}

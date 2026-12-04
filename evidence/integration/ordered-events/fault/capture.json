@@ -1,0 +1,15 @@
+{
+  "expected": "fault",
+  "family": "ordered-events",
+  "model_version": "Gemini response with Team Maggi integration repair",
+  "new_model_requests": 0,
+  "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+  "patch_digest": "0b40c6ef3a457b48e1ed02226e86921f149b4a1bab8a336084ba5f2547abe0c5",
+  "rationale": "The model's membership check drops repeated operations, including non-adjacent ones.",
+  "repair": "Replaced the model's parser-wrapper attribute dest with Parameter.name on param_order items. Reindented its supplied mutation to match the actual occurrence-recording block. Its index-based reconstruction and proposed defect were preserved.",
+  "sources": {
+    "model-final/ordered-events/response.json": "3193d427c8fab0459b01b27d53092dd978890c369db2512e9666314b04439690"
+  },
+  "status": "captured",
+  "unmodified_model_output": false
+}

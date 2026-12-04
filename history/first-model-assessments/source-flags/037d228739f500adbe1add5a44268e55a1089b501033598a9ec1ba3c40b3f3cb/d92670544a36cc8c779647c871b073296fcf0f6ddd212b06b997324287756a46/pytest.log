@@ -1,0 +1,37 @@
+...FF.F..........                                                        [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[tie-order-0] __________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'called': True} != {'called': False}
+E     {'exit': 0} != {'exit': 2}
+E     Use -v to get more diff
+__________________________ test_behavior[tie-order-1] __________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'called': True} != {'called': False}
+E     {'exit': 0} != {'exit': 2}
+E     Use -v to get more diff
+____________________________ test_behavior[env-tie] ____________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'called': True} != {'called': False}
+E     {'exit': 0} != {'exit': 2}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[tie-order-0] - AssertionError: {'input': {'argv': ['--...
+FAILED ::test_behavior[tie-order-1] - AssertionError: {'input': {'argv': ['--...
+FAILED ::test_behavior[env-tie] - AssertionError: {'input': {'argv': [], 'env...
+3 failed, 14 passed in 1.83s

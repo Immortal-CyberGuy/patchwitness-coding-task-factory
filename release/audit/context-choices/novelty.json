@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "anchor": "_normalized_mapping",
+    "anchor_line": 388,
+    "found_existing_public_symbol": false,
+    "nearest_file": "src/click/types.py",
+    "public_symbol_checked": "ContextChoice",
+    "revision": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+  },
+  "demand": "https://github.com/pallets/click/issues/928",
+  "limit": "Source/API screen plus documented behavior comparison. Executable baseline evidence is recorded by verify.",
+  "neighbor_analysis": "Choice materializes an iterable on construction. The requested provider links conversion and completion to the current context.",
+  "upstream": {
+    "anchor": "_normalized_mapping",
+    "anchor_line": 370,
+    "found_existing_public_symbol": false,
+    "nearest_file": "src/click/types.py",
+    "public_symbol_checked": "ContextChoice",
+    "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+  }
+}

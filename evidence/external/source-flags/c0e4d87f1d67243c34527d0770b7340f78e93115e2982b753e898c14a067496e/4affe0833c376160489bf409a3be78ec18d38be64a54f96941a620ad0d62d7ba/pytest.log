@@ -1,0 +1,41 @@
+.........FF..FFFF                                                        [100%]
+=================================== FAILURES ===================================
+____________________________ test_aliases_for_flags ____________________________
+tests/test_options.py:1271: in test_aliases_for_flags
+    assert result.output == "True\n"
+E   AssertionError: assert '' == 'True\n'
+E     
+E     - True
+________________________________ test_prefixes _________________________________
+tests/test_options.py:29: in test_prefixes
+    assert not result.exception
+E   assert not AttributeError("'Command' object has no attribute 'main'")
+E    +  where AttributeError("'Command' object has no attribute 'main'") = <Result AttributeError("'Command' object has no attribute 'main'")>.exception
+____________________________ test_flag_default_map _____________________________
+tests/test_defaults.py:123: in test_flag_default_map
+    assert "False" in result.output
+E   assert 'False' in ''
+E    +  where '' = <Result AttributeError("'Group' object has no attribute 'main'")>.output
+__________________________ test_multiple_flag_default __________________________
+tests/test_defaults.py:104: in test_multiple_flag_default
+    assert result.return_value == ((), (), ())
+E   assert None == ((), (), ())
+E    +  where None = <Result AttributeError("'Command' object has no attribute 'main'")>.return_value
+_________________ test_parameter_source_during_eager_callback __________________
+tests/test_defaults.py:334: in test_parameter_source_during_eager_callback
+    assert not result.exception
+E   assert not AttributeError("'Command' object has no attribute 'main'")
+E    +  where AttributeError("'Command' object has no attribute 'main'") = <Result AttributeError("'Command' object has no attribute 'main'")>.exception
+____________________________ test_multiple_defaults ____________________________
+tests/test_defaults.py:59: in test_multiple_defaults
+    assert not result.exception
+E   assert not AttributeError("'Command' object has no attribute 'main'")
+E    +  where AttributeError("'Command' object has no attribute 'main'") = <Result AttributeError("'Command' object has no attribute 'main'")>.exception
+=========================== short test summary info ============================
+FAILED tests/test_options.py::test_aliases_for_flags - AssertionError: assert...
+FAILED tests/test_options.py::test_prefixes - assert not AttributeError("'Com...
+FAILED tests/test_defaults.py::test_flag_default_map - assert 'False' in ''
+FAILED tests/test_defaults.py::test_multiple_flag_default - assert None == ((...
+FAILED tests/test_defaults.py::test_parameter_source_during_eager_callback - ...
+FAILED tests/test_defaults.py::test_multiple_defaults - assert not AttributeE...
+6 failed, 11 passed in 1.51s

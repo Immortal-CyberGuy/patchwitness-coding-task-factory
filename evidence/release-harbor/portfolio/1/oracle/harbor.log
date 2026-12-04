@@ -1,0 +1,30 @@
+Agent 'oracle' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'oracle' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'oracle' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'oracle' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'oracle' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+  5/5 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:03:11 0:00:00
+tasks • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      5 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     5 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 3m 12s
+Results written to 
+/var/tmp/maggi-revision-zbykw0/evidence/release-harbor/portfolio/1/oracle/2026-1
+2-04__09-34-26/result.json
+Inspect results by running `harbor view 
+/var/tmp/maggi-revision-zbykw0/evidence/release-harbor/portfolio/1/oracle`
+Share results by running `harbor upload 
+/var/tmp/maggi-revision-zbykw0/evidence/release-harbor/portfolio/1/oracle/2026-1
+2-04__09-34-26`
+

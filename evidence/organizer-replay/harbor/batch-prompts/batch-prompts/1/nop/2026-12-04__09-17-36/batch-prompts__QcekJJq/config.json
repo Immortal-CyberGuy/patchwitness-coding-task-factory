@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/batch-prompts"
+    },
+    "trial_name": "batch-prompts__QcekJJq",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/batch-prompts/batch-prompts/1/nop/2026-12-04__09-17-36",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "146ceb3a-517e-4104-86d4-09a6534c2c4b"
+}

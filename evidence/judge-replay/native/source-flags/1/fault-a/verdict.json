@@ -1,0 +1,89 @@
+{
+  "valid": true,
+  "reward": 0.6666666666666666,
+  "feature_pass": 6,
+  "feature_total": 9,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[ordinary]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table'], 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'table'}}, 'observed': {'c...\"Usage: report [OPTIONS]\n  Try 'report --help' for help.\n  \n  Error: Conflicting options: json, table\n  \", ...}, 'rule': 2}\nassert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'table'}\n  \n  Differing items:\n  {'value': None} != {'value': 'table'}\n  {'exit': 2} != {'exit': 0}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table'], 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'table'}}, 'observed': {'c...\"Usage: report [OPTIONS]\nE     Try 'report --help' for help.\nE     \nE     Error: Conflicting options: json, table\nE     \", ...}, 'rule': 2}\nE   assert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'table'}\nE     \nE     Differing items:\nE     {'value': None} != {'value': 'table'}\nE     {'exit': 2} != {'exit': 0}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'...\"Usage: report [OPTIONS]\n  Try 'report --help' for help.\n  \n  Error: Conflicting options: json, table\n  \", ...}, 'rule': 2}\nassert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'json'}\n  \n  Differing items:\n  {'value': None} != {'value': 'json'}\n  {'exit': 2} != {'exit': 0}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'...\"Usage: report [OPTIONS]\nE     Try 'report --help' for help.\nE     \nE     Error: Conflicting options: json, table\nE     \", ...}, 'rule': 2}\nE   assert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'json'}\nE     \nE     Differing items:\nE     {'value': None} != {'value': 'json'}\nE     {'exit': 2} != {'exit': 0}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'val...\"Usage: report [OPTIONS]\n  Try 'report --help' for help.\n  \n  Error: Conflicting options: json, table\n  \", ...}, 'rule': 4}\nassert {'exit': 2, 'value': None} == {'exit': 0, '... 'table+loud'}\n  \n  Differing items:\n  {'value': None} != {'value': 'table+loud'}\n  {'exit': 2} != {'exit': 0}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'val...\"Usage: report [OPTIONS]\nE     Try 'report --help' for help.\nE     \nE     Error: Conflicting options: json, table\nE     \", ...}, 'rule': 4}\nE   assert {'exit': 2, 'value': None} == {'exit': 0, '... 'table+loud'}\nE     \nE     Differing items:\nE     {'value': None} != {'value': 'table+loud'}\nE     {'exit': 2} != {'exit': 0}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

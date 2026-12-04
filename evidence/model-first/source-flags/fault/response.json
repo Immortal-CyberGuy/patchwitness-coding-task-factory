@@ -1,0 +1,15 @@
+{
+  "rationale": "Broken Rule: Rule 2 ('Use Click's parameter source priority: command line, environment, default map, then declared defaults.'). Witness: Given exclusive_groups=[('json', 'table')], when '--json' is passed on the command line (ParameterSource.COMMANDLINE) and 'TABLE=1' is set in the environment (ParameterSource.ENVIRONMENT), max(active_by_source.keys()) evaluates 3 (ENVIRONMENT) as greater than 2 (COMMANDLINE) because Click's ParameterSource IntEnum orders values from most explicit (PROMPT=1, COMMANDLINE=2) to least explicit (DEFAULT=5). Consequently, 'table' is incorrectly chosen as the winning flag over 'json'.",
+  "edits": [
+    {
+      "path": "src/click/__init__.py",
+      "before": "from .core import Command as Command",
+      "after": "from .core import Command as Command\nfrom .core import SourceAwareCommand as SourceAwareCommand"
+    },
+    {
+      "path": "src/click/core.py",
+      "before": "        ctx.args = args\n        ctx._opt_prefixes.update(parser._opt_prefixes)\n        return args",
+      "after": "        ctx.args = args\n        ctx._opt_prefixes.update(parser._opt_prefixes)\n        return args\n\n\nclass SourceAwareCommand(Command):\n    \"\"\"A Command subclass that resolves exclusive option groups based on parameter sources.\"\"\"\n\n    def __init__(\n        self,\n        name: str | None = None,\n        exclusive_groups: t.Sequence[t.Sequence[str]] | None = None,\n        **kwargs: t.Any,\n    ) -> None:\n        super().__init__(name, **kwargs)\n        self.exclusive_groups: t.Sequence[t.Sequence[str]] = exclusive_groups or []\n\n    def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n        args = super().parse_args(ctx, args)\n        for group in self.exclusive_groups:\n            active_by_source: dict[ParameterSource, list[str]] = {}\n            for name in group:\n                if name in ctx.params and bool(ctx.params[name]):\n                    source = ctx.get_parameter_source(name) or ParameterSource.DEFAULT\n                    active_by_source.setdefault(source, []).append(name)\n\n            if not active_by_source:\n                continue\n\n            strongest_source = max(active_by_source.keys())\n            active_flags = active_by_source[strongest_source]\n\n            if len(active_flags) > 1:\n                names_str = \", \".join(f\"'{name}'\" for name in sorted(active_flags))\n                raise UsageError(f\"Mutually exclusive flags provided: {names_str}\", ctx=ctx)\n\n            winning_flag = active_flags[0]\n            for name in group:\n                if name != winning_flag:\n                    ctx.params[name] = False\n\n        return args"
+    }
+  ]
+}

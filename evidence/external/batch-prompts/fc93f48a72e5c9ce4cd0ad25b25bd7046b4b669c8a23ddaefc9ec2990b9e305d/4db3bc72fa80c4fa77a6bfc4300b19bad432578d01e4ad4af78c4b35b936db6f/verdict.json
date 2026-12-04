@@ -1,0 +1,80 @@
+{
+  "valid": true,
+  "reward": 0.875,
+  "feature_pass": 7,
+  "feature_total": 8,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[explicit]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[required-no-input]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[inherited]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "raised_in_click": false,
+      "message": "{'input': {'argv': ['child'], 'expect': {'called': False, 'exit': 2, 'read': False}, 'stdin': 'abc\n  '}, 'observed': {'called': True, 'exit': 0, 'read': True, 'stderr': '', ...}, 'rule': 1}\nassert {'called': Tr... 'read': True} == {'called': Fa...'read': False}\n  \n  Differing items:\n  {'exit': 0} != {'exit': 2}\n  {'called': True} != {'called': False}\n  {'read': True} != {'read': False}\n  Use -v to get more diff",
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['child'], 'expect': {'called': False, 'exit': 2, 'read': False}, 'stdin': 'abc\nE     '}, 'observed': {'called': True, 'exit': 0, 'read': True, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': Tr... 'read': True} == {'called': Fa...'read': False}\nE     \nE     Differing items:\nE     {'exit': 0} != {'exit': 2}\nE     {'called': True} != {'called': False}\nE     {'read': True} != {'read': False}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[default-no-input]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[independent-context]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[explicit-child-override]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[manual-prompt]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_choices_list_in_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_progressbar_strip_regression": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_progressbar_length_hint": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_progressbar_no_tty": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_callback_validates_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

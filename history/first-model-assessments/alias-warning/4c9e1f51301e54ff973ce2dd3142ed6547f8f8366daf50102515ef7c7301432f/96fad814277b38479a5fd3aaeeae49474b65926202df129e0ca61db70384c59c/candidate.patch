@@ -1,0 +1,56 @@
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -7,6 +7,7 @@
+ 
+ from __future__ import annotations
+ 
++from .core import AliasOption as AliasOption
+ from .core import Argument as Argument
+ from .core import Command as Command
+ from .core import CommandCollection as CommandCollection
+diff --git a/src/click/core.py b/src/click/core.py
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2888,6 +2888,16 @@
+         return self.type.shell_complete(ctx, self, incomplete)
+ 
+ 
++class AliasOption(Option):
++    def __init__(self, param_decls: cabc.Sequence[str] | None = None, show_default: bool | str | None = None, prompt: bool | str = False, confirmation_prompt: bool | str = False, prompt_required: bool = True, hide_input: bool = False, is_flag: bool | None = None, flag_value: t.Any | None = None, multiple: bool = False, count: bool = False, allow_from_autoenv: bool = True, type: t.Any | None = None, help: str | None = None, hidden: bool = False, show_choices: bool = True, show_envvar: bool = False, envvar: str | cabc.Sequence[str] | None = None, cls: type[Option] | None = None, deprecated_aliases: dict[str, str] | None = None, **attrs: t.Any) -> None:
++        self.deprecated_aliases = deprecated_aliases or {}
++        if param_decls:
++            param_decls = list(param_decls)
++            for alias in self.deprecated_aliases:
++                if alias not in param_decls:
++                    param_decls.append(alias)
++        super().__init__(param_decls, show_default=show_default, prompt=prompt, confirmation_prompt=confirmation_prompt, prompt_required=prompt_required, hide_input=hide_input, is_flag=is_flag, flag_value=flag_value, multiple=multiple, count=count, allow_from_autoenv=allow_from_autoenv, type=type, help=help, hidden=hidden, show_choices=show_choices, show_envvar=show_envvar, envvar=envvar, cls=cls, **attrs)
++
+ class Option(Parameter):
+     """Options are usually optional values on the command line and
+     have some extra features that arguments don't have.
+diff --git a/src/click/parser.py b/src/click/parser.py
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -367,6 +367,21 @@
+             raise NoSuchOption(opt, possibilities=self._long_opt, ctx=self.ctx)
+ 
+         option = self._long_opt[opt]
++        obj = getattr(option, "obj", None)
++        aliases = getattr(obj, "deprecated_aliases", None)
++        if aliases and opt in aliases:
++            ctx = self.ctx
++            if ctx is not None:
++                warned = getattr(ctx, "_warned_deprecated_aliases", None)
++                if warned is None:
++                    warned = set()
++                    setattr(ctx, "_warned_deprecated_aliases", warned)
++                if True:
++                    warned.add(opt)
++                    import sys
++                    preferred = aliases[opt]
++                    sys.stderr.write(f"Option '{opt}' is deprecated, use '{preferred}' instead.\n")
++
+         if option.takes_value:
+             # At this point it's safe to modify rargs by injecting the
+             # explicit value, because no exception is raised in this

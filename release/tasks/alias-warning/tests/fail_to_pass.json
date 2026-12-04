@@ -1,0 +1,8 @@
+[
+  "test_feature.py::test_behavior[old-and-new]",
+  "test_feature.py::test_behavior[once-or-every-use]",
+  "test_feature.py::test_behavior[value-is-not-option]",
+  "test_feature.py::test_behavior[fresh-invocation]",
+  "test_feature.py::test_behavior[env-and-default]",
+  "test_feature.py::test_behavior[mixed-spellings]"
+]

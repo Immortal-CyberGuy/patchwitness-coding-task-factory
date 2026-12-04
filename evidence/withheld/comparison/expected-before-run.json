@@ -1,0 +1,42 @@
+[
+  {
+    "argv": [
+      "--add=x",
+      "--add=x",
+      "--remove=x"
+    ],
+    "expected": [
+      [
+        "add",
+        "x"
+      ],
+      [
+        "add",
+        "x"
+      ],
+      [
+        "remove",
+        "x"
+      ]
+    ],
+    "package": "release"
+  },
+  {
+    "argv": [
+      "--add=x",
+      "--add=x",
+      "--remove=x"
+    ],
+    "expected": [
+      [
+        "add",
+        "x"
+      ],
+      [
+        "remove",
+        "x"
+      ]
+    ],
+    "package": "candidate"
+  }
+]

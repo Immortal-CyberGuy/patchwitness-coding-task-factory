@@ -1,0 +1,2 @@
+# Keep raw run logs and capture receipts byte-identical across checkouts.
+** -text

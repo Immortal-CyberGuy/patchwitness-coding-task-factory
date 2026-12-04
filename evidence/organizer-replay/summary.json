@@ -1,0 +1,131 @@
+{
+  "baseline": {
+    "errors": 0,
+    "failed": 0,
+    "passed": 2434,
+    "skipped": 24,
+    "xfail": 1
+  },
+  "factory_tests": {
+    "errors": 0,
+    "failed": 0,
+    "passed": 14,
+    "skipped": 0,
+    "xfail": 0
+  },
+  "gates": {
+    "cold-build": 0,
+    "dependency-check": 0,
+    "factory": 0,
+    "harbor-alias-warning": 0,
+    "harbor-batch-prompts": 0,
+    "harbor-context-choices": 0,
+    "harbor-ordered-events": 0,
+    "harbor-source-flags": 0,
+    "harbor-version": 0,
+    "isolation": 0,
+    "setup-dependencies": 0,
+    "setup-venv": 0,
+    "suite-alias-warning": 0,
+    "suite-batch-prompts": 0,
+    "suite-context-choices": 0,
+    "suite-ordered-events": 0,
+    "suite-source-flags": 0
+  },
+  "meaning_of_tests": "Default pytest configuration of Click 8.5.1 on Linux. Optional stress and other host configurations are outside this run.",
+  "post_run_changes_to_input_files": [
+    "scripts/recheck-release.sh"
+  ],
+  "regression_entries": 35,
+  "status": "passed",
+  "submitted_input_files": 145,
+  "tasks": [
+    {
+      "digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+      "family": "source-flags",
+      "features": 9,
+      "full_reference_suite": {
+        "errors": 0,
+        "failed": 0,
+        "passed": 2434,
+        "skipped": 24,
+        "xfail": 1
+      },
+      "official": {
+        "nop": 0,
+        "oracle": 1
+      },
+      "regressions": 8
+    },
+    {
+      "digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+      "family": "alias-warning",
+      "features": 6,
+      "full_reference_suite": {
+        "errors": 0,
+        "failed": 0,
+        "passed": 2434,
+        "skipped": 24,
+        "xfail": 1
+      },
+      "official": {
+        "nop": 0,
+        "oracle": 1
+      },
+      "regressions": 8
+    },
+    {
+      "digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+      "family": "ordered-events",
+      "features": 8,
+      "full_reference_suite": {
+        "errors": 0,
+        "failed": 0,
+        "passed": 2434,
+        "skipped": 24,
+        "xfail": 1
+      },
+      "official": {
+        "nop": 0,
+        "oracle": 1
+      },
+      "regressions": 6
+    },
+    {
+      "digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+      "family": "batch-prompts",
+      "features": 8,
+      "full_reference_suite": {
+        "errors": 0,
+        "failed": 0,
+        "passed": 2434,
+        "skipped": 24,
+        "xfail": 1
+      },
+      "official": {
+        "nop": 0,
+        "oracle": 1
+      },
+      "regressions": 8
+    },
+    {
+      "digest": "16cc8e56cfc325eac624f0a8a1260165e7bb300a1af3fbe55ae7822ff8c55c87",
+      "family": "context-choices",
+      "features": 6,
+      "full_reference_suite": {
+        "errors": 0,
+        "failed": 0,
+        "passed": 2434,
+        "skipped": 24,
+        "xfail": 1
+      },
+      "official": {
+        "nop": 0,
+        "oracle": 1
+      },
+      "regressions": 5
+    }
+  ],
+  "tested_input_zip_sha256": "dca804b9a17339c37cfb07fe7d5f40e001b59e36f5fac86a0b7df8757d03f419",
+  "total_feature_cases": 37
+}

@@ -1,0 +1,14 @@
+{
+  "comparison": "passed",
+  "controls": "passed",
+  "drawn_at": "2026-12-04T09:18:57+00:00",
+  "elapsed_seconds": 757.719,
+  "engine": "docker",
+  "family": "ordered-events",
+  "generation_seconds": 2.447,
+  "generator_digest": "08dd04ed71cf2549af6ff63349704fe00a70dfacd4d640eddaa34df7f3a3cd2e",
+  "package_digest": "dcba942feebe88f833f9ce6ba829b075edd4baba30417e96043f087b09a3b8d2",
+  "seed": 1309383147,
+  "source": "OS random draw from odd seeds after generator commitment",
+  "status": "passed"
+}

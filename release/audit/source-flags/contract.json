@@ -1,0 +1,32 @@
+{
+  "anchor": "iter_params_for_processing",
+  "api": "click.SourceAwareCommand, a click.Command subclass accepting exclusive_groups (a sequence of groups of registered boolean option names). Pass it as cls= in click.command.",
+  "contract_version": 1,
+  "demand": "https://github.com/pallets/click/issues/2342",
+  "example_value": "item-269753",
+  "family": "source-flags",
+  "key": "source-flags",
+  "policies": [
+    "Two distinct active flags at the strongest source cause a Click usage error (exit 2) before the command callback.",
+    "On a tie at the strongest source, retain the first active name in the declared group and suppress the others."
+  ],
+  "regressions": [
+    "test_options.py",
+    "test_defaults.py"
+  ],
+  "requirements": [
+    "Use Click's parameter source priority: command line, environment, default map, then declared defaults.",
+    "Keep only the winning flag true. With no active group member, preserve the ordinary defaults. Unrelated flags retain their values.",
+    "Repetition of one flag counts as one active choice. Resolve each group independently. Help must still exit successfully."
+  ],
+  "rules": [
+    "Two distinct active flags at the strongest source cause a Click usage error (exit 2) before the command callback.",
+    "Use Click's parameter source priority: command line, environment, default map, then declared defaults.",
+    "Keep only the winning flag true. With no active group member, preserve the ordinary defaults. Unrelated flags retain their values.",
+    "Repetition of one flag counts as one active choice. Resolve each group independently. Help must still exit successfully."
+  ],
+  "seed": 0,
+  "source": "core.py",
+  "title": "Resolve exclusive flags by input source",
+  "variant": 0
+}

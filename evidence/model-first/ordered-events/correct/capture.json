@@ -1,0 +1,27 @@
+{
+  "error": "Expecting value: line 1 column 1 (char 0)",
+  "expected": "correct",
+  "family": "ordered-events",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "5b4709677973f95b78d0c11b639d398bcdb3b6bf0a5bad3722eb5c62d85943c2",
+  "prompt_sha256": "3a0eb72eb4cbfaa1daa8bc43b6f663c35e3c18e552d77336d52e8bb55e94fded",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "AG0Sa5y5D9Lt694Pg7rX-Qs",
+  "started": "2026-12-04T07:34:24+00:00",
+  "status": "invalid_response",
+  "usage": {
+    "candidatesTokenCount": 327,
+    "promptTokenCount": 3911,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3911
+      }
+    ],
+    "serviceTier": "standard",
+    "thoughtsTokenCount": 7861,
+    "totalTokenCount": 12099
+  }
+}

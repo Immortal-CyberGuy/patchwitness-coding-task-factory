@@ -1,0 +1,7 @@
+[
+  "tests/test_types/test_Choice.py::test_choice_get_invalid_choice_message",
+  "tests/test_shell_completion.py::test_type_choice",
+  "tests/test_shell_completion.py::test_choice_special_characters",
+  "tests/test_shell_completion.py::test_choice_conflicting_prefix",
+  "tests/test_shell_completion.py::test_command"
+]

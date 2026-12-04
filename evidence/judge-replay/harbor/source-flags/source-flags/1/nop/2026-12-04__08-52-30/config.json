@@ -1,0 +1,17 @@
+{
+    "jobs_dir": "/var/tmp/maggi-judge-9V4S5o/results/harbor/source-flags/source-flags/1/nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags"
+        }
+    ]
+}

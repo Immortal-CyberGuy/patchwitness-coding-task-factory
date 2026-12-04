@@ -1,0 +1,102 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 931B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-bookworm@sha256:5f0cc9bc924d72614831d2b1575de5d7c4114609a0d42ca60dfc2f0abca10dd6
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [1/6] FROM docker.io/library/python:3.12-bookworm@sha256:5f0cc9bc924d72614831d2b1575de5d7c4114609a0d42ca60dfc2f0abca10dd6
+#4 DONE 0.0s
+
+#5 [2/6] WORKDIR /app
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 1.66MB 0.2s done
+#6 DONE 0.2s
+
+#7 [3/6] COPY click.pack /tmp/click.pack
+#7 DONE 0.2s
+
+#8 [4/6] RUN git init -q && git index-pack --stdin < /tmp/click.pack && echo cf19179e8e2fd54c601378cec9e0d21bb12b6fb1 > .git/shallow && git checkout -q --detach cf19179e8e2fd54c601378cec9e0d21bb12b6fb1 && rm /tmp/click.pack
+#8 1.114 pack	a94a17755162348871cb1b6e60b454e9910d3c5b
+#8 DONE 1.4s
+
+#9 [5/6] RUN python -m pip install --no-cache-dir pytest==9.0.2 iniconfig==2.3.0 packaging==26.0 pluggy==1.6.0 pygments==2.20.0 flit_core==3.12.0 && python -m pip install --no-build-isolation --no-deps -e .
+#9 11.58 Collecting pytest==9.0.2
+#9 12.02   Downloading pytest-9.0.2-py3-none-any.whl.metadata (7.6 kB)
+#9 12.08 Collecting iniconfig==2.3.0
+#9 12.11   Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+#9 12.24 Collecting packaging==26.0
+#9 12.25   Downloading packaging-26.0-py3-none-any.whl.metadata (3.3 kB)
+#9 12.32 Collecting pluggy==1.6.0
+#9 12.34   Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+#9 12.45 Collecting pygments==2.20.0
+#9 12.45   Downloading pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+#9 12.52 Collecting flit_core==3.12.0
+#9 12.55   Downloading flit_core-3.12.0-py3-none-any.whl.metadata (888 bytes)
+#9 12.65 Downloading pytest-9.0.2-py3-none-any.whl (374 kB)
+#9 12.75 Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+#9 12.76 Downloading packaging-26.0-py3-none-any.whl (74 kB)
+#9 12.80 Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+#9 12.82 Downloading pygments-2.20.0-py3-none-any.whl (1.2 MB)
+#9 13.05    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 5.7 MB/s eta 0:00:00
+#9 13.07 Downloading flit_core-3.12.0-py3-none-any.whl (45 kB)
+#9 13.24 Installing collected packages: pygments, pluggy, packaging, iniconfig, flit_core, pytest
+#9 18.87 Successfully installed flit_core-3.12.0 iniconfig-2.3.0 packaging-26.0 pluggy-1.6.0 pygments-2.20.0 pytest-9.0.2
+#9 18.87 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 25.43 Obtaining file:///app
+#9 25.47   Checking if build backend supports build_editable: started
+#9 26.71   Checking if build backend supports build_editable: finished with status 'done'
+#9 26.71   Preparing editable metadata (pyproject.toml): started
+#9 29.79   Preparing editable metadata (pyproject.toml): finished with status 'done'
+#9 29.81 Building wheels for collected packages: click
+#9 29.82   Building editable for click (pyproject.toml): started
+#9 33.80   Building editable for click (pyproject.toml): finished with status 'done'
+#9 33.80   Created wheel for click: filename=click-8.5.1-py3-none-any.whl size=3068 sha256=9a7d5e16af384768021adc942a77377d05aa810ad93b782f28a09b047316d6a3
+#9 33.80   Stored in directory: /tmp/pip-ephem-wheel-cache-48iey6nv/wheels/54/1b/b7/aa63e25c8f14f4f2ae7b04e6097bdecb770e455c5c1ee0a600
+#9 33.83 Successfully built click
+#9 33.84 Installing collected packages: click
+#9 33.89 Successfully installed click-8.5.1
+#9 33.89 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 DONE 34.6s
+
+#10 [6/6] RUN sed -i 's|http://deb.debian.org|https://deb.debian.org|g' /etc/apt/sources.list.d/debian.sources && apt-get update && apt-get install -y --no-install-recommends less=590-2.1~deb12u2 && rm -rf /var/lib/apt/lists/*
+#10 2.459 Get:1 https://deb.debian.org/debian bookworm InRelease [151 kB]
+#10 2.552 Get:2 https://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#10 2.565 Get:3 https://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#10 2.996 Get:4 https://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#10 4.262 Get:5 https://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#10 4.263 Get:6 https://deb.debian.org/debian-security bookworm-security/main amd64 Packages [386 kB]
+#10 8.991 Fetched 9425 kB in 7s (1363 kB/s)
+#10 8.991 Reading package lists...
+#10 11.82 Reading package lists...
+#10 13.86 Building dependency tree...
+#10 14.60 Reading state information...
+#10 15.45 The following NEW packages will be installed:
+#10 15.45   less
+#10 15.60 0 upgraded, 1 newly installed, 0 to remove and 32 not upgraded.
+#10 15.60 Need to get 132 kB of archives.
+#10 15.60 After this operation, 321 kB of additional disk space will be used.
+#10 15.60 Get:1 https://deb.debian.org/debian bookworm/main amd64 less amd64 590-2.1~deb12u2 [132 kB]
+#10 16.34 debconf: delaying package configuration, since apt-utils is not installed
+#10 16.46 Fetched 132 kB in 0s (889 kB/s)
+#10 16.61 Selecting previously unselected package less.
+#10 16.61 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 23975 files and directories currently installed.)
+#10 16.87 Preparing to unpack .../less_590-2.1~deb12u2_amd64.deb ...
+#10 16.88 Unpacking less (590-2.1~deb12u2) ...
+#10 17.25 Setting up less (590-2.1~deb12u2) ...
+#10 DONE 17.6s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.9s done
+#11 writing image sha256:b2c0dade7cea356b00ddecf511321a60b80226702d335a9a26db1e9fb0feb8bd done
+#11 naming to docker.io/library/maggi-audit:maggi-direct-XPkHTb 0.0s done
+#11 DONE 1.0s

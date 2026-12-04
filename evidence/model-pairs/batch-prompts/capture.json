@@ -1,0 +1,26 @@
+{
+  "expected": "pair",
+  "family": "batch-prompts",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "113d2126b4b1b226940d5181f98c337572384d3fe29a1fcea43765dda12c33f9",
+  "prompt_sha256": "1042151b8d2076479ef41fe824dc5756b527d8f858d215c2e0d75355b99ca9cf",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "FG4Sa5ndE6ei694P8O64yAg",
+  "started": "2026-12-04T07:39:00+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 1309,
+    "promptTokenCount": 5779,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5779
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 7088
+  }
+}

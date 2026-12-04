@@ -1,0 +1,28 @@
+diff --git a/src/click/core.py b/src/click/core.py
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -360,9 +360,11 @@
+         token_normalize_func: t.Callable[[str], str] | None = None,
+         color: bool | None = None,
+         show_default: bool | None = None,
++        allow_option_prompts: bool | None = None,
+     ) -> None:
+         #: the parent context or `None` if none exists.
+         self.parent = parent
++        self.allow_option_prompts = (parent.allow_option_prompts if parent else True) if allow_option_prompts is None else allow_option_prompts
+         #: the :class:`Command` for this context.
+         self.command = command
+         #: the descriptive information name
+@@ -3509,6 +3511,12 @@
+         user until a valid value exists and then returns the processed
+         value as result.
+         """
++        if not ctx.allow_option_prompts:
++            default = self.get_default(ctx)
++            if self.required and (default is UNSET or default is None):
++                raise MissingParameter(ctx=ctx, param=self)
++            return default
++
+         assert self.prompt is not None
+ 
+         # Calculate the default before prompting anything to lock in the value before

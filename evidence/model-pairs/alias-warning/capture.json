@@ -1,0 +1,26 @@
+{
+  "expected": "pair",
+  "family": "alias-warning",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "7d45591c7616cacc3484f497755313209d1cb7ec7fa08261201cbebab28d1702",
+  "prompt_sha256": "20f5d59a68b0a0ac73a65703c9a526eb7627cdfb037c4f28301258549060f157",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "1m0Sa-PACp6F3LUPhLa-wQc",
+  "started": "2026-12-04T07:37:58+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 1370,
+    "promptTokenCount": 2789,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2789
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 4159
+  }
+}

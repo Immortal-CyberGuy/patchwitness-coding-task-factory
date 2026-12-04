@@ -1,0 +1,26 @@
+F.F...........                                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[interleaved] __________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--add=item-6e8158', '--remove=item-6e8158', '--add=item-6e8158'], 'env': {}, 'expect': {'exit': 0...]], 'remove': ['item-6e8158']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}
+E   assert {'exit': 0, '...tem-6e8158']}} == {'exit': 0, '...tem-6e8158']}}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': {'add': ['item-6e8158', 'item-6e8158'], 'events': [['add', 'item-6e8158'], ['remove', 'item-6e8158']], 'remove': ['item-6e8158']}} != {'value': {'add': ['item-6e8158', 'item-6e8158'], 'events': [['add', 'item-6e8158'], ['remove', 'item-6e8158'], ['add', 'item-6e8158']], 'remove': ['item-6e8158']}}
+E     Use -v to get more diff
+_____________________ test_behavior[nonadjacent-identical] _____________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--remove=item-6e8158', '--add=item-6e8158', '--remove=item-6e8158'], 'env': {}, 'expect': {'exit'...'item-6e8158', 'item-6e8158']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'exit': 0, '...tem-6e8158']}} == {'exit': 0, '...tem-6e8158']}}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': {'add': ['item-6e8158'], 'events': [['add', 'item-6e8158'], ['remove', 'item-6e8158']], 'remove': ['item-6e8158', 'item-6e8158']}} != {'value': {'add': ['item-6e8158'], 'events': [['remove', 'item-6e8158'], ['add', 'item-6e8158'], ['remove', 'item-6e8158']], 'remove': ['item-6e8158', 'item-6e8158']}}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[interleaved] - AssertionError: {'input': {'argv': ['--...
+FAILED ::test_behavior[nonadjacent-identical] - AssertionError: {'input': {'a...
+2 failed, 12 passed in 2.41s

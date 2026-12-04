@@ -1,0 +1,23 @@
+` set to `False` for `json`, `True` for `table`.
+- Result: `json=False`, `table=True`. Matches prompt example!
+"For exclusive_groups=[('json', 'table')], an active JSON environment setting and --table yield json=False and table=True."
+
+Scenario C:
+User passes `--json --table` on command line.
+- `json`: `True`, source = `COMMANDLINE` (2)
+- `table`: `True`, source = `COMMANDLINE` (2)
+- `active_names`: `['json', 'table']`
+- `min_source`: 2 (`COMMANDLINE`)
+- `strongest_active`: `['json', 'table']` (len = 2)
+- `len(strongest_active) > 1` -> `ctx.fail(...)` -> UsageError (exit 2).
+
+Scenario D:
+User passes `--json --json`.
+- `ctx.params['json']` is `True` (it's one param in `ctx.params`).
+- `active_names`: `['json']` (len = 1).
+- No error! `json` wins. Matches requirement 4: "Repetition of one flag counts as one active choice."
+
+Scenario E:
+No flags passed, defaults are `False`.
+- `active_names`: `[]` (len = 0).
+- Do nothing. Both remain `False`. Matches requirement 3: "With

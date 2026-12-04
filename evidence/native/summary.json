@@ -1,0 +1,297 @@
+{
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "blind_external_trials": 0,
+  "engine": "native",
+  "generator_digest": "8fc10bee37449228b786bd52d1e4fc441500a5e0964e6e72fa96ae6927517075",
+  "harbor_trials": 0,
+  "image": null,
+  "origin": "Native Python trials",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "pytest": "9.0.2",
+  "python": "3.13.5",
+  "recorded_at": "2026-12-04T07:33:26+00:00",
+  "repetitions": 2,
+  "status": "failed",
+  "tasks": {
+    "alias-warning": {
+      "compatibility": true,
+      "consistent": true,
+      "control_pass": true,
+      "controls": {
+        "alternate": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 6,
+          "feature_total": 6,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 1.0
+        },
+        "fault-a": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[old-and-new]",
+            "test_feature.py::test_behavior[mixed-spellings]"
+          ],
+          "feature_pass": 4,
+          "feature_total": 6,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.6666666666666666
+        },
+        "fault-b": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[once-or-every-use]"
+          ],
+          "feature_pass": 5,
+          "feature_total": 6,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.8333333333333334
+        },
+        "nop": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 0,
+          "feature_total": 6,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.0
+        },
+        "reference": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 6,
+          "feature_total": 6,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 1.0
+        }
+      },
+      "package_digest": "7d45591c7616cacc3484f497755313209d1cb7ec7fa08261201cbebab28d1702",
+      "policy": "Warn once per retired spelling per invocation, even if the spelling occurs twice.",
+      "runs": 10
+    },
+    "batch-prompts": {
+      "compatibility": true,
+      "consistent": true,
+      "control_pass": true,
+      "controls": {
+        "alternate": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 8,
+          "feature_total": 8,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 1.0
+        },
+        "fault-a": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[inherited]"
+          ],
+          "feature_pass": 7,
+          "feature_total": 8,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.875
+        },
+        "fault-b": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[default-no-input]"
+          ],
+          "feature_pass": 7,
+          "feature_total": 8,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.875
+        },
+        "nop": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 0,
+          "feature_total": 8,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.0
+        },
+        "reference": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 8,
+          "feature_total": 8,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 1.0
+        }
+      },
+      "package_digest": "113d2126b4b1b226940d5181f98c337572384d3fe29a1fcea43765dda12c33f9",
+      "policy": "An omitted policy inherits the parent's setting; an explicit child setting wins.",
+      "runs": 10
+    },
+    "context-choices": {
+      "compatibility": true,
+      "consistent": true,
+      "control_pass": true,
+      "controls": {
+        "alternate": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 6,
+          "feature_total": 6,
+          "regression_pass": 5,
+          "regression_total": 5,
+          "reward": 1.0
+        },
+        "fault-a": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[current-workspace]",
+            "test_feature.py::test_behavior[case-sensitive]",
+            "test_feature.py::test_behavior[unknown]"
+          ],
+          "feature_pass": 3,
+          "feature_total": 6,
+          "regression_pass": 5,
+          "regression_total": 5,
+          "reward": 0.5
+        },
+        "fault-b": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[prefix-rule]",
+            "test_feature.py::test_behavior[case-sensitive]",
+            "test_feature.py::test_behavior[unknown]"
+          ],
+          "feature_pass": 3,
+          "feature_total": 6,
+          "regression_pass": 5,
+          "regression_total": 5,
+          "reward": 0.5
+        },
+        "nop": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 0,
+          "feature_total": 6,
+          "regression_pass": 5,
+          "regression_total": 5,
+          "reward": 0.0
+        },
+        "reference": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 6,
+          "feature_total": 6,
+          "regression_pass": 5,
+          "regression_total": 5,
+          "reward": 1.0
+        }
+      },
+      "package_digest": "c1b814c485fe76e5bf10e63b2c48b1f7a2c98cd6cb5e27b28d13f530fce77acb",
+      "policy": "Complete only values starting with the case-sensitive incomplete text.",
+      "runs": 10
+    },
+    "ordered-events": {
+      "compatibility": true,
+      "consistent": false,
+      "control_pass": false,
+      "controls": {
+        "alternate": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 8,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 1.0
+        },
+        "fault-a": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[interleaved]",
+            "test_feature.py::test_behavior[nonadjacent-identical]"
+          ],
+          "feature_pass": 6,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 0.75
+        },
+        "fault-b": {
+          "failed_behavior_assertions": null,
+          "feature_pass": null,
+          "feature_total": null,
+          "regression_pass": null,
+          "regression_total": null,
+          "reward": null
+        },
+        "nop": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 0,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 0.0
+        },
+        "reference": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 8,
+          "feature_total": 8,
+          "regression_pass": 6,
+          "regression_total": 6,
+          "reward": 1.0
+        }
+      },
+      "package_digest": "5b4709677973f95b78d0c11b639d398bcdb3b6bf0a5bad3722eb5c62d85943c2",
+      "policy": "Retain every occurrence, including adjacent identical name/value pairs.",
+      "runs": 10
+    },
+    "source-flags": {
+      "compatibility": true,
+      "consistent": true,
+      "control_pass": true,
+      "controls": {
+        "alternate": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 9,
+          "feature_total": 9,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 1.0
+        },
+        "fault-a": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[env-vs-cli]",
+            "test_feature.py::test_behavior[default-vs-env]",
+            "test_feature.py::test_behavior[multiple-groups]"
+          ],
+          "feature_pass": 6,
+          "feature_total": 9,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.6666666666666666
+        },
+        "fault-b": {
+          "failed_behavior_assertions": [
+            "test_feature.py::test_behavior[default-vs-env]",
+            "test_feature.py::test_behavior[tie-order-0]",
+            "test_feature.py::test_behavior[tie-order-1]",
+            "test_feature.py::test_behavior[env-tie]",
+            "test_feature.py::test_behavior[multiple-groups]"
+          ],
+          "feature_pass": 4,
+          "feature_total": 9,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.4444444444444444
+        },
+        "nop": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 0,
+          "feature_total": 9,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 0.0
+        },
+        "reference": {
+          "failed_behavior_assertions": [],
+          "feature_pass": 9,
+          "feature_total": 9,
+          "regression_pass": 8,
+          "regression_total": 8,
+          "reward": 1.0
+        }
+      },
+      "package_digest": "5207e2586f6a2b3fd72690ae4cadb42d2571e79153075ceab0c4d17e4ba20070",
+      "policy": "Two distinct active flags at the strongest source cause a Click usage error (exit 2) before the command callback.",
+      "runs": 10
+    }
+  }
+}

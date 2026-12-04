@@ -1,0 +1,107 @@
+{
+  "valid": true,
+  "reward": 0.0,
+  "feature_pass": 0,
+  "feature_total": 9,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[ordinary]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "SourceAwareCommand",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/feature_fixture.py:64: in application\n    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[(\"json\", \"table\"), (\"loud\", \"quiet\")])\n                       ^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: SourceAwareCommand"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

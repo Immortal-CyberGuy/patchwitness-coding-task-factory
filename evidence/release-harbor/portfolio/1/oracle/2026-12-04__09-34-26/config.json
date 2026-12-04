@@ -1,0 +1,13 @@
+{
+    "jobs_dir": "/var/tmp/maggi-revision-zbykw0/evidence/release-harbor/portfolio/1/oracle",
+    "n_concurrent_trials": 2,
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "datasets": [
+        {
+            "path": "/var/tmp/maggi-revision-zbykw0/release/tasks"
+        }
+    ]
+}

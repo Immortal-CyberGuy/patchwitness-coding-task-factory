@@ -1,0 +1,43 @@
+{
+  "controls": [
+    {
+      "control": "reference",
+      "injected_strict_grader_accepts": true,
+      "injected_weak_grader_accepts": true,
+      "real_reward": 1.0,
+      "source_precedence_probe": {
+        "phase": "call",
+        "status": "passed"
+      }
+    },
+    {
+      "control": "alternate",
+      "injected_strict_grader_accepts": false,
+      "injected_weak_grader_accepts": true,
+      "real_reward": 1.0,
+      "source_precedence_probe": {
+        "phase": "call",
+        "status": "passed"
+      }
+    },
+    {
+      "control": "fault-a",
+      "injected_strict_grader_accepts": false,
+      "injected_weak_grader_accepts": true,
+      "real_reward": 0.6666666666666666,
+      "source_precedence_probe": {
+        "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table'], 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'table'}}, 'observed': {'c...\"Usage: report [OPTIONS]\nE     Try 'report --help' for help.\nE     \nE     Error: Conflicting options: json, table\nE     \", ...}, 'rule': 2}\nE   assert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'table'}\nE     \nE     Differing items:\nE     {'value': None} != {'value': 'table'}\nE     {'exit': 2} != {'exit': 0}\nE     Use -v to get more diff",
+        "exception": "AssertionError",
+        "message": "{'input': {'argv': ['--table'], 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'table'}}, 'observed': {'c...\"Usage: report [OPTIONS]\n  Try 'report --help' for help.\n  \n  Error: Conflicting options: json, table\n  \", ...}, 'rule': 2}\nassert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'table'}\n  \n  Differing items:\n  {'value': None} != {'value': 'table'}\n  {'exit': 2} != {'exit': 0}\n  Use -v to get more diff",
+        "phase": "call",
+        "raised_in_click": false,
+        "status": "failed"
+      }
+    }
+  ],
+  "engine": "docker",
+  "family": "source-flags",
+  "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+  "strict_rule": "Accept only a byte-identical reference patch.",
+  "weak_rule": "Accept on the ordinary invocation probe alone."
+}

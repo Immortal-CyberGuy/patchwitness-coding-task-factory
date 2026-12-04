@@ -1,0 +1,38 @@
+{
+  "calls": [
+    {
+      "error": null,
+      "family": "source-flags",
+      "kind": "pair",
+      "status": "captured"
+    },
+    {
+      "error": null,
+      "family": "alias-warning",
+      "kind": "pair",
+      "status": "captured"
+    },
+    {
+      "error": "Search text did not match exactly once in src/click/parser.py",
+      "family": "ordered-events",
+      "kind": "pair",
+      "status": "invalid_response"
+    },
+    {
+      "error": null,
+      "family": "batch-prompts",
+      "kind": "pair",
+      "status": "captured"
+    },
+    {
+      "error": "Search text did not match exactly once in src/click/types.py",
+      "family": "context-choices",
+      "kind": "pair",
+      "status": "invalid_response"
+    }
+  ],
+  "cap": 5,
+  "requested_model": "gemini-3.5-flash",
+  "started": "2026-12-04T07:37:14+00:00",
+  "status": "finished"
+}

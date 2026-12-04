@@ -1,0 +1,10 @@
+[
+  "tests/test_options.py::test_deprecated_prompt",
+  "tests/test_options.py::test_deprecated_required",
+  "tests/test_options.py::test_aliases_for_flags",
+  "tests/test_options.py::test_prefixes",
+  "tests/test_basic.py::test_basic_functionality",
+  "tests/test_basic.py::test_param_squatting_help_option_name",
+  "tests/test_basic.py::test_option_reusing_help_flag",
+  "tests/test_basic.py::test_repr"
+]

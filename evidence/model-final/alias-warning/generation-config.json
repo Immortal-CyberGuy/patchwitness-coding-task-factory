@@ -1,0 +1,68 @@
+{
+  "maxOutputTokens": 12288,
+  "responseMimeType": "application/json",
+  "responseSchema": {
+    "properties": {
+      "edits": {
+        "items": {
+          "properties": {
+            "after": {
+              "type": "STRING"
+            },
+            "before": {
+              "type": "STRING"
+            },
+            "path": {
+              "type": "STRING"
+            }
+          },
+          "required": [
+            "path",
+            "before",
+            "after"
+          ],
+          "type": "OBJECT"
+        },
+        "type": "ARRAY"
+      },
+      "fault_rationale": {
+        "type": "STRING"
+      },
+      "mutation": {
+        "items": {
+          "properties": {
+            "after": {
+              "type": "STRING"
+            },
+            "before": {
+              "type": "STRING"
+            },
+            "path": {
+              "type": "STRING"
+            }
+          },
+          "required": [
+            "path",
+            "before",
+            "after"
+          ],
+          "type": "OBJECT"
+        },
+        "type": "ARRAY"
+      },
+      "rationale": {
+        "type": "STRING"
+      }
+    },
+    "required": [
+      "rationale",
+      "edits",
+      "mutation",
+      "fault_rationale"
+    ],
+    "type": "OBJECT"
+  },
+  "thinkingConfig": {
+    "thinkingLevel": "LOW"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source-flags": {
+    "rationale": "Implement `SourceAwareCommand` subclassing `Command` in `src/click/source_groups.py` and export it in `src/click/__init__.py`. In `parse_args`, after invoking `super().parse_args(ctx, args)`, check each exclusive group specified in `exclusive_groups`. For each parameter in a group, get its source from `ctx.get_parameter_source(param)`. Filter params whose value is truthy (true boolean flag). Find the strongest source present among truthy params in the group (using `ParameterSource` order). If two or more parameters share this strongest source and are set to `True`, raise `UsageError`. Otherwise, keep the single winning flag `True` and set all other parameters in the group to `False` (or preserve default values if no param was explicitly active at any source).",
+    "edits": [
+      {
+        "path": "src/click/source_groups.py",
+        "before": "",
+        "after": "import typing as t\nfrom .core import Command, Context\nfrom .exceptions import UsageError\n\nclass SourceAwareCommand(Command):\n    def __init__(self, *args: t.Any, exclusive_groups: t.Sequence[t.Sequence[str]] = (), **kwargs: t.Any) -> None:\n        self.exclusive_groups = exclusive_groups\n        super().__init__(*args, **kwargs)\n\n    def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n        rv = super().parse_args(ctx, args)\n        for group in self.exclusive_groups:\n            active = [name for name in group if ctx.params.get(name)]\n            if not active:\n                continue\n            sources = {name: ctx.get_parameter_source(name) for name in active}\n            best_source = min(sources.values(), key=lambda s: s.value if s is not None else 999)\n            best_params = [name for name in active if sources[name] == best_source]\n            if len(best_params) > 1:\n                raise UsageError(f\"Exclusive flags conflict: {', '.join(best_params)}\", ctx=ctx)\n            winner = best_params[0]\n            for name in group:\n                if name != winner:\n                    ctx.params[name] = False\n        return rv\n"
+      },
+      {
+        "path": "src/click/__init__.py",
+        "before": "from .core import Argument as Argument",
+        "after": "from .source_groups import SourceAwareCommand as SourceAwareCommand\nfrom .core import Argument as Argument"
+      }
+    ],
+    "mutation": [
+      {
+        "path": "src/click/source_groups.py",
+        "before": "if len(best_params) > 1:\n                raise UsageError(f\"Exclusive flags conflict: {', '.join(best_params)}\", ctx=ctx)",
+        "after": "if len(best_params) > 1:\n                pass"
+      }
+    ],
+    "fault_rationale": "The mutation ignores conflicting exclusive flags specified at the same source level instead of raising a Click UsageError. Input: running a SourceAwareCommand with exclusive_groups=[('json', 'table')] using CLI flags `--json --table`. Expected output: Click exit code 2 with UsageError. Actual output: Command executes callback with table=True."
+  },
+  "context-choices": {
+    "rationale": "Implement `ContextChoice` subclassing `ParamType` in `src/click/context_choice.py` and export it in `src/click/__init__.py`. `ContextChoice` takes a `provider` callable. In `convert`, call `provider(ctx)` to get choices. If `value` is not in choices, call `self.fail`. In `shell_complete`, evaluate choices from `provider(ctx)` and return `[CompletionItem(c) for c in choices if c.startswith(incomplete)]`.",
+    "edits": [
+      {
+        "path": "src/click/context_choice.py",
+        "before": "",
+        "after": "import typing as t\nfrom .types import ParamType\nfrom .core import Context, Parameter\nfrom .shell_completion import CompletionItem\n\nclass ContextChoice(ParamType):\n    name = \"choice\"\n\n    def __init__(self, provider: t.Callable[[Context], t.Sequence[str]]) -> None:\n        self.provider = provider\n\n    def get_choices(self, ctx: Context | None) -> list[str]:\n        if ctx is None:\n            return []\n        return list(self.provider(ctx))\n\n    def convert(self, value: t.Any, param: Parameter | None, ctx: Context | None) -> t.Any:\n        choices = self.get_choices(ctx)\n        if value in choices:\n            return value\n        choices_str = \", \".join(map(repr, choices))\n        self.fail(f\"{value!r} is not one of {choices_str}.\", param=param, ctx=ctx)\n\n    def shell_complete(self, ctx: Context, param: Parameter, incomplete: str) -> list[CompletionItem]:\n        choices = self.get_choices(ctx)\n        return [CompletionItem(c) for c in choices if c.startswith(incomplete)]\n"
+      },
+      {
+        "path": "src/click/__init__.py",
+        "before": "from .core import Argument as Argument",
+        "after": "from .context_choice import ContextChoice as ContextChoice\nfrom .core import Argument as Argument"
+      }
+    ],
+    "mutation": [
+      {
+        "path": "src/click/context_choice.py",
+        "before": "return [CompletionItem(c) for c in choices if c.startswith(incomplete)]",
+        "after": "return [CompletionItem(c) for c in choices if c.lower().startswith(incomplete.lower())]"
+      }
+    ],
+    "fault_rationale": "The mutation performs case-insensitive prefix matching in shell_complete instead of strict case-sensitive matching. Input: shell completion on incomplete prefix 'J' for provider returning ['json', 'JSON']. Expected output: [CompletionItem('JSON')]. Actual output: [CompletionItem('json'), CompletionItem('JSON')]."
+  }
+}

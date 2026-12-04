@@ -1,0 +1,76 @@
+{
+  "valid": true,
+  "reward": 0.75,
+  "feature_pass": 6,
+  "feature_total": 8,
+  "regression_pass": 6,
+  "regression_total": 6,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[interleaved]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "raised_in_click": false,
+      "message": "{'input': {'argv': ['--add=item-2d0521', '--remove=item-2d0521', '--add=item-2d0521'], 'env': {}, 'expect': {'exit': 0...]], 'remove': ['item-2d0521']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}\nassert {'exit': 0, '...tem-2d0521']}} == {'exit': 0, '...tem-2d0521']}}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': {'add': ['item-2d0521', 'item-2d0521'], 'events': [['add', 'item-2d0521'], ['remove', 'item-2d0521']], 'remove': ['item-2d0521']}} != {'value': {'add': ['item-2d0521', 'item-2d0521'], 'events': [['add', 'item-2d0521'], ['remove', 'item-2d0521'], ['add', 'item-2d0521']], 'remove': ['item-2d0521']}}\n  Use -v to get more diff",
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--add=item-2d0521', '--remove=item-2d0521', '--add=item-2d0521'], 'env': {}, 'expect': {'exit': 0...]], 'remove': ['item-2d0521']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}\nE   assert {'exit': 0, '...tem-2d0521']}} == {'exit': 0, '...tem-2d0521']}}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': {'add': ['item-2d0521', 'item-2d0521'], 'events': [['add', 'item-2d0521'], ['remove', 'item-2d0521']], 'remove': ['item-2d0521']}} != {'value': {'add': ['item-2d0521', 'item-2d0521'], 'events': [['add', 'item-2d0521'], ['remove', 'item-2d0521'], ['add', 'item-2d0521']], 'remove': ['item-2d0521']}}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[adjacent-identical]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[nonadjacent-identical]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "raised_in_click": false,
+      "message": "{'input': {'argv': ['--remove=item-2d0521', '--add=item-2d0521', '--remove=item-2d0521'], 'env': {}, 'expect': {'exit'...'item-2d0521', 'item-2d0521']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'exit': 0, '...tem-2d0521']}} == {'exit': 0, '...tem-2d0521']}}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': {'add': ['item-2d0521'], 'events': [['add', 'item-2d0521'], ['remove', 'item-2d0521']], 'remove': ['item-2d0521', 'item-2d0521']}} != {'value': {'add': ['item-2d0521'], 'events': [['remove', 'item-2d0521'], ['add', 'item-2d0521'], ['remove', 'item-2d0521']], 'remove': ['item-2d0521', 'item-2d0521']}}\n  Use -v to get more diff",
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--remove=item-2d0521', '--add=item-2d0521', '--remove=item-2d0521'], 'env': {}, 'expect': {'exit'...'item-2d0521', 'item-2d0521']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'exit': 0, '...tem-2d0521']}} == {'exit': 0, '...tem-2d0521']}}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': {'add': ['item-2d0521'], 'events': [['add', 'item-2d0521'], ['remove', 'item-2d0521']], 'remove': ['item-2d0521', 'item-2d0521']}} != {'value': {'add': ['item-2d0521'], 'events': [['remove', 'item-2d0521'], ['add', 'item-2d0521'], ['remove', 'item-2d0521']], 'remove': ['item-2d0521', 'item-2d0521']}}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[shared-input]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[alias-and-literal]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[environment-is-not-event]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[fresh-history]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[ignore-untracked]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_multiple_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_multiple_envvar": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_parser.py::test_parser_collects_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_parser.py::test_parser_default_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

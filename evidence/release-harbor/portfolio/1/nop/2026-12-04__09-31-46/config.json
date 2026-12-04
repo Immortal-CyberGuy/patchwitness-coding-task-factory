@@ -1,0 +1,19 @@
+{
+    "job_name": "2026-12-04__09-31-46",
+    "jobs_dir": "/var/tmp/maggi-revision-zbykw0/evidence/release-harbor/portfolio/1/nop",
+    "n_concurrent_trials": 2,
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "datasets": [
+        {
+            "path": "/var/tmp/maggi-revision-zbykw0/release/tasks"
+        }
+    ]
+}

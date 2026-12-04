@@ -1,0 +1,16 @@
+{
+  "expected": "fault",
+  "family": "alias-warning",
+  "model_version": "Gemini response with Team Maggi integration repair",
+  "new_model_requests": 0,
+  "package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+  "patch_digest": "4b203759e24930f1bbf8567280e2cbd4bcfbbd834a4524568b8077a08a535acc",
+  "rationale": "The held-back model mutation bypasses deduplication and warns twice on repeated old spellings.",
+  "repair": "Integrated the separately returned new-module export and the earlier context-local warning hook. Both code fragments and the repeated-warning mutation are verbatim model edits.",
+  "sources": {
+    "model-final/alias-warning/response.json": "4b1fff4d9686a01f34e82dff1e5c9c367b516f8252d0efc6d855df8502467682",
+    "model-pairs/alias-warning/response.json": "63fc28b4740f69627eb9105829e1e6bf69701606574d4c8f943ce6e2f5bde367"
+  },
+  "status": "captured",
+  "unmodified_model_output": false
+}

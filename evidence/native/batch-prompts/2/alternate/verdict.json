@@ -1,0 +1,76 @@
+{
+  "valid": true,
+  "reward": 1.0,
+  "feature_pass": 8,
+  "feature_total": 8,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 0,
+  "tests": {
+    "test_feature.py::test_behavior[explicit]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[required-no-input]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[inherited]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[default-no-input]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[independent-context]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[explicit-child-override]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[manual-prompt]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_choices_list_in_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_progressbar_strip_regression": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_progressbar_length_hint": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_termui.py::test_progressbar_no_tty": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_callback_validates_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

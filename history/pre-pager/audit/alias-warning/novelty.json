@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "anchor": "_match_long_opt",
+    "anchor_line": 363,
+    "found_existing_public_symbol": false,
+    "nearest_file": "src/click/parser.py",
+    "public_symbol_checked": "deprecated_aliases",
+    "revision": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+  },
+  "demand": "https://stackoverflow.com/questions/50366719",
+  "limit": "Source/API screen plus documented behavior comparison. Executable baseline evidence is recorded by verify.",
+  "neighbor_analysis": "The ordinary deprecated setting covers a whole parameter. The requested warning tracks the consumed long spelling.",
+  "upstream": {
+    "anchor": "_match_long_opt",
+    "anchor_line": 363,
+    "found_existing_public_symbol": false,
+    "nearest_file": "src/click/parser.py",
+    "public_symbol_checked": "deprecated_aliases",
+    "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+  }
+}

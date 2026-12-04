@@ -1,0 +1,32 @@
+{
+  "anchor": "prompt_for_value",
+  "api": "context_settings={'allow_option_prompts': False} disables automatic Click option prompts in that context. True opts back in.",
+  "contract_version": 1,
+  "demand": "https://stackoverflow.com/questions/70994424",
+  "example_value": "item-3743f9",
+  "family": "batch-prompts",
+  "key": "batch-prompts",
+  "policies": [
+    "An omitted policy inherits the parent's setting; an explicit child setting wins.",
+    "An omitted policy defaults to True in each new context; a child must explicitly opt out to suppress its prompts."
+  ],
+  "regressions": [
+    "test_termui.py",
+    "test_options.py"
+  ],
+  "requirements": [
+    "In a disabled context explicit and environment values succeed. Use an available optional default immediately.",
+    "A required prompted option with no usable value exits with status 2 before any read from stdin or command callback.",
+    "A separate invocation with ordinary settings still prompts. Do not alter manual click.prompt() behavior."
+  ],
+  "rules": [
+    "An omitted policy inherits the parent's setting; an explicit child setting wins.",
+    "In a disabled context explicit and environment values succeed. Use an available optional default immediately.",
+    "A required prompted option with no usable value exits with status 2 before any read from stdin or command callback.",
+    "A separate invocation with ordinary settings still prompts. Do not alter manual click.prompt() behavior."
+  ],
+  "seed": 0,
+  "source": "core.py",
+  "title": "Prevent automatic input reads in batch operations",
+  "variant": 0
+}

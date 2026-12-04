@@ -1,0 +1,58 @@
+{
+  "docker_server": "26.1.5+dfsg1",
+  "engine": "Harbor",
+  "installed_version": "0.25.0",
+  "required_version": "0.25.0",
+  "started_at": "2026-12-04T09:17:29+00:00",
+  "status": "passed",
+  "trials": [
+    {
+      "agent": "nop",
+      "command": [
+        "/var/tmp/maggi-direct-XPkHTb/venv/bin/harbor",
+        "run",
+        "-p",
+        "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/ordered-events",
+        "-a",
+        "nop",
+        "-k",
+        "1",
+        "-o",
+        "/var/tmp/maggi-direct-XPkHTb/results/harbor/ordered-events/ordered-events/1/nop",
+        "--no-delete",
+        "-y"
+      ],
+      "family": "ordered-events",
+      "job_seconds": 234.483,
+      "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+      "rep": 1,
+      "result": "ordered-events/1/nop/2026-12-04__09-17-36/ordered-events__Xo9MHAd/result.json",
+      "reward": 0.0,
+      "valid": true
+    },
+    {
+      "agent": "oracle",
+      "command": [
+        "/var/tmp/maggi-direct-XPkHTb/venv/bin/harbor",
+        "run",
+        "-p",
+        "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/ordered-events",
+        "-a",
+        "oracle",
+        "-k",
+        "1",
+        "-o",
+        "/var/tmp/maggi-direct-XPkHTb/results/harbor/ordered-events/ordered-events/1/oracle",
+        "--no-delete",
+        "-y"
+      ],
+      "family": "ordered-events",
+      "job_seconds": 636.352,
+      "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+      "rep": 1,
+      "result": "ordered-events/1/oracle/2026-12-04__09-21-49/ordered-events__a83Dhha/result.json",
+      "reward": 1.0,
+      "valid": true
+    }
+  ]
+}

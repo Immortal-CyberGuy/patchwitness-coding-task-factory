@@ -1,0 +1,23 @@
+{
+  "rationale": "Implement `ContextChoice` as a `ParamType` subclass in `src/click/types.py` that takes a `provider` callable. `convert()` calls provider with `ctx` (or `get_current_context()`), checks if value is in the returned sequence (case-sensitive), and fails with `BadParameter` if not. `shell_complete()` calls provider and returns `CompletionItem`s for case-sensitive prefix matches. Export `ContextChoice` in `src/click/__init__.py`.",
+  "edits": [
+    {
+      "path": "src/click/types.py",
+      "before": "class Choice(ParamType):",
+      "after": "class ContextChoice(ParamType):\n    name = \"choice\"\n\n    def __init__(self, provider: t.Callable[[Context], t.Sequence[str]]) -> None:\n        self.provider = provider\n\n    def get_choices(self, ctx: Context | None) -> t.Sequence[str]:\n        if ctx is None:\n            from .globals import get_current_context\n            ctx = get_current_context(silent=True)\n        if ctx is None:\n            return ()\n        choices = self.provider(ctx)\n        return choices if choices is not None else ()\n\n    def convert(\n        self, value: t.Any, param: Parameter | None, ctx: Context | None\n    ) -> t.Any:\n        choices = self.get_choices(ctx)\n        if value in choices:\n            return value\n        choices_str = \", \".join(repr(c) for c in choices)\n        self.fail(\n            f\"{value!r} is not one of {choices_str}.\",\n            param,\n            ctx,\n        )\n\n    def shell_complete(\n        self, ctx: Context, param: Parameter, incomplete: str\n    ) -> list[CompletionItem]:\n        from click.shell_completion import CompletionItem\n        choices = self.get_choices(ctx)\n        return [\n            CompletionItem(c) for c in choices if c.startswith(incomplete)\n        ]\n\n\nclass Choice(ParamType):"
+    },
+    {
+      "path": "src/click/__init__.py",
+      "before": "from .types import Choice as Choice",
+      "after": "from .types import Choice as Choice\nfrom .types import ContextChoice as ContextChoice"
+    }
+  ],
+  "mutation": [
+    {
+      "path": "src/click/types.py",
+      "before": "CompletionItem(c) for c in choices if c.startswith(incomplete)",
+      "after": "CompletionItem(c) for c in choices if c.lower().startswith(incomplete.lower())"
+    }
+  ],
+  "fault_rationale": "The mutation makes completion matching case-insensitive instead of case-sensitive. Input: calling `shell_complete(ctx, param, 'H')` when provider returns `['html', 'MD']`. Expected: `[]` (since no string starts with uppercase 'H'). Wrong output: `[CompletionItem('html')]`."
+}

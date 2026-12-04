@@ -1,0 +1,28 @@
+{
+  "expected": "fault",
+  "family": "source-flags",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "5207e2586f6a2b3fd72690ae4cadb42d2571e79153075ceab0c4d17e4ba20070",
+  "patch_digest": "c1795a43e68ce6159251c832c1a197d781c9817c87483607db07799f4acdd2d7",
+  "prompt_sha256": "c64f6f3b2b12ae4709d325e43b0856cef71b61b44f6e2b289ce52a8ebf915fdd",
+  "rationale": "Broken Rule: Rule 2 ('Use Click's parameter source priority: command line, environment, default map, then declared defaults.'). Witness: Given exclusive_groups=[('json', 'table')], when '--json' is passed on the command line (ParameterSource.COMMANDLINE) and 'TABLE=1' is set in the environment (ParameterSource.ENVIRONMENT), max(active_by_source.keys()) evaluates 3 (ENVIRONMENT) as greater than 2 (COMMANDLINE) because Click's ParameterSource IntEnum orders values from most explicit (PROMPT=1, COMMANDLINE=2) to least explicit (DEFAULT=5). Consequently, 'table' is incorrectly chosen as the winning flag over 'json'.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "dmwSa7jXCNjl4-EPvubQmAE",
+  "started": "2026-12-04T07:32:05+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 747,
+    "promptTokenCount": 2667,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2667
+      }
+    ],
+    "serviceTier": "standard",
+    "thoughtsTokenCount": 5942,
+    "totalTokenCount": 9356
+  }
+}

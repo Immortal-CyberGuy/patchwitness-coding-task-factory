@@ -1,0 +1,56 @@
+{
+  "valid": true,
+  "reward": 1.0,
+  "feature_pass": 6,
+  "feature_total": 6,
+  "regression_pass": 5,
+  "regression_total": 5,
+  "pytest_exit": 0,
+  "tests": {
+    "test_feature.py::test_behavior[current-workspace]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[suggested-values-parse]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[prefix-rule]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[case-sensitive]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[context-switch]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[unknown]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_types/test_Choice.py::test_choice_get_invalid_choice_message": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_type_choice": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_choice_special_characters": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_choice_conflicting_prefix": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_command": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

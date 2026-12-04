@@ -1,0 +1,3 @@
+batch-prompts nop 1 0.0 
+batch-prompts oracle 1 1.0 
+passed

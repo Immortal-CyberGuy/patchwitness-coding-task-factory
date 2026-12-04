@@ -1,0 +1,58 @@
+{
+  "docker_server": "26.1.5+dfsg1",
+  "engine": "Harbor",
+  "installed_version": "0.25.0",
+  "required_version": "0.25.0",
+  "started_at": "2026-12-04T09:17:29+00:00",
+  "status": "passed",
+  "trials": [
+    {
+      "agent": "nop",
+      "command": [
+        "/var/tmp/maggi-direct-XPkHTb/venv/bin/harbor",
+        "run",
+        "-p",
+        "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/batch-prompts",
+        "-a",
+        "nop",
+        "-k",
+        "1",
+        "-o",
+        "/var/tmp/maggi-direct-XPkHTb/results/harbor/batch-prompts/batch-prompts/1/nop",
+        "--no-delete",
+        "-y"
+      ],
+      "family": "batch-prompts",
+      "job_seconds": 250.163,
+      "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+      "rep": 1,
+      "result": "batch-prompts/1/nop/2026-12-04__09-17-36/batch-prompts__QcekJJq/result.json",
+      "reward": 0.0,
+      "valid": true
+    },
+    {
+      "agent": "oracle",
+      "command": [
+        "/var/tmp/maggi-direct-XPkHTb/venv/bin/harbor",
+        "run",
+        "-p",
+        "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/batch-prompts",
+        "-a",
+        "oracle",
+        "-k",
+        "1",
+        "-o",
+        "/var/tmp/maggi-direct-XPkHTb/results/harbor/batch-prompts/batch-prompts/1/oracle",
+        "--no-delete",
+        "-y"
+      ],
+      "family": "batch-prompts",
+      "job_seconds": 624.174,
+      "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+      "rep": 1,
+      "result": "batch-prompts/1/oracle/2026-12-04__09-22-04/batch-prompts__dxFvwPF/result.json",
+      "reward": 1.0,
+      "valid": true
+    }
+  ]
+}

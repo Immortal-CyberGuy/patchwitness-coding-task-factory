@@ -1,0 +1,77 @@
+{
+  "collection_errors": [],
+  "engine": "docker",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [
+    "test_feature.py::test_behavior[prefix-rule]",
+    "test_feature.py::test_behavior[case-sensitive]",
+    "test_feature.py::test_behavior[unknown]"
+  ],
+  "feature_pass": 3,
+  "feature_total": 6,
+  "mode": "fault-b",
+  "pytest_exit": 1,
+  "regression_pass": 5,
+  "regression_total": 5,
+  "reward": 0.5,
+  "seconds": 5.807,
+  "tests": {
+    "test_feature.py::test_behavior[case-sensitive]": {
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'complete': ['docs', 'H'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 1}\nE   assert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': []}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': ['html', 'md']} != {'value': []}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'complete': ['docs', 'H'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 1}\nassert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': []}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': ['html', 'md']} != {'value': []}\n  Use -v to get more diff",
+      "phase": "call",
+      "raised_in_click": false,
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[context-switch]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[current-workspace]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[prefix-rule]": {
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'complete': ['docs', 'm'], 'expect': {'exit': 0, 'value': ['md']}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 1}\nE   assert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': ['md']}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': ['html', 'md']} != {'value': ['md']}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'complete': ['docs', 'm'], 'expect': {'exit': 0, 'value': ['md']}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 1}\nassert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': ['md']}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': ['html', 'md']} != {'value': ['md']}\n  Use -v to get more diff",
+      "phase": "call",
+      "raised_in_click": false,
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[suggested-values-parse]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[unknown]": {
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'complete': ['docs', 'item-c557b6'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 2}\nE   assert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': []}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': ['html', 'md']} != {'value': []}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'complete': ['docs', 'item-c557b6'], 'expect': {'exit': 0, 'value': []}}, 'observed': {'exit': 0, 'value': ['html', 'md']}, 'rule': 2}\nassert {'exit': 0, '...'html', 'md']} == {'exit': 0, 'value': []}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': ['html', 'md']} != {'value': []}\n  Use -v to get more diff",
+      "phase": "call",
+      "raised_in_click": false,
+      "status": "failed"
+    },
+    "tests/test_shell_completion.py::test_choice_conflicting_prefix": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_shell_completion.py::test_choice_special_characters": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_shell_completion.py::test_command": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_shell_completion.py::test_type_choice": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_types/test_Choice.py::test_choice_get_invalid_choice_message": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

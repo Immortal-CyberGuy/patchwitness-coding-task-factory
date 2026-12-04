@@ -1,0 +1,32 @@
+{
+  "anchor": "_normalized_mapping",
+  "api": "click.ContextChoice(provider), a ParamType accepting a pure callable from current Click context to a finite sequence of case-sensitive strings. Read workspace from ctx.parent.params.",
+  "contract_version": 1,
+  "demand": "https://github.com/pallets/click/issues/928",
+  "example_value": "item-c557b6",
+  "family": "context-choices",
+  "key": "context-choices",
+  "policies": [
+    "Complete only values starting with the case-sensitive incomplete text.",
+    "Complete values containing the case-sensitive incomplete text anywhere in the string."
+  ],
+  "regressions": [
+    "test_types/test_Choice.py",
+    "test_shell_completion.py"
+  ],
+  "requirements": [
+    "Accept only an exact member of the active provider result. An invalid value gives a Click usage error, exit status 2.",
+    "An empty completion prefix returns exactly the choices for this context. Each suggested value parses in that context. Completion order is unspecified.",
+    "Successive calls on one command object must reflect the current parent settings. The provider needs no filesystem, network or model access."
+  ],
+  "rules": [
+    "Complete only values starting with the case-sensitive incomplete text.",
+    "Accept only an exact member of the active provider result. An invalid value gives a Click usage error, exit status 2.",
+    "An empty completion prefix returns exactly the choices for this context. Each suggested value parses in that context. Completion order is unspecified.",
+    "Successive calls on one command object must reflect the current parent settings. The provider needs no filesystem, network or model access."
+  ],
+  "seed": 0,
+  "source": "types.py",
+  "title": "Use the same context for validation and completion",
+  "variant": 0
+}

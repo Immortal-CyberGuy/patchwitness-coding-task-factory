@@ -1,0 +1,118 @@
+{
+  "case": "prefix-rule",
+  "engine": "native",
+  "family": "context-choices",
+  "mode": "fault-b",
+  "package_digest": "16cc8e56cfc325eac624f0a8a1260165e7bb300a1af3fbe55ae7822ff8c55c87",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "context-choices",
+    "--case",
+    "prefix-rule",
+    "--control",
+    "fault-b",
+    "--out",
+    "runs/witness-context-choices-fault-b"
+  ],
+  "requirement": "Complete only values starting with the case-sensitive incomplete text.",
+  "rule": 1,
+  "runs": {
+    "fault-b": {
+      "matches": [
+        false,
+        false,
+        false
+      ],
+      "observed": [
+        {
+          "exit": 0,
+          "value": [
+            "html",
+            "md"
+          ]
+        },
+        {
+          "exit": 0,
+          "value": [
+            "csv",
+            "json"
+          ]
+        },
+        {
+          "exit": 0,
+          "value": [
+            "csv",
+            "json"
+          ]
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "exit": 0,
+          "value": [
+            "md"
+          ]
+        },
+        {
+          "exit": 0,
+          "value": [
+            "json"
+          ]
+        },
+        {
+          "exit": 0,
+          "value": []
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "complete": [
+        "docs",
+        "m"
+      ],
+      "expect": {
+        "exit": 0,
+        "value": [
+          "md"
+        ]
+      }
+    },
+    {
+      "complete": [
+        "data",
+        "j"
+      ],
+      "expect": {
+        "exit": 0,
+        "value": [
+          "json"
+        ]
+      }
+    },
+    {
+      "complete": [
+        "data",
+        "s"
+      ],
+      "expect": {
+        "exit": 0,
+        "value": []
+      }
+    }
+  ]
+}

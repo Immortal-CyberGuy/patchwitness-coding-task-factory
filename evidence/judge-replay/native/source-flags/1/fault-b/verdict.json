@@ -1,0 +1,95 @@
+{
+  "valid": true,
+  "reward": 0.4444444444444444,
+  "feature_pass": 4,
+  "feature_total": 9,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[ordinary]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}\nassert {'exit': 0, 'value': 'table'} == {'exit': 0, 'value': 'json'}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': 'table'} != {'value': 'json'}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}\nE   assert {'exit': 0, 'value': 'table'} == {'exit': 0, 'value': 'json'}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': 'table'} != {'value': 'json'}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'called': True} != {'called': False}\n  {'exit': 0} != {'exit': 2}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'called': True} != {'called': False}\nE     {'exit': 0} != {'exit': 2}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'called': True} != {'called': False}\n  {'exit': 0} != {'exit': 2}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'called': True} != {'called': False}\nE     {'exit': 0} != {'exit': 2}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'called': True} != {'called': False}\n  {'exit': 0} != {'exit': 2}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'called': True} != {'called': False}\nE     {'exit': 0} != {'exit': 2}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'value': 'table+loud'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 4}\nassert {'exit': 0, '...'table+quiet'} == {'exit': 0, '... 'table+loud'}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': 'table+quiet'} != {'value': 'table+loud'}\n  Use -v to get more diff",
+      "detail": "/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'value': 'table+loud'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 4}\nE   assert {'exit': 0, '...'table+quiet'} == {'exit': 0, '... 'table+loud'}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': 'table+quiet'} != {'value': 'table+loud'}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

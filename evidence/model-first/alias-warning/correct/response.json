@@ -1,0 +1,15 @@
+Let's verify what happens if `'--old-output'` was ALREADY passed in `param_decls`, e.g.:
+`@click.option('--output', '--old-output', cls=AliasOption, deprecated_aliases={'--old-output': '--output'})`
+In this case, `'--old-output'` is already in `self.opts`.
+If we check `if alias not in self.opts and alias not in self.secondary_opts: self.opts.append(alias)`, then:
+- If `'--old-output'` was already in `param_decls`, it's already in `self.opts`, so we don't duplicate it.
+- If `'--old-output'` was NOT in `param_decls`, we append it to `self.opts`.
+
+Wait! What if the preferred spelling in `deprecated_aliases` is a secondary opt or boolean flag? E.g., `{'--old-no-output': '--no-output'}`?
+Wait! If `--old-no-output` maps to `--no-output` (which is in `secondary_opts`), wait:
+How does `add_to_parser` work for boolean flags?
+Let's look at `Option.add_to_parser` in `core.py`:
+```python
+if self.is_bool_flag and self.secondary_opts:
+    parser.add_option(
+        obj=self, opts=self.opts, dest=self.name, action=

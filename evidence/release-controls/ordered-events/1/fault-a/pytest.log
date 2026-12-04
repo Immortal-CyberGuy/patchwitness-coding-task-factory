@@ -1,0 +1,26 @@
+F.F...........                                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[interleaved] __________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--add=item-9cde4a', '--remove=item-9cde4a', '--add=item-9cde4a'], 'env': {}, 'expect': {'exit': 0...]], 'remove': ['item-9cde4a']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}
+E   assert {'exit': 0, '...tem-9cde4a']}} == {'exit': 0, '...tem-9cde4a']}}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': {'add': ['item-9cde4a', 'item-9cde4a'], 'events': [['add', 'item-9cde4a'], ['add', 'item-9cde4a'], ['remove', 'item-9cde4a']], 'remove': ['item-9cde4a']}} != {'value': {'add': ['item-9cde4a', 'item-9cde4a'], 'events': [['add', 'item-9cde4a'], ['remove', 'item-9cde4a'], ['add', 'item-9cde4a']], 'remove': ['item-9cde4a']}}
+E     Use -v to get more diff
+_____________________ test_behavior[nonadjacent-identical] _____________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--remove=item-9cde4a', '--add=item-9cde4a', '--remove=item-9cde4a'], 'env': {}, 'expect': {'exit'...'item-9cde4a', 'item-9cde4a']}}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'exit': 0, '...tem-9cde4a']}} == {'exit': 0, '...tem-9cde4a']}}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': {'add': ['item-9cde4a'], 'events': [['add', 'item-9cde4a'], ['remove', 'item-9cde4a'], ['remove', 'item-9cde4a']], 'remove': ['item-9cde4a', 'item-9cde4a']}} != {'value': {'add': ['item-9cde4a'], 'events': [['remove', 'item-9cde4a'], ['add', 'item-9cde4a'], ['remove', 'item-9cde4a']], 'remove': ['item-9cde4a', 'item-9cde4a']}}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[interleaved] - AssertionError: {'input': {'argv': ['--...
+FAILED ::test_behavior[nonadjacent-identical] - AssertionError: {'input': {'a...
+2 failed, 12 passed in 7.49s

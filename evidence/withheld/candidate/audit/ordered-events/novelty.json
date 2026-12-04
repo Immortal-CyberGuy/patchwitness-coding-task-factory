@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "anchor": "param_order",
+    "anchor_line": 1372,
+    "found_existing_public_symbol": false,
+    "nearest_file": "src/click/core.py",
+    "public_symbol_checked": "record_option_order",
+    "revision": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+  },
+  "demand": "https://stackoverflow.com/questions/65742330",
+  "limit": "Source/API screen plus documented behavior comparison. Executable baseline evidence is recorded by verify.",
+  "neighbor_analysis": "Parser order is internal. The new public history pairs repeated parameters with the value of each occurrence.",
+  "upstream": {
+    "anchor": "param_order",
+    "anchor_line": 1395,
+    "found_existing_public_symbol": false,
+    "nearest_file": "src/click/core.py",
+    "public_symbol_checked": "record_option_order",
+    "revision": "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+  }
+}

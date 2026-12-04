@@ -1,0 +1,23 @@
+{
+  "rationale": "Implement `SourceAwareCommand` subclassing `Command` that handles `exclusive_groups`. During `parse_args`, after base parameter parsing and standard default processing, resolve exclusive groups using parameter sources from `Context.get_parameter_source`. For each group in `exclusive_groups`, filter member parameters that evaluate to truthy in `ctx.params`. Group truthy members by their source priority (`ParameterSource` member value). If at the strongest priority source present for that group, more than 1 option is set, raise a `UsageError` (which exits with status 2). If exactly 1 option is set at the strongest source, keep that option true and set all other options in that group to False. If no members are active (truthy), preserve ordinary defaults. Export `SourceAwareCommand` in `click/__init__.py`.",
+  "edits": [
+    {
+      "path": "src/click/core.py",
+      "before": "        ctx.args = args\n        ctx._opt_prefixes.update(parser._opt_prefixes)\n        return args",
+      "after": "        ctx.args = args\n        ctx._opt_prefixes.update(parser._opt_prefixes)\n        return args\n\n\nclass SourceAwareCommand(Command):\n    def __init__(\n        self,\n        name: str | None = None,\n        context_settings: t.MutableMapping[str, t.Any] | None = None,\n        callback: t.Callable[..., t.Any] | None = None,\n        params: list[Parameter] | None = None,\n        help: str | None = None,\n        epilog: str | None = None,\n        short_help: str | None = None,\n        options_metavar: str | None = \"[OPTIONS]\",\n        add_help_option: bool = True,\n        no_args_is_help: bool = False,\n        hidden: bool = False,\n        deprecated: bool = False,\n        exclusive_groups: t.Sequence[t.Sequence[str]] | None = None,\n    ) -> None:\n        super().__init__(\n            name=name,\n            context_settings=context_settings,\n            callback=callback,\n            params=params,\n            help=help,\n            epilog=epilog,\n            short_help=short_help,\n            options_metavar=options_metavar,\n            add_help_option=add_help_option,\n            no_args_is_help=no_args_is_help,\n            hidden=hidden,\n            deprecated=deprecated,\n        )\n        self.exclusive_groups = exclusive_groups or []\n\n    def parse_args(self, ctx: Context, args: list[str]) -> list[str]:\n        args = super().parse_args(ctx, args)\n        for group in self.exclusive_groups:\n            active = [param for param in group if ctx.params.get(param)]\n            if not active:\n                continue\n            by_source: dict[ParameterSource, list[str]] = {}\n            for param in active:\n                src = ctx.get_parameter_source(param)\n                if src is not None:\n                    by_source.setdefault(src, []).append(param)\n            if not by_source:\n                continue\n            strongest_source = min(by_source.keys())\n            strongest_params = by_source[strongest_source]\n            if len(strongest_params) > 1:\n                raise UsageError(\n                    f\"Exclusive options error: Multiple options from group {group} set at {strongest_source.name}: {', '.join(strongest_params)}\",\n                    ctx=ctx,\n                )\n            winner = strongest_params[0]\n            for param in group:\n                if param != winner:\n                    ctx.params[param] = False\n        return args"
+    },
+    {
+      "path": "src/click/__init__.py",
+      "before": "from .core import Option as Option",
+      "after": "from .core import Option as Option\nfrom .core import SourceAwareCommand as SourceAwareCommand"
+    }
+  ],
+  "mutation": [
+    {
+      "path": "src/click/core.py",
+      "before": "            strongest_source = min(by_source.keys())",
+      "after": "            strongest_source = max(by_source.keys())"
+    }
+  ],
+  "fault_rationale": "In the mutation, `min(by_source.keys())` was changed to `max(by_source.keys())`, which incorrectly prioritizes the weakest parameter source (e.g., DEFAULT) over stronger parameter sources (e.g., COMMANDLINE or ENVIRONMENT).\n\nPublic input:\nCommand with exclusive_groups=[('json', 'table')].\nEnvironment variable JSON=1 (ENVIRONMENT priority), and command line flag `--table` (COMMANDLINE priority).\n\nExpected output without mutation: `json=False, table=True` (COMMANDLINE beats ENVIRONMENT).\nActual wrong output with mutation: `json=True, table=False` (ENVIRONMENT selected over COMMANDLINE because max() picked the higher IntEnum auto value of ENVIRONMENT)."
+}

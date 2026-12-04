@@ -1,0 +1,10 @@
+[
+  "tests/test_options.py::test_aliases_for_flags",
+  "tests/test_options.py::test_prefixes",
+  "tests/test_options.py::test_invalid_option",
+  "tests/test_options.py::test_deprecated_required",
+  "tests/test_defaults.py::test_flag_default_map",
+  "tests/test_defaults.py::test_multiple_flag_default",
+  "tests/test_defaults.py::test_parameter_source_during_eager_callback",
+  "tests/test_defaults.py::test_multiple_defaults"
+]

@@ -1,0 +1,19 @@
+{
+  "author_supplied": "Gemini response with Team Maggi integration repair",
+  "created_at": "2026-12-04T08:06:38+00:00",
+  "engine": "docker",
+  "expected": "fault",
+  "image": "sha256:ae845b7f1d276ef33bcf60bd068fd86baedf19fc7bed035145d0c68609688c95",
+  "origin": "Imported patch; authorship is self-reported",
+  "package_digest": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+  "patch_digest": "0b40c6ef3a457b48e1ed02226e86921f149b4a1bab8a336084ba5f2547abe0c5",
+  "pre_grade_rationale": "The model's membership check drops repeated operations, including non-adjacent ones.",
+  "reward": 0.5,
+  "status": "matched",
+  "witnesses": [
+    "test_feature.py::test_behavior[interleaved]",
+    "test_feature.py::test_behavior[adjacent-identical]",
+    "test_feature.py::test_behavior[nonadjacent-identical]",
+    "test_feature.py::test_behavior[shared-input]"
+  ]
+}

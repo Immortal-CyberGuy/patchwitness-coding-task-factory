@@ -1,0 +1,28 @@
+{
+  "expected": "correct",
+  "family": "ordered-events",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+  "patch_digest": "ece959c6928a67a3caff206b91a72cdf9cbcc6ec0db3499440076ce7bb2476b1",
+  "prompt_sha256": "7a2234fb3442920ab8f2aae645f02d04afc53d556bea42fd3c827df73a4eeb1d",
+  "rationale": "To implement `record_option_order`, we add `record_option_order` argument to `Context.__init__` and initialize `self.option_history` as a list (or `None`). During `Command.parse_args`, after parsing options using parser, if `ctx.record_option_order` is set, we iterate over `param_order` returned by `parser.parse_args(args=args)` (which contains `_Option` objects in CLI order and state order). We match option parameters against `ctx.record_option_order` (tracked option names or parameter names/canonical names). When an option in `record_option_order` is processed, we record `(canonical_name, string_value)` in `ctx.option_history` for each occurrence in CLI order.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "BnESa-u8I-ab4t4P2fqs-AE",
+  "started": "2026-12-04T07:51:34+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 1188,
+    "promptTokenCount": 4037,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4037
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 5225
+  }
+}

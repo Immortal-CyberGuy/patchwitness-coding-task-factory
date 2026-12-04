@@ -1,0 +1,30 @@
+{
+  "expected": "pair",
+  "family": "source-flags",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "037d228739f500adbe1add5a44268e55a1089b501033598a9ec1ba3c40b3f3cb",
+  "prompt_sha256": "d1017bf602f95452ab2b6da6db06414315f30b022350d5cce76687acc4b4e882",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "-HASa7yuDJW_z7sPppCtgAk",
+  "started": "2026-12-04T07:51:19+00:00",
+  "status": "captured",
+  "tasks": {
+    "context-choices": "captured",
+    "source-flags": "captured"
+  },
+  "usage": {
+    "candidatesTokenCount": 1508,
+    "promptTokenCount": 5179,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5179
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 6687
+  }
+}

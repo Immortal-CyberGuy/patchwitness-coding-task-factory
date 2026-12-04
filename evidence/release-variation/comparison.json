@@ -1,0 +1,72 @@
+{
+  "engine": "native",
+  "records": [
+    {
+      "argv": [
+        "--add=x",
+        "--add=x",
+        "--remove=x"
+      ],
+      "exit": 0,
+      "expected": [
+        [
+          "add",
+          "x"
+        ],
+        [
+          "add",
+          "x"
+        ],
+        [
+          "remove",
+          "x"
+        ]
+      ],
+      "observed": [
+        [
+          "add",
+          "x"
+        ],
+        [
+          "add",
+          "x"
+        ],
+        [
+          "remove",
+          "x"
+        ]
+      ],
+      "package": "release"
+    },
+    {
+      "argv": [
+        "--add=x",
+        "--add=x",
+        "--remove=x"
+      ],
+      "exit": 0,
+      "expected": [
+        [
+          "add",
+          "x"
+        ],
+        [
+          "remove",
+          "x"
+        ]
+      ],
+      "observed": [
+        [
+          "add",
+          "x"
+        ],
+        [
+          "remove",
+          "x"
+        ]
+      ],
+      "package": "heldout"
+    }
+  ],
+  "status": "passed"
+}

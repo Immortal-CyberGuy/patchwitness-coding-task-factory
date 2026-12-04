@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/batch-prompts"
+    },
+    "trial_name": "batch-prompts__dxFvwPF",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/batch-prompts/batch-prompts/1/oracle/2026-12-04__09-22-04",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "6bf94516-9d50-41f7-8d19-b9cf22418357"
+}

@@ -1,0 +1,241 @@
+{
+  "case": "interleaved",
+  "engine": "native",
+  "family": "ordered-events",
+  "mode": "fault-a",
+  "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "ordered-events",
+    "--case",
+    "interleaved",
+    "--control",
+    "fault-a",
+    "--out",
+    "runs/witness-ordered-events-fault-a"
+  ],
+  "requirement": "Record explicitly supplied tracked repeatable string options in their original cross-option order, including --name=value and aliases.",
+  "rule": 2,
+  "runs": {
+    "fault-a": {
+      "matches": [
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": {
+            "add": [
+              "item-9cde4a",
+              "item-9cde4a"
+            ],
+            "events": [
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "remove",
+                "item-9cde4a"
+              ]
+            ],
+            "remove": [
+              "item-9cde4a"
+            ]
+          },
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        },
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": {
+            "add": [
+              "item-9cde4a",
+              "item-9cde4a"
+            ],
+            "events": [
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "remove",
+                "item-9cde4a"
+              ]
+            ],
+            "remove": [
+              "item-9cde4a"
+            ]
+          },
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": {
+            "add": [
+              "item-9cde4a",
+              "item-9cde4a"
+            ],
+            "events": [
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "remove",
+                "item-9cde4a"
+              ],
+              [
+                "add",
+                "item-9cde4a"
+              ]
+            ],
+            "remove": [
+              "item-9cde4a"
+            ]
+          },
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        },
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": {
+            "add": [
+              "item-9cde4a",
+              "item-9cde4a"
+            ],
+            "events": [
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "remove",
+                "item-9cde4a"
+              ]
+            ],
+            "remove": [
+              "item-9cde4a"
+            ]
+          },
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "--add=item-9cde4a",
+        "--remove=item-9cde4a",
+        "--add=item-9cde4a"
+      ],
+      "env": {},
+      "expect": {
+        "exit": 0,
+        "value": {
+          "add": [
+            "item-9cde4a",
+            "item-9cde4a"
+          ],
+          "events": [
+            [
+              "add",
+              "item-9cde4a"
+            ],
+            [
+              "remove",
+              "item-9cde4a"
+            ],
+            [
+              "add",
+              "item-9cde4a"
+            ]
+          ],
+          "remove": [
+            "item-9cde4a"
+          ]
+        }
+      }
+    },
+    {
+      "argv": [
+        "--add=item-9cde4a",
+        "--add=item-9cde4a",
+        "--remove=item-9cde4a"
+      ],
+      "env": {},
+      "expect": {
+        "exit": 0,
+        "value": {
+          "add": [
+            "item-9cde4a",
+            "item-9cde4a"
+          ],
+          "events": [
+            [
+              "add",
+              "item-9cde4a"
+            ],
+            [
+              "add",
+              "item-9cde4a"
+            ],
+            [
+              "remove",
+              "item-9cde4a"
+            ]
+          ],
+          "remove": [
+            "item-9cde4a"
+          ]
+        }
+      }
+    }
+  ]
+}

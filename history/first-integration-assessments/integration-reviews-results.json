@@ -1,0 +1,46 @@
+[
+  {
+    "capture": "alias-warning/correct",
+    "capture_package_digest": "4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f",
+    "expected": "correct",
+    "family": "alias-warning",
+    "receipt": "alias-warning/4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f/905b9584ce79662bd8a4dbe9b1f355b4f1464e4b93c8dca5502d9d2980c3dde7/assessment.json",
+    "release_package_digest": "4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f",
+    "reward": 1.0,
+    "role": "correct",
+    "status": "matched"
+  },
+  {
+    "capture": "alias-warning/fault",
+    "capture_package_digest": "4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f",
+    "expected": "fault",
+    "family": "alias-warning",
+    "receipt": "alias-warning/4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f/4b203759e24930f1bbf8567280e2cbd4bcfbbd834a4524568b8077a08a535acc/assessment.json",
+    "release_package_digest": "4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f",
+    "reward": 0.8333333333333334,
+    "role": "fault",
+    "status": "matched"
+  },
+  {
+    "capture": "ordered-events/correct",
+    "capture_package_digest": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+    "expected": "correct",
+    "family": "ordered-events",
+    "receipt": "ordered-events/fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f/8c6e0724ccdc9a52ec8197d4a11aeacbb3f0dd330b9dccb9b7428ab12c36bdd4/assessment.json",
+    "release_package_digest": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+    "reward": 1.0,
+    "role": "correct",
+    "status": "matched"
+  },
+  {
+    "capture": "ordered-events/fault",
+    "capture_package_digest": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+    "expected": "fault",
+    "family": "ordered-events",
+    "receipt": "ordered-events/fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f/0b40c6ef3a457b48e1ed02226e86921f149b4a1bab8a336084ba5f2547abe0c5/assessment.json",
+    "release_package_digest": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+    "reward": 0.5,
+    "role": "fault",
+    "status": "matched"
+  }
+]

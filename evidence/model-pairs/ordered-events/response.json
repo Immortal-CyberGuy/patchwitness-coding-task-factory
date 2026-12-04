@@ -1,0 +1,23 @@
+{
+  "rationale": "To support `context_settings={'record_option_order': ('add', 'remove')}`, we need to track option calls during parser processing. When `record_option_order` context setting is provided (or configured on context), we initialize `ctx.option_history = []`. During option parsing (`_Option.process`), if `record_option_order` is set on the context and the processed option's canonical name (or destination parameter name) matches one of the tracked names in `record_option_order`, we append `(canonical_name, str(value))` to `ctx.option_history` in exact order of occurrence. `_Option.process` receives `state` which holds `state.ctx`. We store option records on `ctx.option_history` as option occurrences are processed.",
+  "edits": [
+    {
+      "path": "src/click/core.py",
+      "before": "        self._param_default_explicit = {}\n        self._exit_stack = ExitStack()",
+      "after": "        self._param_default_explicit = {}\n        self._exit_stack = ExitStack()\n        self.option_history = []"
+    },
+    {
+      "path": "src/click/parser.py",
+      "before": "        state.order.append(self.obj)",
+      "after": "        state.order.append(self.obj)\n        ctx = getattr(state, \"ctx\", None)\n        if ctx is not None:\n            record_tracked = getattr(ctx, \"record_option_order\", None) or ctx.command.context_settings.get(\"record_option_order\") if getattr(ctx, \"command\", None) and hasattr(ctx.command, \"context_settings\") else None\n            if record_tracked:\n                param_name = getattr(self.obj, \"name\", None)\n                if param_name in record_tracked:\n                    ctx.option_history.append((param_name, str(value)))"
+    }
+  ],
+  "mutation": [
+    {
+      "path": "src/click/parser.py",
+      "before": "                if param_name in record_tracked:\n                    ctx.option_history.append((param_name, str(value)))",
+      "after": "                if param_name in record_tracked:\n                    if not ctx.option_history or ctx.option_history[-1] != (param_name, str(value)):\n                        ctx.option_history.append((param_name, str(value)))"
+    }
+  ],
+  "fault_rationale": "The mutation deduplicates adjacent identical name/value pairs in `option_history`, violating Requirement 1 ('Retain every occurrence, including adjacent identical name/value pairs').\n\nPublic Input:\nCommand with context_settings={'record_option_order': ('add',)}\nInvocation args: --add=x --add=x\n\nExpected Output (unmutated):\nctx.option_history == [('add', 'x'), ('add', 'x')]\n\nMutated Output:\nctx.option_history == [('add', 'x')]"
+}

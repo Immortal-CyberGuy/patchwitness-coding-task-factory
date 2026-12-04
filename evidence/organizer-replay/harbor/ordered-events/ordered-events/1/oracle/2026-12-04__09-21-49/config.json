@@ -1,0 +1,13 @@
+{
+    "job_name": "2026-12-04__09-21-49",
+    "jobs_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/ordered-events/ordered-events/1/oracle",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "tasks": [
+        {
+            "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/ordered-events"
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "author_supplied": "gemini-3.6-flash",
+  "created_at": "2026-12-04T09:15:09+00:00",
+  "engine": "docker",
+  "error": "docker exited 2\n",
+  "expected": "correct",
+  "image": "sha256:ae845b7f1d276ef33bcf60bd068fd86baedf19fc7bed035145d0c68609688c95",
+  "origin": "Imported patch; authorship is self-reported",
+  "package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+  "patch_digest": "d9abc93fae05680cd2695678e0a9da45fc3326bfda6ed9808381b4b2aefb83df",
+  "pre_grade_rationale": "Tracks spelling in the context. Class declaration references Option before its definition, which should prevent import.",
+  "status": "invalid"
+}

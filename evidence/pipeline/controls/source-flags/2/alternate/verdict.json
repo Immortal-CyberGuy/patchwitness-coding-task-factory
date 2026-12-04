@@ -1,0 +1,80 @@
+{
+  "valid": true,
+  "reward": 1.0,
+  "feature_pass": 9,
+  "feature_total": 9,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 0,
+  "tests": {
+    "test_feature.py::test_behavior[ordinary]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

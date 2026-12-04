@@ -1,0 +1,161 @@
+[
+  {
+    "id": "ordinary",
+    "rule": 3,
+    "steps": [
+      {
+        "argv": [],
+        "expect": {
+          "exit": 0,
+          "value": "text"
+        }
+      },
+      {
+        "argv": [
+          "--json"
+        ],
+        "expect": {
+          "exit": 0,
+          "value": "json"
+        }
+      }
+    ]
+  },
+  {
+    "id": "env-vs-cli",
+    "rule": 2,
+    "steps": [
+      {
+        "argv": [
+          "--table"
+        ],
+        "env": {
+          "REPORT_JSON": "1"
+        },
+        "expect": {
+          "exit": 0,
+          "value": "table"
+        }
+      }
+    ]
+  },
+  {
+    "id": "default-vs-env",
+    "rule": 2,
+    "steps": [
+      {
+        "argv": [],
+        "defaults": {
+          "table": true
+        },
+        "env": {
+          "REPORT_JSON": "1"
+        },
+        "expect": {
+          "exit": 0,
+          "value": "json"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tie-order-0",
+    "rule": 1,
+    "steps": [
+      {
+        "argv": [
+          "--json",
+          "--table"
+        ],
+        "expect": {
+          "called": false,
+          "exit": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "tie-order-1",
+    "rule": 1,
+    "steps": [
+      {
+        "argv": [
+          "--table",
+          "--json"
+        ],
+        "expect": {
+          "called": false,
+          "exit": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "same-flag",
+    "rule": 4,
+    "steps": [
+      {
+        "argv": [
+          "--table",
+          "--table"
+        ],
+        "expect": {
+          "exit": 0,
+          "value": "table"
+        }
+      }
+    ]
+  },
+  {
+    "id": "env-tie",
+    "rule": 1,
+    "steps": [
+      {
+        "argv": [],
+        "env": {
+          "REPORT_JSON": "1",
+          "REPORT_TABLE": "1"
+        },
+        "expect": {
+          "called": false,
+          "exit": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "multiple-groups",
+    "rule": 4,
+    "steps": [
+      {
+        "argv": [
+          "--table",
+          "--loud"
+        ],
+        "env": {
+          "REPORT_JSON": "1",
+          "REPORT_QUIET": "1"
+        },
+        "expect": {
+          "exit": 0,
+          "value": "table+loud"
+        }
+      }
+    ]
+  },
+  {
+    "id": "help",
+    "rule": 4,
+    "steps": [
+      {
+        "argv": [
+          "--help"
+        ],
+        "expect": {
+          "called": false,
+          "exit": 0
+        }
+      }
+    ]
+  }
+]

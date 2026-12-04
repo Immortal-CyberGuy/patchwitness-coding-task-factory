@@ -1,0 +1,68 @@
+{
+  "valid": true,
+  "reward": 1.0,
+  "feature_pass": 6,
+  "feature_total": 6,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 0,
+  "tests": {
+    "test_feature.py::test_behavior[old-and-new]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[once-or-every-use]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[value-is-not-option]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[fresh-invocation]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-and-default]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[mixed-spellings]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_prompt": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_basic_functionality": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_param_squatting_help_option_name": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_option_reusing_help_flag": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_basic.py::test_repr": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

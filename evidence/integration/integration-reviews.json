@@ -1,0 +1,30 @@
+[
+  {
+    "basis": "The matched spelling is recorded on the current context and resets with the next invocation.",
+    "expected": "correct",
+    "family": "alias-warning",
+    "role": "correct",
+    "sha256": "905b9584ce79662bd8a4dbe9b1f355b4f1464e4b93c8dca5502d9d2980c3dde7"
+  },
+  {
+    "basis": "The held-back model mutation bypasses deduplication and warns twice on repeated old spellings.",
+    "expected": "fault",
+    "family": "alias-warning",
+    "role": "fault",
+    "sha256": "4b203759e24930f1bbf8567280e2cbd4bcfbbd834a4524568b8077a08a535acc"
+  },
+  {
+    "basis": "The model's occurrence indices recover separate parsed values for each named option in parse order.",
+    "expected": "correct",
+    "family": "ordered-events",
+    "role": "correct",
+    "sha256": "8c6e0724ccdc9a52ec8197d4a11aeacbb3f0dd330b9dccb9b7428ab12c36bdd4"
+  },
+  {
+    "basis": "The model's membership check drops repeated operations, including non-adjacent ones.",
+    "expected": "fault",
+    "family": "ordered-events",
+    "role": "fault",
+    "sha256": "0b40c6ef3a457b48e1ed02226e86921f149b4a1bab8a336084ba5f2547abe0c5"
+  }
+]

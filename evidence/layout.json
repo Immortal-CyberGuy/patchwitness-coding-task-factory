@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "tasks": [
+    {
+      "environment_digest": "be9bb42ee7211225382ca9f11315a9a544b64c60b6fbbbb1831eac46e6438efe",
+      "family": "source-flags",
+      "features": 9,
+      "metadata": {
+        "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+        "generator": "Team Maggi Coding Task Factory",
+        "license": "BSD-3-Clause",
+        "name": "source-flags",
+        "repository": "https://github.com/pallets/click.git"
+      },
+      "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+      "regression_entries": 8,
+      "starting_pack": "f7dfdb9d456556c39e1ad056d96353340267dacf33aaa6ce0e2fd882ce1c590b"
+    },
+    {
+      "environment_digest": "be9bb42ee7211225382ca9f11315a9a544b64c60b6fbbbb1831eac46e6438efe",
+      "family": "alias-warning",
+      "features": 6,
+      "metadata": {
+        "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+        "generator": "Team Maggi Coding Task Factory",
+        "license": "BSD-3-Clause",
+        "name": "alias-warning",
+        "repository": "https://github.com/pallets/click.git"
+      },
+      "package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+      "regression_entries": 8,
+      "starting_pack": "f7dfdb9d456556c39e1ad056d96353340267dacf33aaa6ce0e2fd882ce1c590b"
+    },
+    {
+      "environment_digest": "be9bb42ee7211225382ca9f11315a9a544b64c60b6fbbbb1831eac46e6438efe",
+      "family": "ordered-events",
+      "features": 8,
+      "metadata": {
+        "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+        "generator": "Team Maggi Coding Task Factory",
+        "license": "BSD-3-Clause",
+        "name": "ordered-events",
+        "repository": "https://github.com/pallets/click.git"
+      },
+      "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+      "regression_entries": 6,
+      "starting_pack": "f7dfdb9d456556c39e1ad056d96353340267dacf33aaa6ce0e2fd882ce1c590b"
+    },
+    {
+      "environment_digest": "be9bb42ee7211225382ca9f11315a9a544b64c60b6fbbbb1831eac46e6438efe",
+      "family": "batch-prompts",
+      "features": 8,
+      "metadata": {
+        "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+        "generator": "Team Maggi Coding Task Factory",
+        "license": "BSD-3-Clause",
+        "name": "batch-prompts",
+        "repository": "https://github.com/pallets/click.git"
+      },
+      "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+      "regression_entries": 8,
+      "starting_pack": "f7dfdb9d456556c39e1ad056d96353340267dacf33aaa6ce0e2fd882ce1c590b"
+    },
+    {
+      "environment_digest": "be9bb42ee7211225382ca9f11315a9a544b64c60b6fbbbb1831eac46e6438efe",
+      "family": "context-choices",
+      "features": 6,
+      "metadata": {
+        "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+        "generator": "Team Maggi Coding Task Factory",
+        "license": "BSD-3-Clause",
+        "name": "context-choices",
+        "repository": "https://github.com/pallets/click.git"
+      },
+      "package_digest": "16cc8e56cfc325eac624f0a8a1260165e7bb300a1af3fbe55ae7822ff8c55c87",
+      "regression_entries": 5,
+      "starting_pack": "f7dfdb9d456556c39e1ad056d96353340267dacf33aaa6ce0e2fd882ce1c590b"
+    }
+  ]
+}

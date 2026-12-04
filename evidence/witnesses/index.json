@@ -1,0 +1,212 @@
+[
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "alias-warning",
+      "--case",
+      "once-or-every-use",
+      "--control",
+      "fault-b",
+      "--out",
+      "runs/witness-alias-warning-fault-b"
+    ],
+    "family": "alias-warning",
+    "file": "alias-warning/fault-b/witness.json",
+    "rule": 1
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "alias-warning",
+      "--case",
+      "old-and-new",
+      "--control",
+      "fault-a",
+      "--out",
+      "runs/witness-alias-warning-fault-a"
+    ],
+    "family": "alias-warning",
+    "file": "alias-warning/fault-a/witness.json",
+    "rule": 2
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "batch-prompts",
+      "--case",
+      "default-no-input",
+      "--control",
+      "fault-b",
+      "--out",
+      "runs/witness-batch-prompts-fault-b"
+    ],
+    "family": "batch-prompts",
+    "file": "batch-prompts/fault-b/witness.json",
+    "rule": 2
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "batch-prompts",
+      "--case",
+      "inherited",
+      "--control",
+      "fault-a",
+      "--out",
+      "runs/witness-batch-prompts-fault-a"
+    ],
+    "family": "batch-prompts",
+    "file": "batch-prompts/fault-a/witness.json",
+    "rule": 1
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "context-choices",
+      "--case",
+      "prefix-rule",
+      "--control",
+      "fault-b",
+      "--out",
+      "runs/witness-context-choices-fault-b"
+    ],
+    "family": "context-choices",
+    "file": "context-choices/fault-b/witness.json",
+    "rule": 1
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "context-choices",
+      "--case",
+      "current-workspace",
+      "--control",
+      "fault-a",
+      "--out",
+      "runs/witness-context-choices-fault-a"
+    ],
+    "family": "context-choices",
+    "file": "context-choices/fault-a/witness.json",
+    "rule": 2
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "ordered-events",
+      "--case",
+      "adjacent-identical",
+      "--control",
+      "fault-b",
+      "--out",
+      "runs/witness-ordered-events-fault-b"
+    ],
+    "family": "ordered-events",
+    "file": "ordered-events/fault-b/witness.json",
+    "rule": 1
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "ordered-events",
+      "--case",
+      "interleaved",
+      "--control",
+      "fault-a",
+      "--out",
+      "runs/witness-ordered-events-fault-a"
+    ],
+    "family": "ordered-events",
+    "file": "ordered-events/fault-a/witness.json",
+    "rule": 2
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "source-flags",
+      "--case",
+      "tie-order-0",
+      "--control",
+      "fault-b",
+      "--out",
+      "runs/witness-source-flags-fault-b"
+    ],
+    "family": "source-flags",
+    "file": "source-flags/fault-b/witness.json",
+    "rule": 1
+  },
+  {
+    "argv": [
+      "python",
+      "-m",
+      "task_factory",
+      "witness",
+      "--run",
+      "release",
+      "--family",
+      "source-flags",
+      "--case",
+      "env-vs-cli",
+      "--control",
+      "fault-a",
+      "--out",
+      "runs/witness-source-flags-fault-a"
+    ],
+    "family": "source-flags",
+    "file": "source-flags/fault-a/witness.json",
+    "rule": 2
+  }
+]

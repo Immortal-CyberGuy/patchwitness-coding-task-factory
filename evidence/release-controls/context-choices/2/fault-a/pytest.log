@@ -1,0 +1,37 @@
+F..F.F.....                                                              [100%]
+=================================== FAILURES ===================================
+_______________________ test_behavior[current-workspace] _______________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--workspace', 'data', 'export', '--format', 'html'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'exit': 0} != {'exit': 2}
+E     {'called': True} != {'called': False}
+E     Use -v to get more diff
+________________________ test_behavior[case-sensitive] _________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--workspace', 'docs', 'export', '--format', 'HTML'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'exit': 0} != {'exit': 2}
+E     {'called': True} != {'called': False}
+E     Use -v to get more diff
+____________________________ test_behavior[unknown] ____________________________
+/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--workspace', 'data', 'export', '--format', 'item-c557b6'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'exit': 0} != {'exit': 2}
+E     {'called': True} != {'called': False}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ::test_behavior[current-workspace] - AssertionError: {'input': {'argv'...
+FAILED ::test_behavior[case-sensitive] - AssertionError: {'input': {'argv': [...
+FAILED ::test_behavior[unknown] - AssertionError: {'input': {'argv': ['--work...
+3 failed, 8 passed in 0.75s

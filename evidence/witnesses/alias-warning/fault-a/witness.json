@@ -1,0 +1,111 @@
+{
+  "case": "old-and-new",
+  "engine": "native",
+  "family": "alias-warning",
+  "mode": "fault-a",
+  "package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "alias-warning",
+    "--case",
+    "old-and-new",
+    "--control",
+    "fault-a",
+    "--out",
+    "runs/witness-alias-warning-fault-a"
+  ],
+  "requirement": "Both spellings parse normally, including --name=value. Write the retired and preferred spellings to stderr in a single warning line per reported use.",
+  "rule": 2,
+  "runs": {
+    "fault-a": {
+      "matches": [
+        true,
+        false
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "--old-output is deprecated. Use --output.\n",
+          "value": "item-ea49a4",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 1
+        },
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "--output is deprecated. Use --output.\n",
+          "value": "item-ea49a4",
+          "warning_names_correct": false,
+          "warning_on_stdout": false,
+          "warnings": 1
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "--old-output is deprecated. Use --output.\n",
+          "value": "item-ea49a4",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 1
+        },
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": "item-ea49a4",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "--old-output",
+        "item-ea49a4"
+      ],
+      "expect": {
+        "exit": 0,
+        "value": "item-ea49a4",
+        "warning_names_correct": true,
+        "warning_on_stdout": false,
+        "warnings": 1
+      }
+    },
+    {
+      "argv": [
+        "--output",
+        "item-ea49a4"
+      ],
+      "expect": {
+        "exit": 0,
+        "value": "item-ea49a4",
+        "warning_names_correct": true,
+        "warning_on_stdout": false,
+        "warnings": 0
+      }
+    }
+  ]
+}

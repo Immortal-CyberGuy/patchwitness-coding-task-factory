@@ -1,0 +1,16 @@
+{
+  "author_supplied": "gemini-3.6-flash",
+  "created_at": "2026-12-04T08:07:20+00:00",
+  "engine": "docker",
+  "expected": "fault",
+  "image": "sha256:ae845b7f1d276ef33bcf60bd068fd86baedf19fc7bed035145d0c68609688c95",
+  "origin": "Imported patch; authorship is self-reported",
+  "package_digest": "ec49e7f7320df0d46c1f381aff8c7f3ee02a0575382a05b38f79b478432bef1f",
+  "patch_digest": "f28c5265ed12f187d6014b1977ea4532a197a7986430426d63508ab1a1a56280",
+  "pre_grade_rationale": "Case-folds completion prefixes. Uppercase H can suggest html even though the contract is case-sensitive.",
+  "reward": 0.8333333333333334,
+  "status": "matched",
+  "witnesses": [
+    "test_feature.py::test_behavior[case-sensitive]"
+  ]
+}

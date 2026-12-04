@@ -1,0 +1,29 @@
+{
+  "expected": "correct",
+  "family": "alias-warning",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "7d45591c7616cacc3484f497755313209d1cb7ec7fa08261201cbebab28d1702",
+  "patch_digest": "d9abc93fae05680cd2695678e0a9da45fc3326bfda6ed9808381b4b2aefb83df",
+  "prompt_sha256": "20f5d59a68b0a0ac73a65703c9a526eb7627cdfb037c4f28301258549060f157",
+  "rationale": "To implement `click.AliasOption` and deprecate long option aliases: 1. Define `AliasOption` subclassing `Option` in `src/click/core.py`. `AliasOption` accepts `deprecated_aliases` (a dictionary mapping old option string to preferred option string). It registers the old aliases as options on itself (or parser) so they parse normally. 2. When `_match_long_opt` in `src/click/parser.py` parses a long option, if `opt` is registered as a deprecated alias on the option object/parser, we write a warning line to stderr (`echo(..., err=True)` or `sys.stderr.write`). To ensure it warns only once per retired spelling per invocation, track warned spellings on the context/invocation state. 3. Export `AliasOption` in `src/click/__init__.py`.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "1m0Sa-PACp6F3LUPhLa-wQc",
+  "shared_response": "../response.json",
+  "started": "2026-12-04T07:37:58+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 1370,
+    "promptTokenCount": 2789,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2789
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 4159
+  }
+}

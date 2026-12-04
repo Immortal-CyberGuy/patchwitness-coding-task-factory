@@ -1,0 +1,18 @@
+{
+  "author_supplied": "gemini-3.6-flash",
+  "created_at": "2026-12-04T09:15:35+00:00",
+  "engine": "docker",
+  "expected": "fault",
+  "image": "sha256:ae845b7f1d276ef33bcf60bd068fd86baedf19fc7bed035145d0c68609688c95",
+  "origin": "Imported patch; authorship is self-reported",
+  "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+  "patch_digest": "d92670544a36cc8c779647c871b073296fcf0f6ddd212b06b997324287756a46",
+  "pre_grade_rationale": "Skips the usage error for ties. Passing both selected flags to the public fixture should succeed incorrectly.",
+  "reward": 0.6666666666666666,
+  "status": "matched",
+  "witnesses": [
+    "test_feature.py::test_behavior[tie-order-0]",
+    "test_feature.py::test_behavior[tie-order-1]",
+    "test_feature.py::test_behavior[env-tie]"
+  ]
+}

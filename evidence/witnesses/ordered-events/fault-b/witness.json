@@ -1,0 +1,134 @@
+{
+  "case": "adjacent-identical",
+  "engine": "native",
+  "family": "ordered-events",
+  "mode": "fault-b",
+  "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "ordered-events",
+    "--case",
+    "adjacent-identical",
+    "--control",
+    "fault-b",
+    "--out",
+    "runs/witness-ordered-events-fault-b"
+  ],
+  "requirement": "Retain every occurrence, including adjacent identical name/value pairs.",
+  "rule": 1,
+  "runs": {
+    "fault-b": {
+      "matches": [
+        false
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": {
+            "add": [
+              "item-9cde4a",
+              "item-9cde4a",
+              "b"
+            ],
+            "events": [
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "add",
+                "b"
+              ]
+            ],
+            "remove": []
+          },
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "",
+          "value": {
+            "add": [
+              "item-9cde4a",
+              "item-9cde4a",
+              "b"
+            ],
+            "events": [
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "add",
+                "item-9cde4a"
+              ],
+              [
+                "add",
+                "b"
+              ]
+            ],
+            "remove": []
+          },
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 0
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "--add=item-9cde4a",
+        "--add=item-9cde4a",
+        "--append=b"
+      ],
+      "env": {},
+      "expect": {
+        "exit": 0,
+        "value": {
+          "add": [
+            "item-9cde4a",
+            "item-9cde4a",
+            "b"
+          ],
+          "events": [
+            [
+              "add",
+              "item-9cde4a"
+            ],
+            [
+              "add",
+              "item-9cde4a"
+            ],
+            [
+              "add",
+              "b"
+            ]
+          ],
+          "remove": []
+        }
+      }
+    }
+  ]
+}

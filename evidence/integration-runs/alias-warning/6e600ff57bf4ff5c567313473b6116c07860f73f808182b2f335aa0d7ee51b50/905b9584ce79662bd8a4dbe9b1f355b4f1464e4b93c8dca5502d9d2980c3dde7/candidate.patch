@@ -1,0 +1,51 @@
+diff --git a/src/click/__init__.py b/src/click/__init__.py
+--- a/src/click/__init__.py
++++ b/src/click/__init__.py
+@@ -13,6 +13,7 @@
+ from .core import Context as Context
+ from .core import Group as Group
+ from .core import Option as Option
++from .retired_option import AliasOption as AliasOption
+ from .core import Parameter as Parameter
+ from .core import ParameterSource as ParameterSource
+ from .decorators import argument as argument
+diff --git a/src/click/parser.py b/src/click/parser.py
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -367,6 +367,21 @@
+             raise NoSuchOption(opt, possibilities=self._long_opt, ctx=self.ctx)
+ 
+         option = self._long_opt[opt]
++        obj = getattr(option, "obj", None)
++        aliases = getattr(obj, "deprecated_aliases", None)
++        if aliases and opt in aliases:
++            ctx = self.ctx
++            if ctx is not None:
++                warned = getattr(ctx, "_warned_deprecated_aliases", None)
++                if warned is None:
++                    warned = set()
++                    setattr(ctx, "_warned_deprecated_aliases", warned)
++                if opt not in warned:
++                    warned.add(opt)
++                    import sys
++                    preferred = aliases[opt]
++                    sys.stderr.write(f"Option '{opt}' is deprecated, use '{preferred}' instead.\n")
++
+         if option.takes_value:
+             # At this point it's safe to modify rargs by injecting the
+             # explicit value, because no exception is raised in this
+diff --git a/src/click/retired_option.py b/src/click/retired_option.py
+new file mode 100644
+--- /dev/null
++++ b/src/click/retired_option.py
+@@ -0,0 +1,10 @@
++from __future__ import annotations
++
++import typing as t
++from .core import Option
++
++class AliasOption(Option):
++    def __init__(self, *args: t.Any, deprecated_aliases: dict[str, str] | None = None, **kwargs: t.Any) -> None:
++        super().__init__(*args, **kwargs)
++        self.deprecated_aliases: dict[str, str] = deprecated_aliases or {}
++        self._warned_aliases: set[str] = set()

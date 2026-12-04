@@ -1,0 +1,28 @@
+{
+  "calls": [
+    {
+      "error": null,
+      "families": [
+        "source-flags",
+        "context-choices"
+      ],
+      "status": "captured"
+    },
+    {
+      "error": null,
+      "families": [
+        "alias-warning"
+      ],
+      "status": "captured"
+    },
+    {
+      "error": "expected an indented block after 'if' statement on line 1397 (src/click/core.py, line 1398)",
+      "families": [
+        "ordered-events"
+      ],
+      "status": "invalid_response"
+    }
+  ],
+  "limit": 15,
+  "previous_reserved_including_catalog": 12
+}

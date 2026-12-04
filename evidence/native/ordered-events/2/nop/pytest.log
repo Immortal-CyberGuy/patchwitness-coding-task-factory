@@ -1,0 +1,140 @@
+FFFFFFFF......                                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[interleaved] __________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+______________________ test_behavior[adjacent-identical] _______________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_____________________ test_behavior[nonadjacent-identical] _____________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_________________________ test_behavior[shared-input] __________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_______________________ test_behavior[alias-and-literal] _______________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+___________________ test_behavior[environment-is-not-event] ____________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_________________________ test_behavior[fresh-history] _________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+_______________________ test_behavior[ignore-untracked] ________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/feature_fixture.py:53: in observe
+    raise result.exception
+src/click/testing.py:686: in invoke
+    return_value = cli.main(args=args or (), prog_name=prog_name, **extra)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1559: in main
+    with self.make_context(prog_name, args, **extra) as ctx:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/core.py:1361: in make_context
+    ctx = self.context_class(self, info_name=info_name, parent=parent, **extra)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: Context.__init__() got an unexpected keyword argument 'record_option_order'
+=========================== short test summary info ============================
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[interleaved]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[adjacent-identical]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[nonadjacent-identical]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[shared-input]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[alias-and-literal]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[environment-is-not-event]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[fresh-history]
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/ordered-events/tests/test_feature.py::test_behavior[ignore-untracked]
+8 failed, 6 passed in 58.82s

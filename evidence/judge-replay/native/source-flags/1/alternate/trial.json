@@ -1,0 +1,85 @@
+{
+  "collection_errors": [],
+  "engine": "native",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [],
+  "feature_pass": 9,
+  "feature_total": 9,
+  "mode": "alternate",
+  "pytest_exit": 0,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "reward": 1.0,
+  "seconds": 2.857,
+  "tests": {
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[ordinary]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

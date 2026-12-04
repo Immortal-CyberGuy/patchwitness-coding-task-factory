@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/source-flags"
+    },
+    "trial_name": "source-flags__w6NcTjW",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/source-flags/source-flags/1/oracle/2026-12-04__09-15-57",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "580c4aaf-ea9a-4f8c-ae98-0d26ae557f28"
+}

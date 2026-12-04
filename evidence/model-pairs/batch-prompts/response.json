@@ -1,0 +1,33 @@
+{
+  "rationale": "To support `allow_option_prompts` in `Context`, we accept `allow_option_prompts: bool | None = None` in `Context.__init__`. If `allow_option_prompts` is not explicitly set (`None`), it inherits from `parent.allow_option_prompts` if parent is present, defaulting to `True`. When `allow_option_prompts` is `False`, interactive option prompts are disabled. In `Option.consume_value`, when `ctx.allow_option_prompts` is `False`, we check if a prompt would normally occur. If the option is required (or prompt_required) and has no usable value, it must raise `MissingParameter(ctx=ctx, param=self)`, which exits with status code 2 before any prompt or callback. If the option has a default or explicit/env value, that value is used immediately without prompting.",
+  "edits": [
+    {
+      "path": "src/click/core.py",
+      "before": "        color: bool | None = None,\n        show_default: bool | None = None,\n    ) -> None:",
+      "after": "        color: bool | None = None,\n        show_default: bool | None = None,\n        allow_option_prompts: bool | None = None,\n    ) -> None:"
+    },
+    {
+      "path": "src/click/core.py",
+      "before": "        if show_default is None and parent is not None:\n            show_default = parent.show_default\n\n        #: Show option default values when formatting help text.\n        self.show_default = show_default",
+      "after": "        if show_default is None and parent is not None:\n            show_default = parent.show_default\n\n        #: Show option default values when formatting help text.\n        self.show_default = show_default\n\n        if allow_option_prompts is None:\n            if parent is not None:\n                allow_option_prompts = parent.allow_option_prompts\n            else:\n                allow_option_prompts = True\n\n        self.allow_option_prompts = allow_option_prompts"
+    },
+    {
+      "path": "src/click/core.py",
+      "before": "        if value is FLAG_NEEDS_VALUE:\n            # If the option allows for a prompt, start an interaction with the user.\n            if self.prompt is not None and not ctx.resilient_parsing:\n                value = self.prompt_for_value(ctx)\n                source = ParameterSource.PROMPT\n            # Else the flag takes its activation value (resolves UNSET).\n            else:\n                value = self.flag_activation_value\n                source = ParameterSource.COMMANDLINE",
+      "after": "        if value is FLAG_NEEDS_VALUE:\n            # If the option allows for a prompt, start an interaction with the user.\n            if self.prompt is not None and not ctx.resilient_parsing:\n                if not ctx.allow_option_prompts:\n                    raise MissingParameter(ctx=ctx, param=self)\n                value = self.prompt_for_value(ctx)\n                source = ParameterSource.PROMPT\n            # Else the flag takes its activation value (resolves UNSET).\n            else:\n                value = self.flag_activation_value\n                source = ParameterSource.COMMANDLINE"
+    },
+    {
+      "path": "src/click/core.py",
+      "before": "        # The value wasn't set, or used the param's default, prompt for one to the user\n        # if prompting is enabled.\n        elif (\n            (value is UNSET or source >= ParameterSource.DEFAULT_MAP)\n            and self.prompt is not None\n            and (self.required or self.prompt_required)\n            and not ctx.resilient_parsing\n        ):\n            value = self.prompt_for_value(ctx)\n            source = ParameterSource.PROMPT",
+      "after": "        # The value wasn't set, or used the param's default, prompt for one to the user\n        # if prompting is enabled.\n        elif (\n            (value is UNSET or source >= ParameterSource.DEFAULT_MAP)\n            and self.prompt is not None\n            and (self.required or self.prompt_required)\n            and not ctx.resilient_parsing\n        ):\n            if not ctx.allow_option_prompts:\n                if value is UNSET:\n                    if self.required or self.prompt_required:\n                        raise MissingParameter(ctx=ctx, param=self)\n            else:\n                value = self.prompt_for_value(ctx)\n                source = ParameterSource.PROMPT"
+    }
+  ],
+  "mutation": [
+    {
+      "path": "src/click/core.py",
+      "before": "        if allow_option_prompts is None:\n            if parent is not None:\n                allow_option_prompts = parent.allow_option_prompts\n            else:\n                allow_option_prompts = True",
+      "after": "        if allow_option_prompts is None:\n            allow_option_prompts = True"
+    }
+  ],
+  "fault_rationale": "The mutation changes the context inheritance logic so that an omitted `allow_option_prompts` always defaults to `True` even if a parent context has `allow_option_prompts=False`. This breaks inheritance of the setting from parent to child contexts.\n\nInput CLI setup:\n```python{"
+}

@@ -1,0 +1,59 @@
+..FFF.FF.........                                                        [100%]
+=================================== FAILURES ===================================
+________________________ test_behavior[default-vs-env] _________________________
+/var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}
+E   assert {'exit': 0, 'value': 'table'} == {'exit': 0, 'value': 'json'}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': 'table'} != {'value': 'json'}
+E     Use -v to get more diff
+__________________________ test_behavior[tie-order-0] __________________________
+/var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'exit': 0} != {'exit': 2}
+E     {'called': True} != {'called': False}
+E     Use -v to get more diff
+__________________________ test_behavior[tie-order-1] __________________________
+/var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'exit': 0} != {'exit': 2}
+E     {'called': True} != {'called': False}
+E     Use -v to get more diff
+____________________________ test_behavior[env-tie] ____________________________
+/var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}
+E     
+E     Differing items:
+E     {'exit': 0} != {'exit': 2}
+E     {'called': True} != {'called': False}
+E     Use -v to get more diff
+________________________ test_behavior[multiple-groups] ________________________
+/var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'value': 'table+loud'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 4}
+E   assert {'exit': 0, '...'table+quiet'} == {'exit': 0, '... 'table+loud'}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'value': 'table+quiet'} != {'value': 'table+loud'}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ../../../var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py::test_behavior[default-vs-env]
+FAILED ../../../var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py::test_behavior[tie-order-0]
+FAILED ../../../var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py::test_behavior[tie-order-1]
+FAILED ../../../var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py::test_behavior[env-tie]
+FAILED ../../../var/tmp/maggi-revision-zbykw0/release/tasks/source-flags/tests/test_feature.py::test_behavior[multiple-groups]
+5 failed, 12 passed in 1.10s

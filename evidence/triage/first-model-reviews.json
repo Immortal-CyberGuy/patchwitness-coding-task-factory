@@ -1,0 +1,16 @@
+[
+  {
+    "family": "source-flags",
+    "role": "fault",
+    "expected": "fault",
+    "sha256": "c1795a43e68ce6159251c832c1a197d781c9817c87483607db07799f4acdd2d7",
+    "basis": "The patch chooses max on Click's parameter-source enum, reversing priority. It also opens a new class in the middle of Command. Existing Command methods move into that subclass. Check regression health before counting this as a behavioral detection."
+  },
+  {
+    "family": "alias-warning",
+    "role": "fault",
+    "expected": "fault",
+    "sha256": "61d0ca8d5a04cbd57007d4d8bd8d541120570a92530ff4b5b0967483c5dae55d",
+    "basis": "The parser emits a warning on each occurrence. The patch also defines AliasOption before its base Option is defined. An import failure would invalidate the trial and cannot count as a detected warning-count error."
+  }
+]

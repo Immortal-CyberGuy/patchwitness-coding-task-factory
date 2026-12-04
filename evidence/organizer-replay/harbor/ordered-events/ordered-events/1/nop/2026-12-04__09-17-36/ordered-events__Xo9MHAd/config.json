@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/ordered-events"
+    },
+    "trial_name": "ordered-events__Xo9MHAd",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/ordered-events/ordered-events/1/nop/2026-12-04__09-17-36",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "586484ee-174c-4557-95bc-7cb9ec02da1a"
+}

@@ -1,0 +1,88 @@
+FFFFFF........                                                           [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[old-and-new] __________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:65: in application
+    @click.option("--output", "--old-output", cls=click.AliasOption,
+                                                  ^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: AliasOption
+_______________________ test_behavior[once-or-every-use] _______________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:65: in application
+    @click.option("--output", "--old-output", cls=click.AliasOption,
+                                                  ^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: AliasOption
+______________________ test_behavior[value-is-not-option] ______________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:65: in application
+    @click.option("--output", "--old-output", cls=click.AliasOption,
+                                                  ^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: AliasOption
+_______________________ test_behavior[fresh-invocation] ________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:65: in application
+    @click.option("--output", "--old-output", cls=click.AliasOption,
+                                                  ^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: AliasOption
+________________________ test_behavior[env-and-default] ________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:65: in application
+    @click.option("--output", "--old-output", cls=click.AliasOption,
+                                                  ^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: AliasOption
+________________________ test_behavior[mixed-spellings] ________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:65: in application
+    @click.option("--output", "--old-output", cls=click.AliasOption,
+                                                  ^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: AliasOption
+=========================== short test summary info ============================
+FAILED ::test_behavior[old-and-new] - AttributeError: AliasOption
+FAILED ::test_behavior[once-or-every-use] - AttributeError: AliasOption
+FAILED ::test_behavior[value-is-not-option] - AttributeError: AliasOption
+FAILED ::test_behavior[fresh-invocation] - AttributeError: AliasOption
+FAILED ::test_behavior[env-and-default] - AttributeError: AliasOption
+FAILED ::test_behavior[mixed-spellings] - AttributeError: AliasOption
+6 failed, 8 passed in 9.24s

@@ -1,0 +1,92 @@
+{
+  "valid": true,
+  "reward": 0.6666666666666666,
+  "feature_pass": 6,
+  "feature_total": 9,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[ordinary]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "raised_in_click": false,
+      "message": "{'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'exit': 0} != {'exit': 2}\n  {'called': True} != {'called': False}\n  Use -v to get more diff",
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'exit': 0} != {'exit': 2}\nE     {'called': True} != {'called': False}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "raised_in_click": false,
+      "message": "{'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'exit': 0} != {'exit': 2}\n  {'called': True} != {'called': False}\n  Use -v to get more diff",
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'exit': 0} != {'exit': 2}\nE     {'called': True} != {'called': False}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AssertionError",
+      "raised_in_click": false,
+      "message": "{'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'exit': 0} != {'exit': 2}\n  {'called': True} != {'called': False}\n  Use -v to get more diff",
+      "detail": "/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'exit': 0} != {'exit': 2}\nE     {'called': True} != {'called': False}\nE     Use -v to get more diff"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

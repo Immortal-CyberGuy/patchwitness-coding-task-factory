@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/alias-warning"
+    },
+    "trial_name": "alias-warning__EBf5kGc",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/alias-warning/alias-warning/1/oracle/2026-12-04__09-15-57",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "da7bed40-f158-4e08-aba8-c01cd154a77c"
+}

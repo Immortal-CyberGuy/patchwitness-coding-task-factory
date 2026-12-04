@@ -1,0 +1,190 @@
+{
+  "created_at": "2026-12-04T09:37:59+00:00",
+  "definition": "Execution, repeated controls, reviewed external positives and negatives, and variation. Raw model pairs are also reported separately.",
+  "global_checks": {
+    "byte_identical_regeneration": true,
+    "factory_tests": true,
+    "five_distinct_families": true,
+    "fresh_variant": true,
+    "full_upstream_suite": true,
+    "grader_calibration": true,
+    "official_harbor": true,
+    "one_command_pipeline": true,
+    "post_freeze_seed": true,
+    "repeated_docker_controls": true
+  },
+  "status": "passed",
+  "tasks": [
+    {
+      "built_in_control_matrix": true,
+      "container_runs": 10,
+      "execution_gate": true,
+      "external_controls": {
+        "integration": [],
+        "raw": [
+          {
+            "kind": "correct",
+            "receipt": "external/source-flags/c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e/d52d42e6ec96c872f9ec3db94f1e4c861c38af96ac579989614f469e6ee0fb17/assessment.json",
+            "reward": 1.0
+          },
+          {
+            "kind": "fault",
+            "receipt": "external/source-flags/c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e/d92670544a36cc8c779647c871b073296fcf0f6ddd212b06b997324287756a46/assessment.json",
+            "reward": 0.6666666666666666
+          }
+        ]
+      },
+      "family": "source-flags",
+      "feature_checks": 9,
+      "official": {
+        "nop": 0.0,
+        "oracle": 1.0
+      },
+      "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+      "replayed_fault_witnesses": [
+        "fault-a",
+        "fault-b"
+      ],
+      "reviewed_control_pair_verified": true,
+      "unmodified_model_pair_verified": true
+    },
+    {
+      "built_in_control_matrix": true,
+      "container_runs": 10,
+      "execution_gate": true,
+      "external_controls": {
+        "integration": [
+          {
+            "kind": "correct",
+            "receipt": "integration-runs/alias-warning/6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50/905b9584ce79662bd8a4dbe9b1f355b4f1464e4b93c8dca5502d9d2980c3dde7/assessment.json",
+            "reward": 1.0
+          },
+          {
+            "kind": "fault",
+            "receipt": "integration-runs/alias-warning/6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50/4b203759e24930f1bbf8567280e2cbd4bcfbbd834a4524568b8077a08a535acc/assessment.json",
+            "reward": 0.8333333333333334
+          }
+        ],
+        "raw": [
+          {
+            "kind": "fault",
+            "receipt": "external/alias-warning/6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50/854179e17f4e104ce49f6773ad67434af09848a750e41a6f8395898f246106f9/assessment.json",
+            "reward": 0.8333333333333334
+          }
+        ]
+      },
+      "family": "alias-warning",
+      "feature_checks": 6,
+      "official": {
+        "nop": 0.0,
+        "oracle": 1.0
+      },
+      "package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+      "replayed_fault_witnesses": [
+        "fault-a",
+        "fault-b"
+      ],
+      "reviewed_control_pair_verified": true,
+      "unmodified_model_pair_verified": false
+    },
+    {
+      "built_in_control_matrix": true,
+      "container_runs": 10,
+      "execution_gate": true,
+      "external_controls": {
+        "integration": [
+          {
+            "kind": "correct",
+            "receipt": "integration-runs/ordered-events/adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200/8c6e0724ccdc9a52ec8197d4a11aeacbb3f0dd330b9dccb9b7428ab12c36bdd4/assessment.json",
+            "reward": 1.0
+          },
+          {
+            "kind": "fault",
+            "receipt": "integration-runs/ordered-events/adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200/0b40c6ef3a457b48e1ed02226e86921f149b4a1bab8a336084ba5f2547abe0c5/assessment.json",
+            "reward": 0.5
+          }
+        ],
+        "raw": []
+      },
+      "family": "ordered-events",
+      "feature_checks": 8,
+      "official": {
+        "nop": 0.0,
+        "oracle": 1.0
+      },
+      "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+      "replayed_fault_witnesses": [
+        "fault-a",
+        "fault-b"
+      ],
+      "reviewed_control_pair_verified": true,
+      "unmodified_model_pair_verified": false
+    },
+    {
+      "built_in_control_matrix": true,
+      "container_runs": 10,
+      "execution_gate": true,
+      "external_controls": {
+        "integration": [],
+        "raw": [
+          {
+            "kind": "correct",
+            "receipt": "external/batch-prompts/fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d/661091bea929c54aad0365ecc46da692778f6f26b3b7436d5c8ff13a7d139da4/assessment.json",
+            "reward": 1.0
+          },
+          {
+            "kind": "fault",
+            "receipt": "external/batch-prompts/fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d/4db3bc72fa80c4fa77a6bfc4300b19bad432578d01e4ad4af78c4b35b936db6f/assessment.json",
+            "reward": 0.875
+          }
+        ]
+      },
+      "family": "batch-prompts",
+      "feature_checks": 8,
+      "official": {
+        "nop": 0.0,
+        "oracle": 1.0
+      },
+      "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+      "replayed_fault_witnesses": [
+        "fault-a",
+        "fault-b"
+      ],
+      "reviewed_control_pair_verified": true,
+      "unmodified_model_pair_verified": true
+    },
+    {
+      "built_in_control_matrix": true,
+      "container_runs": 10,
+      "execution_gate": true,
+      "external_controls": {
+        "integration": [],
+        "raw": [
+          {
+            "kind": "correct",
+            "receipt": "external/context-choices/16cc8e56cfc325eac624f0a8a1260165e7bb300a1af3fbe55ae7822ff8c55c87/8ec681101cead287e13d2b57565a5986cf29f2d46bf067516de99fecfceb4032/assessment.json",
+            "reward": 1.0
+          },
+          {
+            "kind": "fault",
+            "receipt": "external/context-choices/16cc8e56cfc325eac624f0a8a1260165e7bb300a1af3fbe55ae7822ff8c55c87/f28c5265ed12f187d6014b1977ea4532a197a7986430426d63508ab1a1a56280/assessment.json",
+            "reward": 0.8333333333333334
+          }
+        ]
+      },
+      "family": "context-choices",
+      "feature_checks": 6,
+      "official": {
+        "nop": 0.0,
+        "oracle": 1.0
+      },
+      "package_digest": "16cc8e56cfc325eac624f0a8a1260165e7bb300a1af3fbe55ae7822ff8c55c87",
+      "replayed_fault_witnesses": [
+        "fault-a",
+        "fault-b"
+      ],
+      "reviewed_control_pair_verified": true,
+      "unmodified_model_pair_verified": true
+    }
+  ]
+}

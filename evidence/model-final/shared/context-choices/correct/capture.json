@@ -1,0 +1,31 @@
+{
+  "expected": "correct",
+  "family": "context-choices",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "ec49e7f7320df0d46c1f381aff8c7f3ee02a0575382a05b38f79b478432bef1f",
+  "patch_digest": "8ec681101cead287e13d2b57565a5986cf29f2d46bf067516de99fecfceb4032",
+  "prompt_sha256": "d1017bf602f95452ab2b6da6db06414315f30b022350d5cce76687acc4b4e882",
+  "rationale": "Implement `ContextChoice` subclassing `ParamType` in `src/click/context_choice.py` and export it in `src/click/__init__.py`. `ContextChoice` takes a `provider` callable. In `convert`, call `provider(ctx)` to get choices. If `value` is not in choices, call `self.fail`. In `shell_complete`, evaluate choices from `provider(ctx)` and return `[CompletionItem(c) for c in choices if c.startswith(incomplete)]`.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "-HASa7yuDJW_z7sPppCtgAk",
+  "started": "2026-12-04T07:51:19+00:00",
+  "status": "captured",
+  "tasks": {
+    "source-flags": "captured"
+  },
+  "usage": {
+    "candidatesTokenCount": 1508,
+    "promptTokenCount": 5179,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5179
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 6687
+  }
+}

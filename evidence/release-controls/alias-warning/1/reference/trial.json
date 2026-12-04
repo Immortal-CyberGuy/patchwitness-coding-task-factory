@@ -1,0 +1,73 @@
+{
+  "collection_errors": [],
+  "engine": "docker",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [],
+  "feature_pass": 6,
+  "feature_total": 6,
+  "mode": "reference",
+  "pytest_exit": 0,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "reward": 1.0,
+  "seconds": 36.18,
+  "tests": {
+    "test_feature.py::test_behavior[env-and-default]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[fresh-invocation]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[mixed-spellings]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[old-and-new]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[once-or-every-use]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[value-is-not-option]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_basic_functionality": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_option_reusing_help_flag": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_param_squatting_help_option_name": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_basic.py::test_repr": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_prompt": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

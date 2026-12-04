@@ -1,0 +1,74 @@
+{
+  "valid": true,
+  "reward": 0.0,
+  "feature_pass": 0,
+  "feature_total": 6,
+  "regression_pass": 5,
+  "regression_total": 5,
+  "pytest_exit": 1,
+  "tests": {
+    "test_feature.py::test_behavior[current-workspace]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "ContextChoice",
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:70: in application\n    @click.option(\"--format\", \"fmt\", required=True, type=click.ContextChoice(lambda ctx: domains[ctx.parent.params[\"workspace\"]]))\n                                                         ^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: ContextChoice"
+    },
+    "test_feature.py::test_behavior[suggested-values-parse]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "ContextChoice",
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:70: in application\n    @click.option(\"--format\", \"fmt\", required=True, type=click.ContextChoice(lambda ctx: domains[ctx.parent.params[\"workspace\"]]))\n                                                         ^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: ContextChoice"
+    },
+    "test_feature.py::test_behavior[prefix-rule]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "ContextChoice",
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:70: in application\n    @click.option(\"--format\", \"fmt\", required=True, type=click.ContextChoice(lambda ctx: domains[ctx.parent.params[\"workspace\"]]))\n                                                         ^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: ContextChoice"
+    },
+    "test_feature.py::test_behavior[case-sensitive]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "ContextChoice",
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:70: in application\n    @click.option(\"--format\", \"fmt\", required=True, type=click.ContextChoice(lambda ctx: domains[ctx.parent.params[\"workspace\"]]))\n                                                         ^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: ContextChoice"
+    },
+    "test_feature.py::test_behavior[context-switch]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "ContextChoice",
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:70: in application\n    @click.option(\"--format\", \"fmt\", required=True, type=click.ContextChoice(lambda ctx: domains[ctx.parent.params[\"workspace\"]]))\n                                                         ^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: ContextChoice"
+    },
+    "test_feature.py::test_behavior[unknown]": {
+      "status": "failed",
+      "phase": "call",
+      "exception": "AttributeError",
+      "message": "ContextChoice",
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/test_feature.py:14: in test_behavior\n    for step, actual in zip(case[\"steps\"], observe(case[\"steps\"]), strict=True):\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:37: in observe\n    commands[policies] = application(received.append, *policies)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/context-choices/tests/feature_fixture.py:70: in application\n    @click.option(\"--format\", \"fmt\", required=True, type=click.ContextChoice(lambda ctx: domains[ctx.parent.params[\"workspace\"]]))\n                                                         ^^^^^^^^^^^^^^^^^^^\nsrc/click/__init__.py:144: in __getattr__\n    raise AttributeError(name)\nE   AttributeError: ContextChoice"
+    },
+    "tests/test_types/test_Choice.py::test_choice_get_invalid_choice_message": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_type_choice": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_choice_special_characters": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_choice_conflicting_prefix": {
+      "status": "passed",
+      "phase": "call"
+    },
+    "tests/test_shell_completion.py::test_command": {
+      "status": "passed",
+      "phase": "call"
+    }
+  },
+  "collection_errors": []
+}

@@ -1,0 +1,73 @@
+{
+  "collection_errors": [],
+  "engine": "docker",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [],
+  "feature_pass": 8,
+  "feature_total": 8,
+  "mode": "reference",
+  "pytest_exit": 0,
+  "regression_pass": 6,
+  "regression_total": 6,
+  "reward": 1.0,
+  "seconds": 12.742,
+  "tests": {
+    "test_feature.py::test_behavior[adjacent-identical]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[alias-and-literal]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[environment-is-not-event]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[fresh-history]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[ignore-untracked]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[interleaved]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[nonadjacent-identical]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[shared-input]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_multiple_envvar": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_multiple_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_parser.py::test_parser_collects_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_parser.py::test_parser_default_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

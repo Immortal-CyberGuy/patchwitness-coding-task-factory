@@ -1,0 +1,17 @@
+...F............                                                         [100%]
+=================================== FAILURES ===================================
+___________________________ test_behavior[inherited] ___________________________
+/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['child'], 'expect': {'called': False, 'exit': 2, 'read': False}, 'stdin': 'abc
+E     '}, 'observed': {'called': True, 'exit': 0, 'read': True, 'stderr': '', ...}, 'rule': 1}
+E   assert {'called': Tr... 'read': True} == {'called': Fa...'read': False}
+E     
+E     Differing items:
+E     {'exit': 0} != {'exit': 2}
+E     {'called': True} != {'called': False}
+E     {'read': True} != {'read': False}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ../../../mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/batch-prompts/tests/test_feature.py::test_behavior[inherited]
+1 failed, 15 passed in 5.37s

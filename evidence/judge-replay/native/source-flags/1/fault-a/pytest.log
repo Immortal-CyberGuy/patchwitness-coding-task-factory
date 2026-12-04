@@ -1,0 +1,49 @@
+.FF....F.........                                                        [100%]
+=================================== FAILURES ===================================
+__________________________ test_behavior[env-vs-cli] ___________________________
+/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--table'], 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'table'}}, 'observed': {'c..."Usage: report [OPTIONS]
+E     Try 'report --help' for help.
+E     
+E     Error: Conflicting options: json, table
+E     ", ...}, 'rule': 2}
+E   assert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'table'}
+E     
+E     Differing items:
+E     {'value': None} != {'value': 'table'}
+E     {'exit': 2} != {'exit': 0}
+E     Use -v to get more diff
+________________________ test_behavior[default-vs-env] _________________________
+/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'..."Usage: report [OPTIONS]
+E     Try 'report --help' for help.
+E     
+E     Error: Conflicting options: json, table
+E     ", ...}, 'rule': 2}
+E   assert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'json'}
+E     
+E     Differing items:
+E     {'value': None} != {'value': 'json'}
+E     {'exit': 2} != {'exit': 0}
+E     Use -v to get more diff
+________________________ test_behavior[multiple-groups] ________________________
+/var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py:17: in test_behavior
+    assert measured == expected, {"rule": case["rule"], "input": step, "observed": actual}
+E   AssertionError: {'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'val..."Usage: report [OPTIONS]
+E     Try 'report --help' for help.
+E     
+E     Error: Conflicting options: json, table
+E     ", ...}, 'rule': 4}
+E   assert {'exit': 2, 'value': None} == {'exit': 0, '... 'table+loud'}
+E     
+E     Differing items:
+E     {'value': None} != {'value': 'table+loud'}
+E     {'exit': 2} != {'exit': 0}
+E     Use -v to get more diff
+=========================== short test summary info ============================
+FAILED ../../../var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py::test_behavior[env-vs-cli]
+FAILED ../../../var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py::test_behavior[default-vs-env]
+FAILED ../../../var/tmp/maggi-judge-9V4S5o/product/release/tasks/source-flags/tests/test_feature.py::test_behavior[multiple-groups]
+3 failed, 14 passed in 1.37s

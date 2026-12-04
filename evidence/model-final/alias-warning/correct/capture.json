@@ -1,0 +1,28 @@
+{
+  "expected": "correct",
+  "family": "alias-warning",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "4c9e1f51301e54ff973ce2dd3142ed6547f8f8366daf50102515ef7c7301432f",
+  "patch_digest": "5c89e1e0cd588aa858d22be51cd0b531a5dbd296412291af1604de2b00a2bf2a",
+  "prompt_sha256": "6ebf872d113f8a94f20747556eaefdb0dea61d9f18e55c77ca0e6981e2c751bb",
+  "rationale": "Implement `AliasOption` in `src/click/retired_option.py` inheriting from `Option`. When `_match_long_opt` in `parser.py` parses a long option, check if the matching `Option` object has `deprecated_aliases` and if the matched option `opt` is a retired spelling key in `deprecated_aliases`. If so, warn once per retired spelling per invocation to stderr (using `sys.stderr.write` or similar), reporting the retired spelling and its preferred spelling.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "AXESa5brFpveg8UPjZ7LwA0",
+  "started": "2026-12-04T07:51:29+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 699,
+    "promptTokenCount": 2856,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2856
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 3555
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "expected": "correct",
+  "family": "source-flags",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "5207e2586f6a2b3fd72690ae4cadb42d2571e79153075ceab0c4d17e4ba20070",
+  "patch_digest": "4affe0833c376160489bf409a3be78ec18d38be64a54f96941a620ad0d62d7ba",
+  "prompt_sha256": "d78691bdd35629c76b8168d1a35b8228409a9272c28fb57194189d0df38f7b2f",
+  "rationale": "Implement `SourceAwareCommand` subclassing `Command` that handles `exclusive_groups`. During `parse_args`, after base parameter parsing and standard default processing, resolve exclusive groups using parameter sources from `Context.get_parameter_source`. For each group in `exclusive_groups`, filter member parameters that evaluate to truthy in `ctx.params`. Group truthy members by their source priority (`ParameterSource` member value). If at the strongest priority source present for that group, more than 1 option is set, raise a `UsageError` (which exits with status 2). If exactly 1 option is set at the strongest source, keep that option true and set all other options in that group to False. If no members are active (truthy), preserve ordinary defaults. Export `SourceAwareCommand` in `click/__init__.py`.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "tW0Sa_O0KoPB4-EP0bvaoAc",
+  "shared_response": "../response.json",
+  "started": "2026-12-04T07:37:24+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 1212,
+    "promptTokenCount": 2718,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2718
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 3930
+  }
+}

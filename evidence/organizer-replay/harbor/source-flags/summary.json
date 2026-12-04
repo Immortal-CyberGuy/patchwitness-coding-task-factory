@@ -1,0 +1,58 @@
+{
+  "docker_server": "26.1.5+dfsg1",
+  "engine": "Harbor",
+  "installed_version": "0.25.0",
+  "required_version": "0.25.0",
+  "started_at": "2026-12-04T09:14:39+00:00",
+  "status": "passed",
+  "trials": [
+    {
+      "agent": "nop",
+      "command": [
+        "/var/tmp/maggi-direct-XPkHTb/venv/bin/harbor",
+        "run",
+        "-p",
+        "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/source-flags",
+        "-a",
+        "nop",
+        "-k",
+        "1",
+        "-o",
+        "/var/tmp/maggi-direct-XPkHTb/results/harbor/source-flags/source-flags/1/nop",
+        "--no-delete",
+        "-y"
+      ],
+      "family": "source-flags",
+      "job_seconds": 75.582,
+      "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+      "rep": 1,
+      "result": "source-flags/1/nop/2026-12-04__09-14-44/source-flags__xSDHiKf/result.json",
+      "reward": 0.0,
+      "valid": true
+    },
+    {
+      "agent": "oracle",
+      "command": [
+        "/var/tmp/maggi-direct-XPkHTb/venv/bin/harbor",
+        "run",
+        "-p",
+        "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/source-flags",
+        "-a",
+        "oracle",
+        "-k",
+        "1",
+        "-o",
+        "/var/tmp/maggi-direct-XPkHTb/results/harbor/source-flags/source-flags/1/oracle",
+        "--no-delete",
+        "-y"
+      ],
+      "family": "source-flags",
+      "job_seconds": 93.175,
+      "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+      "rep": 1,
+      "result": "source-flags/1/oracle/2026-12-04__09-15-57/source-flags__w6NcTjW/result.json",
+      "reward": 1.0,
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Case-sensitive uppercase input under token normalization: 2 ''
+Candidate-side regression: {'valid': True, 'reward': 0.0, 'feature_pass': 1, 'regression_pass': 0}

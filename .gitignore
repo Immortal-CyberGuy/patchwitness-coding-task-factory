@@ -1,0 +1,10 @@
+.work/
+.venv/
+work/
+runs/
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.egg-info/
+*.partial/

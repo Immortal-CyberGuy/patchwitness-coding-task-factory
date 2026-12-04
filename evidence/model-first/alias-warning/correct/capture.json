@@ -1,0 +1,27 @@
+{
+  "error": "Expecting value: line 1 column 1 (char 0)",
+  "expected": "correct",
+  "family": "alias-warning",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "7d45591c7616cacc3484f497755313209d1cb7ec7fa08261201cbebab28d1702",
+  "prompt_sha256": "3792911ded66a8acfc38c3f0df8ac12f4e50f91b50e7bd5fe124f026d7f657ff",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "o2wSa4v0JeamjuMPr_zt8AI",
+  "started": "2026-12-04T07:32:51+00:00",
+  "status": "invalid_response",
+  "usage": {
+    "candidatesTokenCount": 328,
+    "promptTokenCount": 2713,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2713
+      }
+    ],
+    "serviceTier": "standard",
+    "thoughtsTokenCount": 7860,
+    "totalTokenCount": 10901
+  }
+}

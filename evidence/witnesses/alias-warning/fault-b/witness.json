@@ -1,0 +1,76 @@
+{
+  "case": "once-or-every-use",
+  "engine": "native",
+  "family": "alias-warning",
+  "mode": "fault-b",
+  "package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+  "replay_argv": [
+    "python",
+    "-m",
+    "task_factory",
+    "witness",
+    "--run",
+    "release",
+    "--family",
+    "alias-warning",
+    "--case",
+    "once-or-every-use",
+    "--control",
+    "fault-b",
+    "--out",
+    "runs/witness-alias-warning-fault-b"
+  ],
+  "requirement": "Warn once per retired spelling per invocation, even if the spelling occurs twice.",
+  "rule": 1,
+  "runs": {
+    "fault-b": {
+      "matches": [
+        false
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "--old-output is deprecated. Use --output.\n--old-output is deprecated. Use --output.\n",
+          "value": "b",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 2
+        }
+      ]
+    },
+    "reference": {
+      "matches": [
+        true
+      ],
+      "observed": [
+        {
+          "called": true,
+          "exit": 0,
+          "read": false,
+          "stderr": "--old-output is deprecated. Use --output.\n",
+          "value": "b",
+          "warning_names_correct": true,
+          "warning_on_stdout": false,
+          "warnings": 1
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "--old-output=a",
+        "--old-output=b"
+      ],
+      "expect": {
+        "exit": 0,
+        "value": "b",
+        "warning_names_correct": true,
+        "warning_on_stdout": false,
+        "warnings": 1
+      }
+    }
+  ]
+}

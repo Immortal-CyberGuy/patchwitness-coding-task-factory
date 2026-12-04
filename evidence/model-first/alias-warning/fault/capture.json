@@ -1,0 +1,28 @@
+{
+  "expected": "fault",
+  "family": "alias-warning",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "7d45591c7616cacc3484f497755313209d1cb7ec7fa08261201cbebab28d1702",
+  "patch_digest": "61d0ca8d5a04cbd57007d4d8bd8d541120570a92530ff4b5b0967483c5dae55d",
+  "prompt_sha256": "b074af21dc4630a41761e58dded40e695fdddc2a82685cb5edb5085ba52f5049",
+  "rationale": "Rule broken: Rule 1 ('Warn once per retired spelling per invocation, even if the spelling occurs twice.'). Witness: Invoking a command with multiple occurrences of a deprecated alias (e.g. `--old-output=a --old-output=b`) emits a warning line for every occurrence rather than deduplicating warnings per retired spelling per invocation.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "4GwSa4mDMaTWz7sPu6vvsQM",
+  "started": "2026-12-04T07:33:52+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 712,
+    "promptTokenCount": 2738,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2738
+      }
+    ],
+    "serviceTier": "standard",
+    "thoughtsTokenCount": 3867,
+    "totalTokenCount": 7317
+  }
+}

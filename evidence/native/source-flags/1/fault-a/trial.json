@@ -1,0 +1,98 @@
+{
+  "collection_errors": [],
+  "engine": "native",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [
+    "test_feature.py::test_behavior[env-vs-cli]",
+    "test_feature.py::test_behavior[default-vs-env]",
+    "test_feature.py::test_behavior[multiple-groups]"
+  ],
+  "feature_pass": 6,
+  "feature_total": 9,
+  "mode": "fault-a",
+  "pytest_exit": 1,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "reward": 0.6666666666666666,
+  "seconds": 26.871,
+  "tests": {
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'...\"Usage: report [OPTIONS]\nE     Try 'report --help' for help.\nE     \nE     Error: Conflicting options: json, table\nE     \", ...}, 'rule': 2}\nE   assert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'json'}\nE     \nE     Differing items:\nE     {'value': None} != {'value': 'json'}\nE     {'exit': 2} != {'exit': 0}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'...\"Usage: report [OPTIONS]\n  Try 'report --help' for help.\n  \n  Error: Conflicting options: json, table\n  \", ...}, 'rule': 2}\nassert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'json'}\n  \n  Differing items:\n  {'value': None} != {'value': 'json'}\n  {'exit': 2} != {'exit': 0}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table'], 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'table'}}, 'observed': {'c...\"Usage: report [OPTIONS]\nE     Try 'report --help' for help.\nE     \nE     Error: Conflicting options: json, table\nE     \", ...}, 'rule': 2}\nE   assert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'table'}\nE     \nE     Differing items:\nE     {'value': None} != {'value': 'table'}\nE     {'exit': 2} != {'exit': 0}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table'], 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'table'}}, 'observed': {'c...\"Usage: report [OPTIONS]\n  Try 'report --help' for help.\n  \n  Error: Conflicting options: json, table\n  \", ...}, 'rule': 2}\nassert {'exit': 2, 'value': None} == {'exit': 0, 'value': 'table'}\n  \n  Differing items:\n  {'value': None} != {'value': 'table'}\n  {'exit': 2} != {'exit': 0}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'val...\"Usage: report [OPTIONS]\nE     Try 'report --help' for help.\nE     \nE     Error: Conflicting options: json, table\nE     \", ...}, 'rule': 4}\nE   assert {'exit': 2, 'value': None} == {'exit': 0, '... 'table+loud'}\nE     \nE     Differing items:\nE     {'value': None} != {'value': 'table+loud'}\nE     {'exit': 2} != {'exit': 0}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'val...\"Usage: report [OPTIONS]\n  Try 'report --help' for help.\n  \n  Error: Conflicting options: json, table\n  \", ...}, 'rule': 4}\nassert {'exit': 2, 'value': None} == {'exit': 0, '... 'table+loud'}\n  \n  Differing items:\n  {'value': None} != {'value': 'table+loud'}\n  {'exit': 2} != {'exit': 0}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[ordinary]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

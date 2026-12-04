@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags"
+    },
+    "trial_name": "source-flags__mW6jdWH",
+    "trials_dir": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/evidence/harbor/source-flags/1/nop/2026-12-04__07-33-59",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "6e70d4bf-a813-4d65-b48b-33f29bf23ba8"
+}

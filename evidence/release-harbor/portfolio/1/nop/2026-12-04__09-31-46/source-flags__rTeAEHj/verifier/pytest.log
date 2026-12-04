@@ -1,0 +1,130 @@
+FFFFFFFFF........                                                        [100%]
+=================================== FAILURES ===================================
+___________________________ test_behavior[ordinary] ____________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+__________________________ test_behavior[env-vs-cli] ___________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+________________________ test_behavior[default-vs-env] _________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+__________________________ test_behavior[tie-order-0] __________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+__________________________ test_behavior[tie-order-1] __________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+___________________________ test_behavior[same-flag] ___________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+____________________________ test_behavior[env-tie] ____________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+________________________ test_behavior[multiple-groups] ________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+_____________________________ test_behavior[help] ______________________________
+/tests/test_feature.py:14: in test_behavior
+    for step, actual in zip(case["steps"], observe(case["steps"]), strict=True):
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:37: in observe
+    commands[policies] = application(received.append, *policies)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/feature_fixture.py:64: in application
+    @click.command(cls=click.SourceAwareCommand, exclusive_groups=[("json", "table"), ("loud", "quiet")])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/__init__.py:144: in __getattr__
+    raise AttributeError(name)
+E   AttributeError: SourceAwareCommand
+=========================== short test summary info ============================
+FAILED ::test_behavior[ordinary] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[env-vs-cli] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[default-vs-env] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[tie-order-0] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[tie-order-1] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[same-flag] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[env-tie] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[multiple-groups] - AttributeError: SourceAwareCommand
+FAILED ::test_behavior[help] - AttributeError: SourceAwareCommand
+9 failed, 8 passed in 2.41s

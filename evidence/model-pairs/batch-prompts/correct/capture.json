@@ -1,0 +1,29 @@
+{
+  "expected": "correct",
+  "family": "batch-prompts",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "113d2126b4b1b226940d5181f98c337572384d3fe29a1fcea43765dda12c33f9",
+  "patch_digest": "661091bea929c54aad0365ecc46da692778f6f26b3b7436d5c8ff13a7d139da4",
+  "prompt_sha256": "1042151b8d2076479ef41fe824dc5756b527d8f858d215c2e0d75355b99ca9cf",
+  "rationale": "To support `allow_option_prompts` in `Context`, we accept `allow_option_prompts: bool | None = None` in `Context.__init__`. If `allow_option_prompts` is not explicitly set (`None`), it inherits from `parent.allow_option_prompts` if parent is present, defaulting to `True`. When `allow_option_prompts` is `False`, interactive option prompts are disabled. In `Option.consume_value`, when `ctx.allow_option_prompts` is `False`, we check if a prompt would normally occur. If the option is required (or prompt_required) and has no usable value, it must raise `MissingParameter(ctx=ctx, param=self)`, which exits with status code 2 before any prompt or callback. If the option has a default or explicit/env value, that value is used immediately without prompting.",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "FG4Sa5ndE6ei694P8O64yAg",
+  "shared_response": "../response.json",
+  "started": "2026-12-04T07:39:00+00:00",
+  "status": "captured",
+  "usage": {
+    "candidatesTokenCount": 1309,
+    "promptTokenCount": 5779,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5779
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 7088
+  }
+}

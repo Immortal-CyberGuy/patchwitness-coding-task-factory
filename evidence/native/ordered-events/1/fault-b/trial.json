@@ -1,0 +1,18 @@
+{
+  "diagnostic": {
+    "feature_pass": 0,
+    "feature_total": 8,
+    "infrastructure_error": "pytest exceeded 180 seconds",
+    "regression_pass": 0,
+    "regression_total": 6,
+    "reward": null,
+    "valid": false
+  },
+  "engine": "native",
+  "error": "/opt/maggi-native/bin/python exited 2\n",
+  "expected_outcome": false,
+  "mode": "fault-b",
+  "reward": null,
+  "seconds": 225.603,
+  "valid": false
+}

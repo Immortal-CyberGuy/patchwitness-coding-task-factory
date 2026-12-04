@@ -1,0 +1,18 @@
+{
+    "job_name": "2026-12-04__09-17-36",
+    "jobs_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/ordered-events/ordered-events/1/nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/ordered-events"
+        }
+    ]
+}

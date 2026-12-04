@@ -1,0 +1,11 @@
+{
+  "expected": "fault",
+  "family": "ordered-events",
+  "grader_feedback": false,
+  "package_digest": "5b4709677973f95b78d0c11b639d398bcdb3b6bf0a5bad3722eb5c62d85943c2",
+  "prompt_sha256": "00a23c13d7c39883ea3bfadb5cdb358de450ad9df52b097865f79ef30f380baf",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "started": "2026-12-04T07:35:16+00:00",
+  "status": "requesting"
+}

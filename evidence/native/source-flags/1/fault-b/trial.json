@@ -1,0 +1,106 @@
+{
+  "collection_errors": [],
+  "engine": "native",
+  "expected_outcome": true,
+  "failed_behavior_assertions": [
+    "test_feature.py::test_behavior[default-vs-env]",
+    "test_feature.py::test_behavior[tie-order-0]",
+    "test_feature.py::test_behavior[tie-order-1]",
+    "test_feature.py::test_behavior[env-tie]",
+    "test_feature.py::test_behavior[multiple-groups]"
+  ],
+  "feature_pass": 4,
+  "feature_total": 9,
+  "mode": "fault-b",
+  "pytest_exit": 1,
+  "regression_pass": 8,
+  "regression_total": 8,
+  "reward": 0.4444444444444444,
+  "seconds": 30.867,
+  "tests": {
+    "test_feature.py::test_behavior[default-vs-env]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}\nE   assert {'exit': 0, 'value': 'table'} == {'exit': 0, 'value': 'json'}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': 'table'} != {'value': 'json'}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': [], 'defaults': {'table': True}, 'env': {'REPORT_JSON': '1'}, 'expect': {'exit': 0, 'value': 'json'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 2}\nassert {'exit': 0, 'value': 'table'} == {'exit': 0, 'value': 'json'}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': 'table'} != {'value': 'json'}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[env-tie]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'called': True} != {'called': False}\nE     {'exit': 0} != {'exit': 2}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': [], 'env': {'REPORT_JSON': '1', 'REPORT_TABLE': '1'}, 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'called': True} != {'called': False}\n  {'exit': 0} != {'exit': 2}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[env-vs-cli]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[help]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[multiple-groups]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'value': 'table+loud'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 4}\nE   assert {'exit': 0, '...'table+quiet'} == {'exit': 0, '... 'table+loud'}\nE     \nE     Omitting 1 identical items, use -vv to show\nE     Differing items:\nE     {'value': 'table+quiet'} != {'value': 'table+loud'}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table', '--loud'], 'env': {'REPORT_JSON': '1', 'REPORT_QUIET': '1'}, 'expect': {'exit': 0, 'value': 'table+loud'}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 4}\nassert {'exit': 0, '...'table+quiet'} == {'exit': 0, '... 'table+loud'}\n  \n  Omitting 1 identical items, use -vv to show\n  Differing items:\n  {'value': 'table+quiet'} != {'value': 'table+loud'}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[ordinary]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[same-flag]": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "test_feature.py::test_behavior[tie-order-0]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'called': True} != {'called': False}\nE     {'exit': 0} != {'exit': 2}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--json', '--table'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'called': True} != {'called': False}\n  {'exit': 0} != {'exit': 2}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "test_feature.py::test_behavior[tie-order-1]": {
+      "detail": "/mnt/c/Users/ASUS/OneDrive/Desktop/H2S/submission/tasks/source-flags/tests/test_feature.py:17: in test_behavior\n    assert measured == expected, {\"rule\": case[\"rule\"], \"input\": step, \"observed\": actual}\nE   AssertionError: {'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nE   assert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\nE     \nE     Differing items:\nE     {'called': True} != {'called': False}\nE     {'exit': 0} != {'exit': 2}\nE     Use -v to get more diff",
+      "exception": "AssertionError",
+      "message": "{'input': {'argv': ['--table', '--json'], 'expect': {'called': False, 'exit': 2}}, 'observed': {'called': True, 'exit': 0, 'read': False, 'stderr': '', ...}, 'rule': 1}\nassert {'called': True, 'exit': 0} == {'called': False, 'exit': 2}\n  \n  Differing items:\n  {'called': True} != {'called': False}\n  {'exit': 0} != {'exit': 2}\n  Use -v to get more diff",
+      "phase": "call",
+      "status": "failed"
+    },
+    "tests/test_defaults.py::test_flag_default_map": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_defaults": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_multiple_flag_default": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_defaults.py::test_parameter_source_during_eager_callback": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_aliases_for_flags": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_deprecated_required": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_invalid_option": {
+      "phase": "call",
+      "status": "passed"
+    },
+    "tests/test_options.py::test_prefixes": {
+      "phase": "call",
+      "status": "passed"
+    }
+  },
+  "valid": true
+}

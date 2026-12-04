@@ -1,0 +1,8 @@
+[
+  "test_feature.py::test_behavior[current-workspace]",
+  "test_feature.py::test_behavior[suggested-values-parse]",
+  "test_feature.py::test_behavior[prefix-rule]",
+  "test_feature.py::test_behavior[case-sensitive]",
+  "test_feature.py::test_behavior[context-switch]",
+  "test_feature.py::test_behavior[unknown]"
+]

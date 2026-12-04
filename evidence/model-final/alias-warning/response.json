@@ -1,0 +1,28 @@
+{
+  "rationale": "Implement `AliasOption` in `src/click/retired_option.py` inheriting from `Option`. When `_match_long_opt` in `parser.py` parses a long option, check if the matching `Option` object has `deprecated_aliases` and if the matched option `opt` is a retired spelling key in `deprecated_aliases`. If so, warn once per retired spelling per invocation to stderr (using `sys.stderr.write` or similar), reporting the retired spelling and its preferred spelling.",
+  "edits": [
+    {
+      "path": "src/click/retired_option.py",
+      "before": "",
+      "after": "from __future__ import annotations\n\nimport typing as t\nfrom .core import Option\n\nclass AliasOption(Option):\n    def __init__(self, *args: t.Any, deprecated_aliases: dict[str, str] | None = None, **kwargs: t.Any) -> None:\n        super().__init__(*args, **kwargs)\n        self.deprecated_aliases: dict[str, str] = deprecated_aliases or {}\n        self._warned_aliases: set[str] = set()\n"
+    },
+    {
+      "path": "src/click/__init__.py",
+      "before": "from .core import Option as Option",
+      "after": "from .core import Option as Option\nfrom .retired_option import AliasOption as AliasOption"
+    },
+    {
+      "path": "src/click/parser.py",
+      "before": "        option = self._long_opt[opt]\n        if option.takes_value:",
+      "after": "        option = self._long_opt[opt]\n        core_opt = getattr(option, \"obj\", None)\n        if core_opt is not None and hasattr(core_opt, \"deprecated_aliases\"):\n            dep_map = getattr(core_opt, \"deprecated_aliases\", {})\n            if opt in dep_map:\n                warned = getattr(core_opt, \"_warned_aliases\", None)\n                if warned is not None and opt not in warned:\n                    warned.add(opt)\n                    import sys\n                    sys.stderr.write(f\"Warning: Option {opt} is deprecated; use {dep_map[opt]} instead.\\n\")\n        if option.takes_value:"
+    }
+  ],
+  "mutation": [
+    {
+      "path": "src/click/parser.py",
+      "before": "if warned is not None and opt not in warned:",
+      "after": "if True:"
+    }
+  ],
+  "fault_rationale": "The mutation removes the once-per-invocation tracking (`opt not in warned`), causing repeated warnings if a retired spelling appears multiple times in a single command invocation.\nInput: Running CLI command `--old-output=a --old-output=b`\nExpected output: Exactly one warning line printed to stderr.\nWrong output: Two warning lines printed to stderr."
+}

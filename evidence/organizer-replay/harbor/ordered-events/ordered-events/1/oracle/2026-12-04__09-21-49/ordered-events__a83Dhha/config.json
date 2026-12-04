@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/var/tmp/maggi-direct-XPkHTb/project/release/tasks/ordered-events"
+    },
+    "trial_name": "ordered-events__a83Dhha",
+    "trials_dir": "/var/tmp/maggi-direct-XPkHTb/results/harbor/ordered-events/ordered-events/1/oracle/2026-12-04__09-21-49",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "c3ecb1a9-5b6a-4d18-bf9e-3da50febd5bb"
+}

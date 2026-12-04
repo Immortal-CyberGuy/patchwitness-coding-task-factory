@@ -1,0 +1,27 @@
+{
+  "error": "expected an indented block after 'if' statement on line 1397 (src/click/core.py, line 1398)",
+  "expected": "pair",
+  "family": "ordered-events",
+  "finish_reason": "STOP",
+  "grader_feedback": false,
+  "model_version": "gemini-3.6-flash",
+  "package_digest": "fe7db0bf74ed60a008a07713b2c0af6ee675741e01c0630bce9b7a919368417f",
+  "prompt_sha256": "7a2234fb3442920ab8f2aae645f02d04afc53d556bea42fd3c827df73a4eeb1d",
+  "request_count": 1,
+  "requested_model": "gemini-3.5-flash",
+  "response_id": "BnESa-u8I-ab4t4P2fqs-AE",
+  "started": "2026-12-04T07:51:34+00:00",
+  "status": "invalid_response",
+  "usage": {
+    "candidatesTokenCount": 1188,
+    "promptTokenCount": 4037,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4037
+      }
+    ],
+    "serviceTier": "standard",
+    "totalTokenCount": 5225
+  }
+}
