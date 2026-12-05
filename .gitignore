@@ -3,6 +3,8 @@
 work/
 runs/
 dist/
+# The submission video is distributed as the demo-v1 GitHub release asset.
+/submission/PatchWitness-demo.mp4
 __pycache__/
 .pytest_cache/
 *.pyc

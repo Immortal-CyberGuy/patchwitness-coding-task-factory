@@ -34,7 +34,7 @@ All 37 feature cases failed on the untouched baseline and passed with their resp
 | Prototype brief | Ready to paste below, 420/1,024 characters. |
 | Technology stack | Ready to paste below, 303/1,024 characters. |
 | Public GitHub repository | Use [Team Maggi’s PatchWitness repository](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory) for the submission form. The upstream Click URL identifies the input repository. |
-| Demo video | Pending. The guide requests a walkthrough of generation and validation. The portal requires an accessible link. |
+| Demo video | Ready. The 2 min 26 sec recording shows fresh generation, both official Harbor trials, and a replayed faulty patch. The signed-out download matched the verified local MP4. [Public MP4 for the portal](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) |
 | Solution deck | Upload the [portal PDF](../submission/PatchWitness.pdf). Keep the [editable PowerPoint](../submission/PatchWitness.pptx) and [slide handoff](../submission/HANDOFF.md) for rehearsal and revisions. The portal limit is 5 MB. |
 | Registered team and submission receipt | Unverified. The technical guide permits 1–4 members; the public FAQ says 3–4 and age 18+. A 3–4 member roster satisfies both size rules. The pasted dashboard gives 6 December 2026 at 11:55 PM IST. |
 

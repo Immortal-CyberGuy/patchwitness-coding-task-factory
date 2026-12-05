@@ -4,7 +4,7 @@
 
 PatchWitness turns a clean checkout of [Pallets Click](https://github.com/pallets/click) into five feature-development tasks for evaluating coding agents. Each task gives a solver a public specification and a starting commit. Harbor grades its patch against new behavior and existing Click tests. For a broken implementation, a reviewer can replay the command that exposed the defect.
 
-[Read the measured results](evidence/decision/report.md) · [Open the solution deck](submission/PatchWitness.pdf) · [Read the team handoff](HANDOFF.md)
+[Download the 2 min 26 sec demo (MP4)](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) · [Read the measured results](evidence/decision/report.md) · [Open the solution deck](submission/PatchWitness.pdf) · [Read the team handoff](HANDOFF.md)
 
 ## A bug that passed the happy path
 

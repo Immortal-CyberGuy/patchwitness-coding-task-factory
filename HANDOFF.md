@@ -19,7 +19,9 @@ For the slides, use the separate [slide-by-slide handoff](submission/HANDOFF.md)
 
 ## Show a judge the factory working
 
-Use these steps for the walkthrough video or a live demo. Complete the README's environment setup and upstream checkout first. Have Docker running and warm the image before recording. Pick unused output paths if you rehearse more than once.
+The published walkthrough follows the steps below. It uses a fresh terminal capture, a locally synthesized English voiceover and synchronized captions. Harbor's two trials took 96 seconds. The edit condenses that wait and labels the saved variation and portfolio evidence. [Download the 1080p demo](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4)
+
+To reproduce the demo, complete the README's environment setup and upstream checkout first. Have Docker running and use fresh output directories for each run.
 
 1. **Generate a fresh assignment on screen.** Run the command below and open `runs/demo-task/tasks/source-flags/instruction.md`. Point out the rule about the strongest source winning. Show the full baseline commit in `runs/demo-task/manifest.json`.
 
@@ -62,7 +64,7 @@ The prototype has passed its technical audit. The remaining actions belong to th
 
 | Action | Done when |
 | --- | --- |
-| Rehearse and record the walkthrough | The recording shows a fresh generation, a real grade and at least one replayed failure. Give the video a shareable URL and open it signed out. |
+| Paste the demo URL | Use the direct MP4 link in the submission form. The file was downloaded signed out and matched the local master byte for byte. [Demo Video Link](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) |
 | Review the submission artifacts | Open the deck PDF, confirm team names and check its size against the portal’s 5 MB limit. Check that a signed-out reviewer can open the public project and read its evidence. [Deck PDF](submission/PatchWitness.pdf) · [Public repository](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory) |
 | Confirm the roster | Verify the registered names and eligibility in the dashboard. The technical guide and public FAQ give different minimum team sizes. A registered team of three or four fits both published ranges. [Technical guide](https://docs.google.com/document/d/1dk_C057AJFQsL5UzmNZ1YoQB7AWSml7go0NUrX-UrCM/edit) · [FAQ](https://hack2skill.com/event/innodata) |
 | Submit and save proof | Select **Coding Task Factory**, use the prototype brief and stack text from the audit, paste the public **PatchWitness** URL and the video URL, upload the PDF, then retain the submission confirmation. [Form copy](evidence/SUBMISSION-CHECK.md#portal-checklist) · [Dashboard](https://hack2skill.com/event/innodata/dashboard/challenges) |
