@@ -1,4 +1,4 @@
-"""Create the judge handoff from the public project and its verified evidence."""
+"""Package the public project, presentation and verified evaluation evidence."""
 import argparse
 import errno
 import hashlib
@@ -13,11 +13,8 @@ import zipfile
 
 
 VIDEO_PATH = "submission/PatchWitness-demo.mp4"
-SUBMISSION_FILES = (
-    "HANDOFF.md", "submission/README.md", "submission/HANDOFF.md",
-    "submission/PatchWitness.pdf", "submission/PatchWitness.pptx",
-    "licenses/Click-BSD-3-Clause.txt",
-)
+SUBMISSION_FILES = ("submission/PatchWitness.pdf", "submission/PatchWitness.pptx",
+                    "licenses/Click-BSD-3-Clause.txt")
 
 
 def release_files(root):
@@ -28,9 +25,9 @@ def release_files(root):
     else:
         # GitHub source archives have no index. Read the public source and evidence
         # directories explicitly so local runs, build products and environment files stay out.
-        names.update(("README.md", "PRD.md", "pytest.ini", "requirements-native.txt",
+        names.update(("README.md", "pytest.ini", "requirements-native.txt",
                       ".gitignore", ".gitattributes"))
-        for folder in ("task_factory", "scripts", "tests", "release", "history", "examples", "evidence", "licenses"):
+        for folder in ("task_factory", "scripts", "tests", "release", "evidence", "licenses"):
             for directory, children, files in os.walk(root / folder):
                 children[:] = [part for part in children if not part.startswith(".") and
                                part not in {"__pycache__", "runs", "work", "dist"} and

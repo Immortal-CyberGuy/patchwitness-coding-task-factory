@@ -1,9 +1,0 @@
-{
-  "valid": false,
-  "reward": null,
-  "feature_pass": 0,
-  "feature_total": 8,
-  "regression_pass": 0,
-  "regression_total": 6,
-  "infrastructure_error": "pytest exceeded 180 seconds"
-}

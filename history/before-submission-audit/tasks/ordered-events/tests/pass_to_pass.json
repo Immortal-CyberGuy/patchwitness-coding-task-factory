@@ -1,8 +1,0 @@
-[
-  "tests/test_options.py::test_multiple_required",
-  "tests/test_options.py::test_multiple_envvar",
-  "tests/test_options.py::test_prefixes",
-  "tests/test_options.py::test_invalid_option",
-  "tests/test_parser.py::test_parser_collects_prefixes",
-  "tests/test_parser.py::test_parser_default_prefixes"
-]
