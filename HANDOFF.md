@@ -4,7 +4,7 @@
 
 We built a tool for people who evaluate AI coding agents. Give it the original Click library and it writes five different feature-development assignments. Each assignment has public requirements, a working answer, tests for the new behavior, and tests for old behavior that must keep working. A judge can give the assignment to another solver, grade its patch in Docker, and inspect the input responsible for a lost point.
 
-For the slides, use the separate [slide-by-slide handoff](submission/HANDOFF.md), [editable PowerPoint](submission/PatchWitness.pptx), and [submission PDF](submission/PatchWitness.pdf).
+The submission sheet has every field in portal order, the public video and the PDF to upload. The deck notes and PowerPoint are available for rehearsal. [Submission sheet](submission/README.md) · [Slide-by-slide handoff](submission/HANDOFF.md) · [Editable PowerPoint](submission/PatchWitness.pptx)
 
 ## How to read this repo
 
@@ -67,4 +67,4 @@ The prototype has passed its technical audit. The remaining actions belong to th
 | Paste the demo URL | Use the direct MP4 link in the submission form. The file was downloaded signed out and matched the local master byte for byte. [Demo Video Link](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) |
 | Review the submission artifacts | Open the deck PDF, confirm team names and check its size against the portal’s 5 MB limit. Check that a signed-out reviewer can open the public project and read its evidence. [Deck PDF](submission/PatchWitness.pdf) · [Public repository](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory) |
 | Confirm the roster | Verify the registered names and eligibility in the dashboard. The technical guide and public FAQ give different minimum team sizes. A registered team of three or four fits both published ranges. [Technical guide](https://docs.google.com/document/d/1dk_C057AJFQsL5UzmNZ1YoQB7AWSml7go0NUrX-UrCM/edit) · [FAQ](https://hack2skill.com/event/innodata) |
-| Submit and save proof | Select **Coding Task Factory**, use the prototype brief and stack text from the audit, paste the public **PatchWitness** URL and the video URL, upload the PDF, then retain the submission confirmation. [Form copy](evidence/SUBMISSION-CHECK.md#portal-checklist) · [Dashboard](https://hack2skill.com/event/innodata/dashboard/challenges) |
+| Submit and save proof | Use the six entries in the form sheet, upload the PDF and retain the portal confirmation. [Form copy](submission/README.md) · [Dashboard](https://hack2skill.com/event/innodata/dashboard/challenges) |

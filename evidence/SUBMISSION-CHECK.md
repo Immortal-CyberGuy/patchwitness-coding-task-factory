@@ -28,22 +28,4 @@ All 37 feature cases failed on the untouched baseline and passed with their resp
 
 ## Portal checklist
 
-| Field | Status |
-| --- | --- |
-| Challenge | Select **Coding Task Factory**. |
-| Prototype brief | Ready to paste below, 420/1,024 characters. |
-| Technology stack | Ready to paste below, 303/1,024 characters. |
-| Public GitHub repository | Use [Team Maggi’s PatchWitness repository](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory) for the submission form. The upstream Click URL identifies the input repository. |
-| Demo video | Ready. The 2 min 26 sec recording shows fresh generation, both official Harbor trials, and a replayed faulty patch. The signed-out download matched the verified local MP4. [Public MP4 for the portal](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) |
-| Solution deck | Upload the [portal PDF](../submission/PatchWitness.pdf). Keep the [editable PowerPoint](../submission/PatchWitness.pptx) and [slide handoff](../submission/HANDOFF.md) for rehearsal and revisions. The portal limit is 5 MB. |
-| Registered team and submission receipt | Unverified. The technical guide permits 1–4 members; the public FAQ says 3–4 and age 18+. A 3–4 member roster satisfies both size rules. The pasted dashboard gives 6 December 2026 at 11:55 PM IST. |
-
-**Prototype brief**
-
-PatchWitness generates five feature-development tasks from a clean Pallets Click release. Each task has public requirements, a reference patch and an offline Harbor grader. The factory tests an unchanged repository, valid implementations and plausible wrong patches, then shows the exact behavior that changed the score. A judge can supply a fresh seed, reproduce the packages and compare all five baselines and oracles.
-
-**Technology stack**
-
-Python 3.12, Pallets Click 8.5.1, pytest 9.0.2, Harbor 0.25.0, Docker, Docker Compose, Git and Linux. The deterministic generator runs without API credentials. OpenAI Codex assisted development. Google Gemini produced independent candidate patches. JSON, JUnit XML and Markdown retain the test evidence.
-
-[Submission portal](https://hack2skill.com/event/innodata/dashboard/challenges) · [Organizer’s deck template](https://docs.google.com/presentation/d/1fXZJ86GvJ-UnR4C7CkeWoTnzNqC7-gznV7efty8Su50/edit) · [Public FAQ](https://hack2skill.com/event/innodata)
+The [submission form sheet](../submission/README.md) contains the six portal entries, the PDF to upload and the evidence shown at each point in the video. The 450-character brief and 310-character stack each fit the 1,024-character field limit. The published MP4 was downloaded signed out and matched the local master byte for byte. The 11-page PDF uses the organizer’s template and fits the upload limit at 447,348 bytes. [Organizer’s deck template](https://docs.google.com/presentation/d/1fXZJ86GvJ-UnR4C7CkeWoTnzNqC7-gznV7efty8Su50/edit)

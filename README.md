@@ -4,7 +4,7 @@
 
 PatchWitness turns a clean checkout of [Pallets Click](https://github.com/pallets/click) into five feature-development tasks for evaluating coding agents. Each task gives a solver a public specification and a starting commit. Harbor grades its patch against new behavior and existing Click tests. For a broken implementation, a reviewer can replay the command that exposed the defect.
 
-[Download the 2 min 26 sec demo (MP4)](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) · [Read the measured results](evidence/decision/report.md) · [Open the solution deck](submission/PatchWitness.pdf) · [Read the team handoff](HANDOFF.md)
+[Submission materials and form entries](submission/README.md) · [Download the 2 min 26 sec demo (MP4)](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) · [Open the solution deck](submission/PatchWitness.pdf) · [Read the measured results](evidence/decision/report.md)
 
 ## A bug that passed the happy path
 
@@ -130,12 +130,12 @@ python scripts/assess_captures.py --run release --captures runs/integration \
   --reviews runs/integration/integration-reviews.json --evidence runs/integrated-external
 ```
 
-To export the committed code, evidence and submission materials, run `git archive --format=zip -o PatchWitness-submission.zip HEAD`. To audit that archive on Linux, run `bash scripts/recheck-release.sh PatchWitness-submission.zip runs/submission-audit`. The script extracts it into a fresh location, cold-builds Docker and exercises the organizer’s per-task commands and upstream regression suites.
+To export a source-only snapshot, run `git archive --format=zip -o PatchWitness-source.zip HEAD`. To rebuild the complete handoff, download the published MP4 to `submission/PatchWitness-demo.mp4` and run `python scripts/package_release.py --video submission/PatchWitness-demo.mp4 --out dist/PatchWitness-submission.zip` from a clean checkout. Use an unused output path. To audit the complete bundle on Linux, run `bash scripts/recheck-release.sh dist/PatchWitness-submission.zip runs/submission-audit`. The script extracts the archive, cold-builds Docker and exercises the organizer’s per-task commands and upstream regression suites.
 
 </details>
 
 ## Submission materials
 
-[Slide-by-slide deck handoff](submission/HANDOFF.md) · [Editable PowerPoint](submission/PatchWitness.pptx) · [Portal PDF](submission/PatchWitness.pdf) · [Project requirements and progress](PRD.md) · [Portal copy and technical audit](evidence/SUBMISSION-CHECK.md)
+The submission folder collects the six portal fields, PDF, editable slides, and video link. The full ZIP also includes the MP4 and all code and verification evidence for offline inspection. [Submission folder](submission/README.md) · [Complete submission ZIP](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/submission-v1/PatchWitness-submission.zip) · [Team handoff](HANDOFF.md) · [Technical audit](evidence/SUBMISSION-CHECK.md)
 
 The embedded upstream source is distributed under Click’s BSD-3-Clause license. Each restored Click checkout includes the original license. [Click license](licenses/Click-BSD-3-Clause.txt)

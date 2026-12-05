@@ -1,6 +1,7 @@
 # PatchWitness · Team Maggi Coding Task Factory
 
-**Prototype product requirements · 4 December 2026 · Innodata AI Hackathon**  
+**Prototype product requirements · Submission handoff updated 5 December 2026 · Innodata AI Hackathon**
+
 **Submission deadline** — 6 December 2026, 11:55 PM IST, per the team dashboard.
 
 **Competition goal.** Team Maggi aims to win first place overall at the Innodata AI Hackathon with its Coding Task Factory prototype. The event publishes one overall podium. Maggi’s case for first place is a factory the jury can run on a fresh input and a grader it can challenge with unfamiliar solutions. The evidence below defines a completed prototype. The jury determines the competition outcome.
@@ -9,7 +10,7 @@ Build a command-line tool that takes a clean checkout of Pallets Click and produ
 
 ## Current progress and handoff
 
-**Canonical record.** This document records product decisions, the acceptance criteria and their measured outcomes. The [team handoff](HANDOFF.md) covers the live demonstration and remaining submission steps. Dates in the build schedule are targets.
+**Canonical record.** This document records product decisions, acceptance criteria and measured outcomes. The submission sheet contains the exact portal entries, PDF upload and public video. The team handoff covers reproducing the demonstration. Dates in the build schedule are targets. [Submission sheet](submission/README.md) · [Team handoff](HANDOFF.md)
 
 **Release checkpoint, 4 December 2026 (IST).** The revised software passed both organizer commands independently on all five submitted packages. The test evidence includes a fresh dependency installation, a cold Docker build and the full standard upstream suite on every reference. See the [submission checklist and remaining portal items](evidence/SUBMISSION-CHECK.md).
 

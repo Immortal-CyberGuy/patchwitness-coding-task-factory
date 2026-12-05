@@ -7,13 +7,48 @@ import os
 from pathlib import Path
 import shutil
 import stat
+import subprocess
 import tempfile
 import zipfile
+
+
+VIDEO_PATH = "submission/PatchWitness-demo.mp4"
+SUBMISSION_FILES = (
+    "HANDOFF.md", "submission/README.md", "submission/HANDOFF.md",
+    "submission/PatchWitness.pdf", "submission/PatchWitness.pptx",
+    "licenses/Click-BSD-3-Clause.txt",
+)
+
+
+def release_files(root):
+    names = set(SUBMISSION_FILES)
+    if (root / ".git").exists():
+        listing = subprocess.check_output(["git", "-C", str(root), "ls-files", "--cached", "-z"])
+        names.update(os.fsdecode(name) for name in listing.split(b"\0") if name)
+    else:
+        # GitHub source archives have no index. Read the public source and evidence
+        # directories explicitly so local runs, build products and environment files stay out.
+        names.update(("README.md", "PRD.md", "pytest.ini", "requirements-native.txt",
+                      ".gitignore", ".gitattributes"))
+        for folder in ("task_factory", "scripts", "tests", "release", "history", "examples", "evidence", "licenses"):
+            for directory, children, files in os.walk(root / folder):
+                children[:] = [part for part in children if not part.startswith(".") and
+                               part not in {"__pycache__", "runs", "work", "dist"} and
+                               not part.endswith((".egg-info", ".partial"))]
+                for filename in files:
+                    if filename.startswith(".") and filename != ".gitattributes":
+                        continue
+                    path = Path(directory) / filename
+                    if not filename.endswith((".pyc", ".pyo", ".partial")) and not path.is_symlink():
+                        names.add(path.relative_to(root).as_posix())
+    names.discard(VIDEO_PATH)
+    return {name: root / name for name in names}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--video", type=Path, help="Include the published demo MP4 in the offline handoff")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     verdict = json.loads((root / "evidence/decision/decision.json").read_text(encoding="utf-8"))
@@ -23,20 +58,21 @@ def main():
     if target.exists():
         raise FileExistsError(target)
     target.parent.mkdir(parents=True, exist_ok=True)
-    files = [root / name for name in ("README.md", "PRD.md", "pytest.ini", "requirements-native.txt",
-                                      ".gitignore", ".gitattributes")]
-    for name in ("task_factory", "scripts", "tests", "release", "history", "examples", "evidence"):
-        for p in (root / name).rglob("*"):
-            if p.is_file() and not p.is_symlink() and not any(part in {".git", "__pycache__", ".pytest_cache"} for part in p.parts):
-                files.append(p)
+    files = release_files(root)
+    if args.video:
+        with args.video.open("rb") as stream:
+            if stream.read(12)[4:8] != b"ftyp":
+                parser.error("--video must be an MP4 file")
+        files[VIDEO_PATH] = args.video
     key = os.environ.get("GEMINI_API_KEY", "").encode()
     staged = tempfile.NamedTemporaryFile(dir=target.parent, suffix=".partial", delete=False)
     staged.close()
     stage = Path(staged.name)
     try:
         with zipfile.ZipFile(stage, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
-            for p in sorted(files, key=lambda item: item.relative_to(root).as_posix()):
-                rel = p.relative_to(root).as_posix()
+            for rel, p in sorted(files.items()):
+                if p.is_symlink() or not p.is_file():
+                    raise ValueError("Missing or unsupported release file: " + rel)
                 data = p.read_bytes()
                 if key and key in data:
                     raise ValueError("Configured API key found in " + rel)
