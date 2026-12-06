@@ -16,6 +16,7 @@ from task_factory.verify import verify
 
 ROOT = Path(__file__).resolve().parents[1]
 RUN = ROOT / "release"
+GRADER = ROOT / "task_factory/templates/grade.py"
 
 
 def test_normal_cli_lists_all_entry_points():
@@ -84,7 +85,7 @@ def test_seed_selects_independent_policies_and_distinguishable_behavior():
 
 
 def test_repeated_build_from_shallow_pack_has_identical_task(tmp_path):
-    task, original = frozen(RUN, "source-flags")
+    task, _ = frozen(RUN, "source-flags")
     repo = tmp_path / "upstream"
     restore(repo, task / "environment/click.pack", BASE)
     out = tmp_path / "regenerated"
@@ -95,7 +96,10 @@ def test_repeated_build_from_shallow_pack_has_identical_task(tmp_path):
     subprocess.run(command, cwd=ROOT, check=True)
     build = read_json(out / "manifest.json")
     assert len(build["tasks"]) == 1 and build["generation_cost_usd"] == 0
-    assert build["tasks"][0]["package_digest"] == original["package_digest"]
+    repeated_out = tmp_path / "repeated"
+    repeated = generate(repo, repeated_out, 0, ["source-flags"], upstream_ref=BASE)
+    assert build["tasks"] == repeated["tasks"]
+    assert (out / "tasks/source-flags/tests/grade.py").read_bytes() == GRADER.read_bytes()
     assert git(repo, "status", "--porcelain") == b""
     with pytest.raises(ValueError, match="already exists"):
         generate(repo, out, 0, ["source-flags"], upstream_ref=BASE)
@@ -140,7 +144,7 @@ def test_grader_distinguishes_behavior_failure_from_invalid_trial(tmp_path, case
     write_json(tests / "fail_to_pass.json", ["test_one.py::test_probe"])
     write_json(tests / "pass_to_pass.json", ["tests/test_parser.py::test_parser_default_prefixes"])
     out = tmp_path / "log"
-    proc = subprocess.run([sys.executable, str(task / "tests/grade.py"), "--repo", str(repo),
+    proc = subprocess.run([sys.executable, str(GRADER), "--repo", str(repo),
                            "--tests", str(tests), "--log-dir", str(out)], capture_output=True)
     assert proc.returncode == expected_exit, proc.stderr
     if reward is None:
@@ -149,21 +153,24 @@ def test_grader_distinguishes_behavior_failure_from_invalid_trial(tmp_path, case
         assert (out / "reward.txt").read_text().strip() == reward
 
 
-def test_regression_failure_overrides_passing_feature(tmp_path):
+@pytest.mark.parametrize("failure", ["assert old_api() == 2", "raise ValueError('regression')"])
+def test_regression_failure_overrides_passing_feature(tmp_path, failure):
     task, _ = frozen(RUN, "source-flags")
     repo = tmp_path / "repo"
     restore(repo, task / "environment/click.pack", BASE)
     (repo / "src/click/broken_probe.py").write_text("def old_api():\n    return 1 + '1'\n", encoding="utf-8")
     (repo / "tests/test_control.py").write_text(
-        "from click.broken_probe import old_api\ndef test_old():\n    assert old_api() == 2\n", encoding="utf-8")
+        f"from click.broken_probe import old_api\ndef test_old():\n    {failure}\n", encoding="utf-8")
     held = tmp_path / "held"
     held.mkdir()
     (held / "test_new.py").write_text("def test_new():\n    assert True\n", encoding="utf-8")
     write_json(held / "fail_to_pass.json", ["test_new.py::test_new"])
     write_json(held / "pass_to_pass.json", ["tests/test_control.py::test_old"])
     out = tmp_path / "logs"
-    subprocess.run([sys.executable, str(task / "tests/grade.py"), "--repo", str(repo),
-                    "--tests", str(held), "--log-dir", str(out)], check=True)
+    proc = subprocess.run([sys.executable, str(GRADER), "--repo", str(repo),
+                           "--tests", str(held), "--log-dir", str(out)], capture_output=True)
     result = read_json(out / "verdict.json")
+    assert proc.returncode == 0, result
     assert result["valid"] and result["feature_pass"] == 1 and result["regression_pass"] == 0
     assert result["reward"] == 0
+    assert (out / "reward.txt").read_text(encoding="ascii").strip() == "0.0"

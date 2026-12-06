@@ -5,11 +5,85 @@ from xml.etree import ElementTree
 
 from .replay import frozen, harvest
 from .contracts import FAMILIES
-from .storage import put, read_json, utc, write_json
+from .generator import generator_digest
+from .storage import put, read_json, sha_file, tree_digest, utc, write_json
 from .verify import MODES
 
 
+def submission_report(run, evidence, out):
+    manifest = read_json(run / "manifest.json")
+    baseline = read_json(evidence / "baseline/summary.json")
+    regeneration = read_json(evidence / "regeneration.json")
+    harbor_dir = evidence / "harbor"
+    harbor = read_json(harbor_dir / "summary.json")
+    controls = read_json(evidence / "docker/summary.json")
+    entries = {entry["family"]: entry for entry in manifest["tasks"]}
+    rebuilt = {row["family"]: row for row in regeneration["tasks"]}
+    trials = {(row["family"], row["agent"]): row for row in harbor["trials"]}
+
+    def clean_suite(path):
+        suites = ElementTree.parse(path).getroot().findall("testsuite")
+        return bool(suites) and all(int(s.get("tests")) > int(s.get("skipped"))
+                                   and int(s.get("failures")) == int(s.get("errors")) == 0
+                                   for s in suites)
+
+    records = []
+    for family, entry in entries.items():
+        task, _ = frozen(run, family)
+        digest = entry["package_digest"]
+        regenerated = rebuilt[family]
+        scores = {}
+        for agent, reward in (("nop", 0), ("oracle", 1)):
+            row = trials[(family, agent)]
+            result = harbor_dir / row["result"]
+            measured = harvest([(result, read_json(result))], family, reward, harbor_dir)
+            if row["valid"] and measured["valid"] and row["package_digest"] == digest and row["reward"] == reward:
+                scores[agent] = measured["reward"]
+        control = controls["tasks"][family]
+        checks = {
+            "regeneration": regenerated["identical"] and regenerated["original"] == regenerated["regenerated"] == digest,
+            "frozen_controls": all(sha_file(run / "audit" / family / (mode + ".patch")) == sha
+                                   for mode, sha in entry["control_digests"].items()),
+            "baseline_environment": tree_digest(task / "environment") == baseline["environment_digest"],
+            "harbor": scores == {"nop": 0, "oracle": 1},
+            "docker_controls": control["package_digest"] == digest and control["control_pass"]
+                               and control["runs"] == len(MODES) * controls["repetitions"],
+            "reference_suite": clean_suite(evidence / "full-reference" / family / "upstream.xml"),
+        }
+        records.append({"family": family, "package_digest": digest, "official": scores, "checks": checks})
+    global_checks = {
+        "five_distinct_families": len(manifest["tasks"]) == len(FAMILIES) and set(entries) == set(FAMILIES),
+        "generator_matches": manifest["generator_digest"] == generator_digest()
+                             == regeneration["generator_digest"] == controls["generator_digest"],
+        "factory_tests": clean_suite(evidence / "factory.xml"),
+        "baseline": baseline["status"] == "passed" and baseline["base_commit"] == manifest["base_commit"]
+                    and baseline["package_digest"] in {entry["package_digest"] for entry in entries.values()}
+                    and clean_suite(evidence / "baseline/upstream.xml"),
+        "regeneration": regeneration["status"] == "passed",
+        "harbor": harbor["status"] == "passed" and harbor["installed_version"] == manifest["harbor"]
+                  and len(harbor["trials"]) == len(trials) == 2 * len(entries),
+        "docker_controls": controls["status"] == "passed" and controls["engine"] == "docker"
+                           and controls["repetitions"] >= 2,
+    }
+    passed = all(global_checks.values()) and all(all(row["checks"].values()) for row in records)
+    report = {"status": "passed" if passed else "needs_review", "base_commit": manifest["base_commit"],
+              "global_checks": global_checks, "tasks": records}
+    out.mkdir(parents=True, exist_ok=False)
+    write_json(out / "decision.json", report)
+    lines = ["# Submission validation", "", f"Status **{report['status']}**", "",
+             "| Task | Harbor NOP | Harbor Oracle | All checks passed |",
+             "| --- | ---: | ---: | --- |"]
+    for row in records:
+        scores = row["official"]
+        lines.append(f"| {row['family']} | {scores.get('nop')} | {scores.get('oracle')} | {all(row['checks'].values())} |")
+    put(out / "report.md", "\n".join(lines) + "\n")
+    return report
+
+
 def release_report(run, evidence, out):
+    submission = evidence / "submission"
+    if (submission / "harbor/summary.json").is_file():
+        return submission_report(run, submission, out)
     entries = read_json(run / "manifest.json")["tasks"]
     for entry in entries:
         frozen(run, entry["family"])

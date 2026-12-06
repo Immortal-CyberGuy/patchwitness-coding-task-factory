@@ -94,18 +94,18 @@ def grade(repo, tests, output):
     public_missing = {"AliasOption", "ContextChoice", "SourceAwareCommand"}
     setting_missing = {f"Context.__init__() got an unexpected keyword argument '{key}'"
                        for key in ("record_option_order", "allow_option_prompts")}
-    def expected_failure(node, rec):
-        if rec["status"] == "passed" or rec.get("exception") in {"AssertionError", "Failed"}:
+    def scorable_result(node, rec):
+        # A completed regression test can fail outside Click and still earns zero.
+        if node in regression or rec["status"] == "passed" or rec.get("exception") in {"AssertionError", "Failed"}:
             return True
         if rec.get("raised_in_click"):
             return True
-        return node in feature and (
-            (rec.get("exception") == "AttributeError" and rec.get("message") in public_missing)
-            or (rec.get("exception") == "TypeError" and rec.get("message") in setting_missing))
+        return ((rec.get("exception") == "AttributeError" and rec.get("message") in public_missing)
+                or (rec.get("exception") == "TypeError" and rec.get("message") in setting_missing))
 
     valid = (result.get("pytest_exit") in (0, 1) and not result.get("collection_errors")
              and set(records) == set(expected) and all(
-                 rec["phase"] == "call" and rec["status"] in {"passed", "failed"} and expected_failure(node, rec)
+                 rec["phase"] == "call" and rec["status"] in {"passed", "failed"} and scorable_result(node, rec)
                  for node, rec in records.items()))
     f = sum(records.get(k, {}).get("status") == "passed" for k in feature)
     r = sum(records.get(k, {}).get("status") == "passed" for k in regression)

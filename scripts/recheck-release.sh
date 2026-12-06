@@ -59,7 +59,7 @@ for ((i=0; i<${#families[@]}; i+=2)); do
     wait "$pid"
 done
 stage controls "$native" -m task_factory verify --run release --evidence "$fresh/controls" --engine docker --repeat 2 --jobs 2 || true
-image=$("$native" -c 'import json,sys; print(json.load(open(sys.argv[1]))["image"])' "$fresh/baseline/summary.json")
+image=$("$native" -c 'import json,sys; print(json.load(open(sys.argv[1]))["image"])' "$fresh/controls/summary.json")
 for family in "${families[@]}"; do
     mkdir "$fresh/$family"
     stage "upstream-$family" docker run --rm --network none -v "$project/release/tasks/$family/solution:/solution:ro" -v "$fresh/$family:/audit" "$image" bash -ec 'bash /solution/solve.sh; python -m pytest -q --junitxml=/audit/upstream.xml' || true

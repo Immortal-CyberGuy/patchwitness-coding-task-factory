@@ -4,6 +4,8 @@
 
 PatchWitness generates feature-development assignments for AI coding agents from a clean checkout of Pallets Click. Each assignment ships with a public specification, a working reference patch and a Harbor verifier. When a patch fails, a reviewer can replay the input that exposed it. [Demo video · 2 min 26 sec](https://github.com/Immortal-CyberGuy/patchwitness-coding-task-factory/releases/download/demo-v1/PatchWitness-demo.mp4) · [Solution deck (PDF)](submission/PatchWitness.pdf) · [Editable PowerPoint](submission/PatchWitness.pptx)
 
+Judges can run the five packages in [release/tasks](release/tasks) and inspect the matching [submission audit](evidence/SUBMISSION-CHECK.md). From the installed environment below, `python -m task_factory harbor --run release --evidence runs/judge-harbor` runs both official agents for every package.
+
 ## Run the demo
 
 Use Linux or WSL2 with Python 3.12, Git, Docker Engine and Docker Compose v2. Start Docker first. Setup and the first image build need internet access. The verifier runs offline. Choose fresh output directories each time to preserve earlier results.
@@ -31,7 +33,7 @@ python -m task_factory witness --run runs/demo --family source-flags \
   --case env-vs-cli --control fault-a --out runs/witness
 ```
 
-In `runs/witness/witness.json`, the reference returns `table` and exits 0. A deliberately faulty implementation treats the environment and the explicit flag as a conflict, exits 2 and skips the callback. Both ran on the same input. [Recorded witness](evidence/witnesses/source-flags/fault-a/witness.json)
+In `runs/witness/witness.json`, the reference returns `table` and exits 0. A deliberately faulty implementation treats the environment and the explicit flag as a conflict, exits 2 and skips the callback. Both ran on the same input. [Recorded witness](evidence/submission/witness-source-flags/witness.json)
 
 To grade the entire generated set, run `python -m task_factory harbor --run runs/demo --evidence runs/harbor-all`. To reproduce the full pipeline, including the upstream baseline suite and repeated control trials, run the following from the same checkout.
 
@@ -65,6 +67,6 @@ For a concrete variation, run `python -m task_factory challenge --repo work/clic
 
 ## Validation and limits
 
-- **Official grades.** Across all five packages, Harbor gave each untouched checkout 0 and each reference 1. All 37 feature checks distinguished them. All 35 selected regression entries passed on both. Each reference also passed 2,434 tests in Click's default Linux suite, with 24 skips and one expected failure. [Per-task results](evidence/organizer-replay/summary.json)
-- **Fault detection.** Fifty fresh-container trials covered five families, five controls per family and two repetitions. The reference and alternate passed, and both deliberately faulty patches lost credit in each family. An early alias-warning verifier missed a warning on the canonical spelling. The corrected fixture counts unexpected stderr and checks both option names. [Control matrix](evidence/release-controls/report.md) · [Repair evidence](evidence/triage/README.md)
+- **Official grades.** Across all five packages, Harbor gave each untouched checkout 0 and each reference 1. All 37 feature checks distinguished them. All 35 selected regression entries passed on both. The clean baseline and each reference also passed 2,434 tests in Click's default Linux suite, with 24 skips and one expected failure. [Per-task results](evidence/submission/harbor/summary.json) · [Full audit](evidence/SUBMISSION-CHECK.md)
+- **Fault detection.** Fifty fresh-container trials covered five families, five controls per family and two repetitions. The reference and alternate passed, and both deliberately faulty patches lost credit in each family. A completed regression test that raises an exception during its test call earns zero. Verifier setup and collection errors still invalidate the trial. [Control matrix](evidence/submission/docker/report.md) · [Repair evidence](evidence/triage/README.md)
 - **Independent candidate patches.** Generation and grading use no model calls or API keys. Codex assisted development. In a separate blind pilot, Gemini produced candidate Click patches. One patch passed five of six alias-warning checks and all eight regressions, but suppressed the warning on a second invocation. Three families had unmodified full-credit model patches and detected model faults. The other two used documented local integration to obtain full-credit alternatives. [Pilot results and original patches](evidence/MODEL-PILOT.md)

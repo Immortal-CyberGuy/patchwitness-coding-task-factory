@@ -1,11 +1,11 @@
 {
   "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
-  "build_seconds": 59.125,
-  "created_at": "2026-12-04T08:49:49+00:00",
+  "build_seconds": 0.958,
+  "created_at": "2026-12-06T06:03:40+00:00",
   "engine": "deterministic contract compiler",
-  "finished_at": "2026-12-04T08:50:48+00:00",
+  "finished_at": "2026-12-06T06:03:41+00:00",
   "generation_cost_usd": 0,
-  "generator_digest": "08dd04ed71cf2549af6ff63349704fe00a70dfacd4d640eddaa34df7f3a3cd2e",
+  "generator_digest": "ceb89853205cad21b46a6594c50edda951f936af8771715c42ae291edd6beb17",
   "harbor": "0.25.0",
   "model_calls": 0,
   "repository": "https://github.com/pallets/click.git",
@@ -21,7 +21,7 @@
       "controls_origin": "Built-in comparator and synthetic faults share the factory author. External blinded controls can be assessed separately.",
       "family": "source-flags",
       "feature_count": 9,
-      "package_digest": "c0e4d87f1d67243c34527d0770b7340f78e93115e2982b753e898c14a067496e",
+      "package_digest": "7e486be20484b72ddb2ce023156b9364a7f39128a693e07d6564e60512d1266e",
       "policy": "Two distinct active flags at the strongest source cause a Click usage error (exit 2) before the command callback.",
       "seed": 0
     },
@@ -34,7 +34,7 @@
       "controls_origin": "Built-in comparator and synthetic faults share the factory author. External blinded controls can be assessed separately.",
       "family": "alias-warning",
       "feature_count": 6,
-      "package_digest": "6e600ff57bf4ff5c567313473b6116c07860f73f808182b2f335aa0d7ee51b50",
+      "package_digest": "f8521e0d0433ecb71556d8fbe98bc992a99f53d506ab905beb0a65c9f1f4fb9b",
       "policy": "Warn once per retired spelling per invocation, even if the spelling occurs twice.",
       "seed": 0
     },
@@ -47,7 +47,7 @@
       "controls_origin": "Built-in comparator and synthetic faults share the factory author. External blinded controls can be assessed separately.",
       "family": "ordered-events",
       "feature_count": 8,
-      "package_digest": "adb3ecadd3a838754e63f0ab1bdccb837ed0dd7f96751f7ee9b194eb3f74d200",
+      "package_digest": "1cb8ff8840554c36b6d2f757b16e37620cf806a1fe4b26cecea45f0431cb8183",
       "policy": "Retain every occurrence, including adjacent identical name/value pairs.",
       "seed": 0
     },
@@ -60,7 +60,7 @@
       "controls_origin": "Built-in comparator and synthetic faults share the factory author. External blinded controls can be assessed separately.",
       "family": "batch-prompts",
       "feature_count": 8,
-      "package_digest": "fc93f48a72e5c9ce4cd0ad25b25bd7046b4b669c8a23ddaefc9ec2990b9e305d",
+      "package_digest": "41617296027810d1c2950ed142d07fe8b120895c2e09f1f03feb6586904bf44c",
       "policy": "An omitted policy inherits the parent's setting; an explicit child setting wins.",
       "seed": 0
     },
@@ -73,7 +73,7 @@
       "controls_origin": "Built-in comparator and synthetic faults share the factory author. External blinded controls can be assessed separately.",
       "family": "context-choices",
       "feature_count": 6,
-      "package_digest": "16cc8e56cfc325eac624f0a8a1260165e7bb300a1af3fbe55ae7822ff8c55c87",
+      "package_digest": "315f846127e6b253db3a5fc80187de9cd1e24f0ef04cbbdb77469bbc9d64f898",
       "policy": "Complete only values starting with the case-sensitive incomplete text.",
       "seed": 0
     }

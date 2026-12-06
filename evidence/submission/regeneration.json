@@ -1,0 +1,37 @@
+{
+  "generator_digest": "ceb89853205cad21b46a6594c50edda951f936af8771715c42ae291edd6beb17",
+  "seed": 0,
+  "status": "passed",
+  "tasks": [
+    {
+      "family": "source-flags",
+      "identical": true,
+      "original": "7e486be20484b72ddb2ce023156b9364a7f39128a693e07d6564e60512d1266e",
+      "regenerated": "7e486be20484b72ddb2ce023156b9364a7f39128a693e07d6564e60512d1266e"
+    },
+    {
+      "family": "alias-warning",
+      "identical": true,
+      "original": "f8521e0d0433ecb71556d8fbe98bc992a99f53d506ab905beb0a65c9f1f4fb9b",
+      "regenerated": "f8521e0d0433ecb71556d8fbe98bc992a99f53d506ab905beb0a65c9f1f4fb9b"
+    },
+    {
+      "family": "ordered-events",
+      "identical": true,
+      "original": "1cb8ff8840554c36b6d2f757b16e37620cf806a1fe4b26cecea45f0431cb8183",
+      "regenerated": "1cb8ff8840554c36b6d2f757b16e37620cf806a1fe4b26cecea45f0431cb8183"
+    },
+    {
+      "family": "batch-prompts",
+      "identical": true,
+      "original": "41617296027810d1c2950ed142d07fe8b120895c2e09f1f03feb6586904bf44c",
+      "regenerated": "41617296027810d1c2950ed142d07fe8b120895c2e09f1f03feb6586904bf44c"
+    },
+    {
+      "family": "context-choices",
+      "identical": true,
+      "original": "315f846127e6b253db3a5fc80187de9cd1e24f0ef04cbbdb77469bbc9d64f898",
+      "regenerated": "315f846127e6b253db3a5fc80187de9cd1e24f0ef04cbbdb77469bbc9d64f898"
+    }
+  ]
+}

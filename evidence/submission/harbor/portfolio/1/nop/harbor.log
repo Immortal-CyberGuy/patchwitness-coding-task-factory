@@ -1,0 +1,33 @@
+Tip: There are many benchmarks available in Harbor's registry.
+Run `harbor datasets list` to see all available datasets.
+
+Agent 'nop' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'nop' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'nop' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'nop' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+Agent 'nop' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+  5/5 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:35 0:00:00
+tasks • nop
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      5 │          0 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     5 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 35s
+Results written to
+/Users/mac/Desktop/Projects/Hackathons/patchwitness-coding-task-factory/runs/sco
+ring-fix.HymfLq/harbor/portfolio/1/nop/2026-12-06__11-36-16/result.json
+Inspect results by running `harbor view
+/Users/mac/Desktop/Projects/Hackathons/patchwitness-coding-task-factory/runs/sco
+ring-fix.HymfLq/harbor/portfolio/1/nop`
+Share results by running `harbor upload
+/Users/mac/Desktop/Projects/Hackathons/patchwitness-coding-task-factory/runs/sco
+ring-fix.HymfLq/harbor/portfolio/1/nop/2026-12-06__11-36-16`

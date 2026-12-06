@@ -1,0 +1,22 @@
+{
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "engine": "docker",
+  "environment_digest": "be9bb42ee7211225382ca9f11315a9a544b64c60b6fbbbb1831eac46e6438efe",
+  "exit_code": 0,
+  "image": "sha256:b53a04069cabb7ecdcb36cc463d60201b609fc635a4f3488bf87baa16a0e55ec",
+  "package_digest": "7e486be20484b72ddb2ce023156b9364a7f39128a693e07d6564e60512d1266e",
+  "started_at": "2026-12-06T06:04:20+00:00",
+  "status": "passed",
+  "suites": [
+    {
+      "errors": "0",
+      "failures": "0",
+      "hostname": "c3c6fec7cb79",
+      "name": "pytest",
+      "skipped": "25",
+      "tests": "2459",
+      "time": "2.633",
+      "timestamp": "2026-12-06T06:05:11.411523+00:00"
+    }
+  ]
+}

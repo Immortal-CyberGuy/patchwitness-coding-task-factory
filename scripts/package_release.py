@@ -2,12 +2,12 @@
 import argparse
 import errno
 import hashlib
-import json
 import os
 from pathlib import Path
 import shutil
 import stat
 import subprocess
+import sys
 import tempfile
 import zipfile
 
@@ -48,12 +48,13 @@ def main():
     parser.add_argument("--video", type=Path, help="Include the published demo MP4 in the offline handoff")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
-    verdict = json.loads((root / "evidence/decision/decision.json").read_text(encoding="utf-8"))
-    if verdict["status"] != "passed":
-        raise ValueError("The release decision has open gates")
     target = args.out.resolve()
     if target.exists():
         raise FileExistsError(target)
+    with tempfile.TemporaryDirectory(prefix="patchwitness-release-") as audit:
+        subprocess.run([sys.executable, "-m", "task_factory", "release-report",
+                        "--run", "release", "--evidence", "evidence", "--out", str(Path(audit) / "decision")],
+                       cwd=root, check=True)
     target.parent.mkdir(parents=True, exist_ok=True)
     files = release_files(root)
     if args.video:
